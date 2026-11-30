@@ -7,7 +7,55 @@
   <description>The standout papers, read in full</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Forward-Backward Asymmetries from Bottom Flux Correlators with DELPHI Open Data</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2611-35105</link>
+    <guid isPermaLink="false">arxiv:2611.35105</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Sanghyun Ko et al.</dc:creator>
+    <description><![CDATA[<p>This is the first measurement of the one-point bottom-flux correlator. Using DELPHI&rsquo;s 1994 short-DST data, converted to EDM4hep, the fitted cosθsinθ coefficient is C_b = 0.2029 ±0.0182 (stat) ±0.0112 (calib) ±0.0032 (syst), a 10.6% total uncertainty. After an ISR correction this gives sin²θ_eff^ℓ= 0.23006 ±0.00205 (exp) with a ±0.00005 scale variation. The tagger is cut-based:
+- Secondary vertices with at least 3 tracks, &gt;6σ displacement and m&gt;1.5 GeV give 191,826 candidates at 91% b purity.
+- Signs come from a lepton (D=0.50, 3% of b hadrons) or from vertex charge (D=0.37, 18%).
+- Efficiency comes from tag-and-probe. Dilution comes from the opposite-sign minus same-sign excess in double tags, which absorbs B⁰ mixing automatically.
+- MC closure is 1.021±0.048.</p>
+<p>Jets still group tracks and set the lepton p_T cut, but no jet or thrust axis defines the direction.</p>
+<p><strong>Why it matters.</strong> The result is consistent with both the leptonic determinations (SLD A_LR: 0.23098±0.00026) and LEP A_FB^b (0.23221±0.00029). Its uncertainty is several times larger than either, so it does not yet bear on the tension.</p>
+<p><strong>Caveats.</strong> The authors project a ~3× gain from full LEP statistics, to roughly 7×10⁻⁴. That is still comparable to the ~1.2×10⁻³ gap between those two values, so a stronger tagger is needed to adjudicate. The quoted theory error excludes the uncertainty on the borrowed quark-asymmetry QED correction and its transfer to the flux observable, as well as power corrections and EW matching.</p>]]></description>
+  </item>
+
+  <item>
+    <title>What does the Particle Transformer know about QCD?</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2611-35801</link>
+    <guid isPermaLink="false">arxiv:2611.35801</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Neeraj et al.</dc:creator>
+    <description><![CDATA[<p>At the population level, ParT_kin&rsquo;s SAE latents are strongly enriched in physics compared with untrained-network and shuffled-activation controls. At blocks.7, 7.5% pass a calibrated causal test (vs 0.37%/0.27%) and 14.8% pass physics alignment (vs 4.1%/0.05%). Yet zero individual latents survive BH on all three criteria. Cross-seed replication removes 86% of otherwise-passing latents, and 5× more training jets does not help.</p>
+<p>At the concept level, LEACE at the jet token gives these results:
+- Erasing all known observables costs 0.333 accuracy (rank-matched null: 0.047).
+- The claimed concepts are EFPs (0.252), τ_21 (0.170), τ_32 (0.123) and n_const (0.144).
+- m_J, m_SD, w and p_TD fail the completeness gate. Group ablation still supports jet mass in every SAE configuration and seed.</p>
+<p>The sharpest result is the IRC one. Under an exact collinear split, the linear jet-mass readout moves by R=0.066 while m_J itself moves by 1.4×10⁻⁴, and 7.3% of predictions flip. ParT_full shows the same IRC classes. Two practical findings also stand out:
+- JetClass &ldquo;kinematic&rdquo; inputs carry generator rest masses. Removing them costs ParT_kin 0.106 accuracy.
+- The public checkpoints silently break under weaver-core 0.5.3, where accuracy falls from 0.79 to 0.27.</p>
+<p><strong>Caveats.</strong> The study uses one Delphes/Pythia dataset. Several rules were amended post hoc, though logged and calibrated on controls first. The f=10⁻⁵ soft limit (~10 MeV) is out of distribution. The 0.146 gap to an MLP trained on known observables is an upper bound only.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Entanglement oscillations from flavour coherence</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2611-37937</link>
+    <guid isPermaLink="false">arxiv:2611.37937</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">J. A. Aguilar-Saavedra et al.</dc:creator>
+    <description><![CDATA[<p>B_s flavour coherence makes the decay-product spin negativity depend on proper time. For B_s→ϕγ in the dominant-helicity limit, the negativity is exactly the flavour coherence, |sinΔm_s t|/2, with period T_s/2.</p>
+<p>For J/ψϕ, the J/ψ→μμ angular distribution cannot separate two off-diagonal elements. Positivity still gives sharp bounds L≤𝒩≤U. A peak-lower-bound minus trough-upper-bound statistic, with Bennett/Bentkus tail bounds, then certifies non-constant negativity without full tomography. The projected sensitivities are:
+- With 8×10⁴ tagged decays (LHCb Runs 1–3), the expected sensitivity is 4.4σ. This assumes ϵ≈0.04, ω̅=0.15 and σ_t=42 fs.
+- For ϵ=0.03 and 0.05 it is 3.4σ and 5.2σ.
+- For ϕγ with conversion polarimetry (κ=0.42), it is 3.1σ at CEPC and 4.5σ at FCC-ee.</p>
+<p><strong>Caveats.</strong> The estimates assume uniform acceptance and ignore backgrounds. The tagging working point is read off published LHCb and CMS plots, and the Run 3 yield is a luminosity rescaling.</p>
+<p><em>Full text for Kafle et al. (<a href="https://arxiv.org/abs/2611.37733">arXiv:2611.37733</a>) and Tasillo (<a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a>) was not supplied, so those picks are not expanded here.</em></p>]]></description>
+  </item>
 
   <item>
     <title>The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning</title>
@@ -2070,7 +2118,7 @@
 - <strong>Molecular content not quantified.</strong> The paper does not report a B_s⁰π⁰ width. That is today&rsquo;s discriminating number against Albaladejo et al. and Sánchez-Illana et al. It also gives no explicit compositeness, despite promising to quantify the admixture.
 - <strong>Radiative widths may be mislabeled.</strong> The quoted 58/55 keV values come from the Table 4 rows for B&rsquo;_s1(1P). The B_s1(1P) rows, which correspond to the state assigned to 5747 in Table 3, give 50.9/34.6 keV.
 - <strong>Bare-state wavefunctions.</strong> All radiative widths use quark-model wavefunctions, not the dressed ones.
-- <em><em>B_s2^</em> width is a fit, not a test.</em>* The ³P_0 strength γ_0 was fitted to the B_s2^*(5840) width, so reproducing its 1.5 MeV is not an independent check.
+- <em><em>B_s2^</em> width is a fit, not a test.</em><strong>The ³P_0 strengt</strong>γ_0 was fitted to the B_s2^*(5840) width, so reproducing its 1.5 MeV is not an independent check.
 - <strong>Residual offset.</strong> The 0⁺ still misses by ~30 MeV.</p>]]></description>
   </item>
 
@@ -3459,36 +3507,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Bogdan A. Dobrescu et al.</dc:creator>
     <description><![CDATA[<p>Dobrescu and Roy build a renormalizable model where an ALP A_h couples to the SM only through the Higgs portal (-μ_Hϕ2v_ϕH^†H A_h A_h), with TeV-scale charge-2/3 colored scalars generating loop-induced A_h→gg (BR ∼99%) and A_h→γγ (BR ∼0.15%, fixed by 8α²/9α_s²). An effective portal coupling μ_Hϕ/v_ϕ≈10⁻² yields B(h⁰→A_hA_h)≈10%, below current undetected-width limits (&lt;12% from ATLAS under |κ_V|≤1). The key claim: h⁰→A_hA_h→(gg)(γγ) produces an automatically boosted diphoton at M_A≈13.6 GeV that satisfies existing low-mass diphoton selections. Delphes-level cutflows give acceptance×efficiency of 12.7% (CMS) and 11.9% (ATLAS), and the model&rsquo;s 1σ bands overlap both the CMS 3.5σ excess and the milder ATLAS ∼1.8σ at the same mass — reconciling the two, which under a singly-produced-ALP hypothesis appeared inconsistent.</p>
 <p>If it holds, the CMS excess is not a lone diphoton resonance but a Higgs cascade with distinctive hadronic activity: the second A_h yields a wide jet J_gg with 2-prong substructure, and combining it with the diphoton reconstructs a 125-GeV peak (broad, from their simulation) — a background-suppression handle CMS/ATLAS could exploit. The companion h⁰→A_hA_h→4g mode (two wide jets, or (2+2)-prong when boosted) is unsearched. Caveats: the fit relies on order-of-magnitude kinematic estimates and simplified isolation proxies (large PTRatioMax to bypass rejection), not a full experimental reproduction, and the ALP mass formula requires tuned but &ldquo;natural&rdquo; cutoffs.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Quadruple-Higgs boson production at the high-luminosity LHC</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2608-16998</link>
-    <guid isPermaLink="false">arxiv:2608.16998</guid>
-    <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Andreas Papaefstathiou et al.</dc:creator>
-    <description><![CDATA[<p>First phenomenological study of gg→hhhh as a probe of the Higgs self-couplings, targeting the eight-b-jet final state at √(s)=14 TeV, 3000 fb⁻¹. The SM LO rate is tiny — σ(gg→hhhh)≃1.24×10⁻⁴ fb, a factor ∼350 below triple-Higgs — but the four-Higgs amplitude carries more quartic-coupling structure. An XGBoost classifier trained on 52 reconstructed observables, combined with a five-bin Poisson likelihood over the (c_3,d_4) plane (where c_3=κ_3-1, d_4=κ_4-1), yields simultaneous 95% bounds -10.3&lt;c_3&lt;11.2 and -222&lt;d_4&lt;234. The signal hypothesis actually combines hhhh, hhh+bb̅, and hh+4b; at the SM point it expects only 0.39 signal vs 21.9 background events. They also show hhhh→8b events with ≥6 tags feed the ATLAS hhh→6b region — with ∼89.5% tag probability the four-Higgs contribution can reach 10–100% of the hhh rate in parts of the plane.</p>
-<p>Why it matters: the quartic coupling κ_4 is essentially unconstrained by phenomenology; this opens a channel and argues for jointly treating hhh and hhhh in inclusive multi-b analyses, complementing the ATLAS Higgs-combination push into loose corners. Caveats are heavy and honest: statistics-only limits, no detector/PDF/scale systematics, the hh+4b piece computed in m_t→∞ with only c_3 dependence, forced-splitting approximations, and sub-unit expected counts making asymptotic contours approximate. On a like-for-like basis the reach is comparable to ATLAS hhh in c_3 but weaker in d_4.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Entanglement of back-to-back gluon pair</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2608-17685</link>
-    <guid isPermaLink="false">arxiv:2608.17685</guid>
-    <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lei Yang et al.</dc:creator>
-    <description><![CDATA[<p>Full polarization density matrices for back-to-back gluon pairs in unpolarized pp collisions, computed at tree level for the qq̅→gg and gg→gg channels. For qq̅→gg, chirality conservation plus the MHV structure restrict the state to the |Ψ^±⟩ Bell sector; at perpendicular emission (θ=π/2) the pair becomes the pure Bell state |Ψ⁻⟩ — maximally entangled, concurrence 𝒞=-c_q(θ) reaching unity and S_max&gt;2 (CHSH-violating) across 0&lt;θ&lt;π. In contrast, gg→gg is separable at all angles (𝒞=0, S_max≤10√(2)/9&lt;2) but retains an appreciable linear-polarization correlation, c_g(π/2)=1/9≈11%. The observable link is the four-point energy correlator (E4C): contracting the pair density matrix with collinear splitting kernels maps the correlation onto a cos2ΔΦ azimuthal modulation between the two branching planes, with asymmetry 𝒜^κ=12(C_xx&rsquo;+C_yy&rsquo;)a^κ(n).</p>
-<p>Why it matters: it extends the collider quantum-information program into the gluon sector, showing entanglement is generated purely by QCD helicity structure rather than a color-singlet vertex as in H→gg. The distinction between an entangled qq̅-initiated state and a merely correlated gg-initiated one is physically sharp. Caveat: the inclusive E4C signal suffers strong cancellations among qq̅ qq̅, qq̅ gg, gggg splitting channels; heavy-flavor tagging in both jets is needed to isolate QQ̅ QQ̅ and recover sensitivity. Extraction relies on the one-step collinear-splitting approximation, and the tagged sample is expected to be gg→gg-dominated with qq̅→gg as irreducible Born contamination.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Astrophysical Graviton Squeezing Can Be Hidden in the Far-Field</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2608-17015</link>
-    <guid isPermaLink="false">arxiv:2608.17015</guid>
-    <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Cheng-Jun Fang et al.</dc:creator>
-    <description><![CDATA[<p>Using spatial quantum-optics methods extended to gravity, the authors compute the second-order coherence g⁽²⁾ accessible to a single far-field detector for gravitons emitted in a macroscopically squeezed state from a localized astrophysical source. An EFT description of squeezed-graviton generation yields Bogoliubov coefficients that inherit the source&rsquo;s momentum envelope; the far-field projection (retarded pole extraction, angular stationary phase) shows a local observer effectively measures the asymptotic out-state along a single line of sight. The key result is a &ldquo;same-cone&rdquo; kinematic conflict: for a non-relativistic source the squeezing matrix peaks on the anti-diagonal (𝐩+𝐪≈0, back-to-back pairs), so the anomalous coherence M_D requires one internal momentum simultaneously near 𝐩 and -𝐩&rsquo; — incompatible for same-direction detection. The result is g⁽²⁾⁻²∼𝒪[exp(-2d ℰ/k_*)]+𝒪(L_D/r), so a globally squeezed state appears classically thermal (g⁽²⁾⁼²) locally.</p>
-<p>Why it matters: this is the third graviton-quantumness no-go the memory has tracked (after Bao et al. and Miyauchi et al.), attacking macroscopic squeezing from the far-field-observability angle rather than production. Global squeezing does not guarantee local detectability. The authors frame it as a conditional no-go requiring three conditions: non-relativistic source, single localized detector, near-flat propagation. Each suggests an escape: relativistic/collinear sources (BH binaries, jets) could restore ℰ/k_*∼1; multi-detector networks probing both partner cones recover cross-correlations (feasible for a nearby solar axion halo); and strong-curvature lensing near compact objects can redirect back-to-back pairs into one cone. A concurrent independent preprint (ref. 51) reached consistent conclusions via a different framework.</p>]]></description>
   </item>
 
 </channel>

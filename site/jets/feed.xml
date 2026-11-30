@@ -7,7 +7,211 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 26 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-35801</link>
+    <guid isPermaLink="false">arxiv:2611.35801</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Neeraj et al.</dc:creator>
+    <description><![CDATA[<p>The authors probe the public <code>ParT_kin</code> checkpoint on JetClass (accuracy 0.746) using top-k SAEs, LEACE, and energy-matched group ablation, each tested against untrained-network and shuffled-activation nulls.</p>
+<ul>
+<li><strong>SAE populations vs. single latents.</strong> At the population level, trained SAEs show clear enrichment. At <code>blocks.7</code>, 7.5% of latents are causal versus 0.37% (shuffled) and 0.27% (random-init), and 14.8% are physics-aligned versus 4.1% and 0.05%. However, no single latent survives BH on all three criteria, even with 4,999 null draws or 10⁶ training jets. Cross-seed replication is the criterion that removes most candidates.</li>
+<li><strong>Concept erasure.</strong> Erasing all known observables at <code>cls_blocks.1</code> drops accuracy to 0.413, against a mean loss of 0.047 for rank-matched random erasers. The claimed concepts and their accuracy losses are:</li>
+<li>EFPs: 0.252</li>
+<li>τ₂₁: 0.170</li>
+<li>τ₃₂: 0.123</li>
+<li>n_const: 0.144</li>
+</ul>
+<p>m_J, m_SD, width and p_TD fail the completeness gate. Group ablation supports reliance on m_J in every SAE configuration and seed.
+- <strong>IRC test.</strong> Under an exact collinear split, the linear readout of m_J moves by R=0.066, while m_J itself moves by 1.4×10⁻⁴. This holds for all IRC-safe readouts, so the model uses IRC-safe information but encodes it unsafely. The same pattern appears in <code>ParT_full</code>, though its soft response is about 10× smaller.
+- <strong>Bound on unknown information.</strong> An MLP trained on the 108 known observables reaches 0.600. The 0.146 gap to ParT is only an upper estimate of what ParT uses beyond them, because the MLP had not saturated.</p>
+<p>Two practical warnings matter for anyone reusing these checkpoints:
+- <strong>weaver-core version.</strong> The 2022 checkpoints load silently into weaver-core 0.5.3, but accuracy drops from 0.79 to 0.27; use 0.4.x.
+- <strong>Mass leakage.</strong> JetClass four-vectors carry generator rest masses, so &ldquo;kinematic&rdquo; means &ldquo;no explicit PID flags&rdquo;, not PID-blind. Setting all masses to zero costs 0.106 in accuracy.</p>
+<p>Caveats: the study covers one dataset (Pythia+Delphes) and has no Herwig comparison. The soft-emission limit at f=10⁻⁵ partly probes out-of-distribution input clipping.</p>]]></description>
+  </item>
+
+  <item>
+    <title>An Emergent Variance Scale in Learned Representations of QCD Jets</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-35092</link>
+    <guid isPermaLink="false">arxiv:2611.35092</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Peiran Li et al.</dc:creator>
+    <description><![CDATA[<p>VAEs with 32-dimensional latents were trained on Pythia u/g jets from 400 GeV color-singlet decays, using two setups: a CNN on images and a Transformer on constituents with a Sinkhorn-EMD loss. In both, the posterior means are nearly uncorrelated while the log-variances move together.</p>
+<ul>
+<li><strong>Common mode in the variances.</strong> On Z+jet, the median off-diagonal |r| among means is about 0.05, while among ln σ² it is 0.948 (particle) and 0.929 (image). The first principal component explains about 94% of the log-variance variation. The scaling exponents b_j cluster near unity with relative spreads of 7% and 10%, so σ_j ≈ e^{a_j/2}U(x).</li>
+<li><strong>Sensitivity to generator parameters.</strong> With encoders frozen, scanning eight Pythia parameters by ±20% shows that the FSR α_s produces by far the largest, roughly linear collective response. On Z+jet the mean slopes are −1.30 and −1.16.</li>
+<li><strong>Not just multiplicity.</strong> Multiplicity-matched RAMBO ensembles give a much smaller response than the α_s scan.</li>
+</ul>
+<p>This is the same interpretability question as <a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a>, approached through generative latent structure instead of tagger internals. The α_s-observable angle is speculative but concrete.</p>
+<p>Caveats:
+- For +10% and +20% α_s, Pythia raises its effective shower cutoff to 0.569 and 0.838 GeV. This effect is folded into the response, although the downward scan avoids it.
+- Four image-model outlier dimensions are excluded from the collective analysis.
+- There is no detector simulation and no second generator.
+- The sensitivity to α_s is not compared quantitatively with standard observables.
+- The mechanism is acknowledged as open.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Beyond two jets: recovering the CP information of QCD radiation in gluon-fusion H→γγ</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-37733</link>
+    <guid isPermaLink="false">arxiv:2611.37733</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Pratik Kafle et al.</dc:creator>
+    <description><![CDATA[<p>This paper uses Fisher information on the CP-odd coupling b_t to show how much is lost by reducing ggF H+jets events to two jets.</p>
+<ul>
+<li><strong>Where the information sits.</strong> Three-parton events are 56% of the selected signal and carry 68% of the information on b_t.</li>
+<li><strong>Loss from two-jet observables.</strong> In those events, the two-leading-jet optimal observables retain 41% of the parton-level information and 27% at reconstruction level.</li>
+<li><strong>Recovery at parton level.</strong> In the same binning, an analytic g g→Hggg optimal observable recovers 82%. ParT and L-GATr reach 90%, equal to the binned exact ratios. The networks are trained by weighted regression on bounded matrix-element targets, and their outputs are made exactly P-odd or P-even by evaluating on x and its azimuthal mirror Px.</li>
+<li><strong>Full analysis.</strong> With backgrounds and systematics, the 68% CL half-width on b_t at 300 fb⁻¹ is:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Observable</th>
+<th>σ(b_t)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Two leading jets</td>
+<td>0.263</td>
+</tr>
+<tr>
+<td>All jets grouped into two</td>
+<td>0.241</td>
+</tr>
+<tr>
+<td>Analytic three-jet observable</td>
+<td>0.227</td>
+</tr>
+<tr>
+<td>Learned (ParT / L-GATr)</td>
+<td>0.210</td>
+</tr>
+</tbody>
+</table>
+<p>The two-leading-jet analysis would need about 56% more luminosity to match the learned observables. Pileup widens the intervals by 33–36% but does not change the ordering.</p>
+<p>ParT and L-GATr agree within 1–2%, so Lorentz equivariance buys nothing here. The authors note that 47% of three-parton events lose their third jet at a 30 GeV threshold, and lowering it to 20 GeV reduces this to 21%.</p>
+<p>This paper is substructure-adjacent rather than central: tokens are reconstructed jets, not constituents, so the IRC problem identified in <a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a> does not directly apply.</p>
+<p>Caveats: the paper works in the heavy-top limit with MLM merging up to three partons, and does not vary the parton-shower model. The NLO reduction of the cos 2Δφ modulation (factor 0.74) enters only as a nuisance parameter. The provided text is truncated in the training section.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Testing and Tuning the Interleaved QCD+QED+EW Angular-Ordered Shower in Herwig 7 (M. R. Masouminia (Durham University) et al.)</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-36403</link>
+    <guid isPermaLink="false">arxiv:2611.36403</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p>The authors run all nine combinations of three AO reconstruction schemes (p_T-, virtuality-, and dot-product+veto-preserving) and three sector choices (QCD, +QED, +EW). They compare against ALEPH, L3, CDF, ATLAS and CMS observables and produce 100 TeV projections.</p>
+<ul>
+<li><strong>Scheme dominates over interleaving.</strong> Bin-wise envelopes show the reconstruction scheme drives the spread, not the interleaving:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Observable</th>
+<th>Interleaving envelope</th>
+<th>Scheme envelope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thrust</td>
+<td>≲4%</td>
+<td>≲24%</td>
+</tr>
+<tr>
+<td>C-parameter</td>
+<td>≲6%</td>
+<td>≲37%</td>
+</tr>
+<tr>
+<td>Ungroomed jet mass</td>
+<td>≲3%</td>
+<td>≲27%</td>
+</tr>
+<tr>
+<td>Jet width</td>
+<td>≲1%</td>
+<td>≲9%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Virtuality-preserving scheme.</strong> It systematically underpopulates hard and wide-angle radiation.</li>
+<li><strong>Grooming.</strong> SoftDrop-groomed mass (β=0, z_cut=0.1) is nearly insensitive to the shower variant.</li>
+<li><strong>Tune.</strong> A 14-parameter tune of shower plus cluster hadronization, with the dot-product scheme fixed, uses four rounds of iteratively shrinking Latin-hypercube scans. Professor was abandoned because of emulator degeneracies. Reduced χ² falls from 5.05 to 3.22 over 6067 bins. The main shifts are:</li>
+<li>FSR α_s: 0.102 → 0.113</li>
+<li>ISR α_s: 0.119 → 0.114</li>
+<li>pTmin: 0.655 → 0.957 GeV</li>
+<li>ClMaxLight: 3.53 → 2.83 GeV</li>
+</ul>
+<p>For substructure users, this is a useful quantification of reconstruction-scheme systematics on ungroomed observables.</p>
+<p>Caveats:
+- Correlated systematics are not profiled, and a 5% theory floor is applied.
+- The pTmin scan range [0.8, 1.2] GeV excludes the old default.
+- The scheme is not tuned jointly.
+- The provided text cuts off before the post-tune validation plots.</p>]]></description>
+  </item>
+
+  <item>
+    <title>A Breath of Fresh Air for Molière: Elastic Scatterings in OO Collisions</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-36569</link>
+    <guid isPermaLink="false">arxiv:2611.36569</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Arjun Srinivasan Kudinoor et al.</dc:creator>
+    <description><![CDATA[<p>These Hybrid Model proceedings cover minimum-bias OO collisions at 5.36 TeV. The model parameters are κ_sc = 0.335 with Molière scattering (0.37 without), K = 15 and a = 10; no OO data were used to set any of them.</p>
+<ul>
+<li><strong>Charged-hadron suppression.</strong> Reproducing the CMS charged-hadron R_OO requires adding 2→2 Molière scattering on top of strongly coupled energy loss and wakes. This is model-dependent evidence for hard scattering off quasiparticles.</li>
+<li><strong>Soft Drop angle.</strong> For R = 0.8 jets (z_cut = 0.2, β = 0, p_T 40–300 GeV), the OO/pp ratio of R_g/R_jet rises above unity at R_g ≳ O(0.1). The onset moves to smaller R_g as jet p_T increases.</li>
+<li><strong>EEC.</strong> The OO/pp EEC ratio exceeds unity for 0.2 ≲ R_L &lt; R_jet. It shows a bump at R_L ∼ 0.3–0.5 that persists when the track cut is raised from 2 to 4 GeV, which should remove wake contributions.</li>
+</ul>
+<p>The physics argument is that selection bias from energy loss, which flips the sign of the R_g modification in PbPb, is weak in OO. That makes the OO/pp &gt; 1 signatures plausibly model-independent. Caveat: all curves are Hybrid Model predictions with statistical bands only.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Unraveling Jet-Medium Interactions with Energy Correlators in Relativistic Oxygen Collisions</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-36574</link>
+    <guid isPermaLink="false">arxiv:2611.36574</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Arjun Srinivasan Kudinoor et al.</dc:creator>
+    <description><![CDATA[<p>This companion to <a href="https://arxiv.org/abs/2611.36569">arXiv:2611.36569</a> adds a semi-analytic pQCD calculation of the two-particle EEC from a single Molière scattering. It uses the Rutherford-like |M|² ∝ (s²+u²)/t², Boltzmann-distributed medium partons, and the requirement |t|,|u| &gt; a m_D².</p>
+<ul>
+<li><strong>Kinematic edge.</strong> Kinematics give θ₃₄ &gt; 2√(2a) m_D/p₁ = 2√(3a) g_s T/p₁. Rescaling by a^{-1/2}(p₁/T) collapses the left edges of all the curves.</li>
+<li><strong>Peak location.</strong> The peak sits at about (1.3–2.5)θ_min, populated by scatterings with s ∼ (2–4)s_min.</li>
+</ul>
+<p>This reproduces the jet-p_T dependence of the Hybrid Model bump. It also exposes an important caveat: the bump&rsquo;s left edge is set by the model&rsquo;s momentum-transfer threshold a, a matching parameter between strongly and weakly coupled interactions, not purely by QGP physics. Extracting a scattering angle from data therefore inherits that model dependence. Other caveats are fixed T, a single scattering, and no hadronization.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Hard Probes of QGP over the Decades</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-37065</link>
+    <guid isPermaLink="false">arxiv:2611.37065</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xin-Nian Wang</dc:creator>
+    <description><![CDATA[<p>This is an opening review talk by X.-N. Wang with no new results. Its relevance to this topic is peripheral and limited to medium response and jet shapes. Points worth noting:</p>
+<ul>
+<li><strong>Jet transport coefficient.</strong> The JET extraction gives q̂/T³ ≈ 4.6 ± 1.2 at RHIC and 3.7 ± 1.4 at the LHC. Information-field Bayesian inference favors a stronger temperature dependence.</li>
+<li><strong>Diffusion wake.</strong> CMS has observed the diffusion wake via a rapidity-asymmetry double difference. The significance exceeds 5σ for dijet gaps of 1.0–1.5 and 1.5–2.0, with quantitative agreement with CoLBT-hydro.</li>
+</ul>
+<p>This contrasts usefully with the Hybrid Model treatment in <a href="https://arxiv.org/abs/2611.36569">arXiv:2611.36569</a> and <a href="https://arxiv.org/abs/2611.36574">arXiv:2611.36574</a>.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Energy-weighted inclusive DIS at NLO in the CGC</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-35376</link>
+    <guid isPermaLink="false">arxiv:2611.35376</guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jichen Pan</dc:creator>
+    <description><![CDATA[<p>This paper presents the first unified NLO CGC calculation of the full-angle one-point energy flow in DIS. It includes quark, antiquark and gluon tags and both photon polarizations, with finite N_c and the FDH scheme.</p>
+<ul>
+<li><strong>Singularities.</strong> UV, soft and final-state collinear poles cancel between real and virtual terms, and the rapidity divergence is absorbed into JIMWLK evolution.</li>
+<li><strong>Cross-check.</strong> The full-angle weighted moment reproduces the known NLO inclusive impact factors.</li>
+</ul>
+<p>It is relevant to the energy-correlator thread, as groundwork for an NLO nucleon energy correlator at small x, but it is not jet substructure proper. The small-angle expansion and NEEC matching are not yet done. The provided text is truncated mid-derivation, and no numerical results were visible to me.</p>]]></description>
+  </item>
 
   <item>
     <title>Continuous Universal Fake Factors for jet-to-tau background estimation</title>
@@ -3255,86 +3459,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Zhong Yang et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (energy-energy correlator, energy correlator, energy correlators) — abstract only, not yet read for a briefing.</em></p>
 <p>The energy-energy correlator (EEC) inside jets is a sensitive observable for studying jet modification in the quark-gluon plasma (QGP). However, its interpretation in heavy-ion collisions remains challenging, requiring a consistent understanding of jet evolution across multiple dynamical scales together with a proper treatment of the background subtraction. In this work, we employ an updated CoLBT-hydro framework in which a medium scale Q_M = 2.0 GeV is introduced to separate the vacuum and in-medium stages of the parton shower, enabling a more self-consistent treatment of jet evolution. Using a theoretical background subtraction within the model, the resulting simulation reproduces the recent CMS measurement of the in-jet EEC, and through a decomposition of different contributions, highlights the impact of medium modification on the observable. To further validate the experimental procedure, we also implement the CMS mixed-event background-subtraction method directly in the simulation and find the results are consistent with those obtained with the theoretical background subtraction. Using p_T-ranked jets in each event, we further investigate the dependence of medium modification on the in-medium path length, reflected in the different EECs of leading and sub-leading jets. Finally, we explore the dependence of the leading-jet EEC on the dijet rapidity gap as a signal of the jet-induced diffusion wake.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Bump Hunting Inside Jets with Energy Correlators</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-28934</link>
-    <guid isPermaLink="false">arxiv:2605.28934</guid>
-    <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lorenzo Ricci et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (energy correlator, energy correlators) — abstract only, not yet read for a briefing.</em></p>
-<p>Energy correlators exhibit well-understood scaling behavior in the collinear limit, governed by perturbative QCD dynamics. We explore how this scaling regime is broken by new physics, converting precise energy correlator measurements into a broadband search for new physics. Under generic assumptions, unitarity and positivity are sufficient to classify and constrain the relevant signatures, which imprint an angular resonance on top of this smoothly scaling background. This converts the search into bump hunting within jets. As a proof of principle, we derive projected LHC sensitivity for a light hadrophilic Z&rsquo;, finding competitive constraints with existing searches.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Neural Scaling Laws for Jet Generation</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-28940</link>
-    <guid isPermaLink="false">arxiv:2605.28940</guid>
-    <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Oz Amram et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet constituents) — abstract only, not yet read for a briefing.</em></p>
-<p>Recently observed empirical scaling laws describe the performance of foundation-type models as three independent key quantities &ndash; dataset size, compute, and model parameters &ndash; are modified. Extracting these scaling laws informs the training of large complex models for which the tuning of hyperparameters in traditional ways is not feasible. This work for the first time explores if scaling laws can also be observed for the task of particle jet generation &ndash; both relevant as a pre-training objective for foundation models and as in-situ simulation by itself. We indeed replicate the key logarithmic scaling law behavior for model-size scaling. Beyond studying the next token prediction validation loss of the generative model, we also study the sliced Wasserstein distance of five physical quantities that are not immediately available to the model during training. Our study shows that this quantity is monotonically related to the next token prediction validation loss, meaning that this loss is indeed a good proxy for the physics performance. For the scaling with dataset size and compute, we observe substantially weaker scaling behavior of both the loss and the sliced Wasserstein distance. We analyze this behavior by introducing the concept of a learnable window, and argue that autoregressive next token prediction on jet constituents exhibits comparatively rapid saturation relative to language-model studies. We discuss possible origins of this behavior, including the stochastic nature of QCD radiation and differences between generative and supervised learning tasks in collider physics.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Particle-Lund Multimodality in Jet Taggers</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-26821</link>
-    <guid isPermaLink="false">arxiv:2605.26821</guid>
-    <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Loukas Gouskos et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (Lund plane, jet taggers, b-jet) — abstract only, not yet read for a briefing.</em></p>
-<p>The Lund plane offers a physics-motivated, hierarchical representation of QCD radiation within jets, while transformer-based taggers have reached state-of-the-art performance by learning directly from raw particle constituents and their pairwise relations. We investigate whether transformers implicitly capture hierarchical QCD structure from constituent-level inputs, or whether explicit physics representations remain complementary. To test this, we introduce PLuM, a multimodal architecture that projects particle constituents and Lund plane splittings into a shared latent space, processing both jointly with a unified transformer. Cross-attention allows the model to probe whether structured QCD information provides discriminating power beyond what particles alone encode. We observe systematic gains for top-quark and H→bb̅ tagging, while finding no comparable improvement for H→cc̅ or H→4q topologies. This selective enhancement suggests that explicit hierarchical information about b-jet formation remains complementary to raw particle representations even in highly expressive architectures, while other topologies are already well-captured at constituent level. For high-impact LHC analyses such as Lorentz-boosted di-Higgs searches in the four b quark final state (HH(4b)), the gains are substantial: at a 25% di-Higgs efficiency working point, PLuM achieves 25% higher background rejection than the baseline. Our results indicate that physically structured representations of QCD radiation retain discriminating value in the transformer era, motivating further study into how different aspects of jet dynamics are encoded by deep learning algorithms.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Search for low-mass resonances decaying to ττ in proton-proton collisions at √(s) = 13.6 TeV</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-25103</link>
-    <guid isPermaLink="false">arxiv:2605.25103</guid>
-    <pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMS Collaboration</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (hadronic tau) — abstract only, not yet read for a briefing.</em></p>
-<p>An inclusive search is presented for spin-zero bosons decaying to ττ in a previously unexplored mass range between 20 and 60 GeV using proton-proton collision data at √(s) = 13.6 TeV, corresponding to an integrated luminosity of 61.9 fb⁻¹ recorded by CMS in 2022-2023. The search is performed using a high-rate trigger stream in combination with a novel low-momentum hadronic tau reconstruction algorithm. No significant excess above the standard model background is observed. Upper limits on the product of the spin-zero resonance production cross section and branching fraction to ττ are set at 95% confidence level between 40 and 400 pb.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Precision physics at the muon collider: m_W and CKM matrix elements</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-21590</link>
-    <guid isPermaLink="false">arxiv:2605.21590</guid>
-    <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ludovica Aperio Bella et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (flavor tagging) — abstract only, not yet read for a briefing.</em></p>
-<p>We examine the potential for a 10~TeV lepton collider to carry out precision measurements of the W boson mass and W boson couplings strength, i.e. the CKM matrix elements. We consider the several W boson production mechanisms and focus on the most copious at 10~TeV, that is effective γW →W, a process viable at both opposite sign and same-sign leptonic colliders. We find that the leptonic W decay channel can hardly be competitive with present determinations, due to lack of rate. The hadronic channel has potential to improve over the current ≃10~MeV from measurements at hadron colliders, motivating detector developments towards high-precision hadronic energy measurements. We find that the precision understanding of the detector response to hadrons can also lead to a determination of the CKM matrix elements. We expect determination of CKM matrix elements surpassing by far the present precision for couplings involving heavy quarks, notably V_cb, avoiding the present bottle-necks due to poor knowledge of hadronic matrix elements needed in low energy extractions of CKM matrix elements. Our findings motivate detector developments towards high-precision hadronic energy measurements and flavor tagging.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Patch Hierarchical Attention Transformer for Efficient Particle Jet Tagging</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-21789</link>
-    <guid isPermaLink="false">arxiv:2605.21789</guid>
-    <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Aaron Wang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet tagging, top tagging) — abstract only, not yet read for a briefing.</em></p>
-<p>Real-time jet tagging is critical for identifying short-lived particle decays in the high-throughput detectors of the Large Hadron Collider, where real-time trigger systems responsible for deciding which collision events to store impose strict latency and accuracy constraints. While transformer architectures achieve the highest jet tagging accuracy when compute is unconstrained, their quadratic self-attention cost makes inference restrictive on trigger budget. Existing efficient variants reduce the computational cost, but hinder the classification performance. To address this limitation, we introduce the Patch Hierarchical Attention Transformer (PHAT-JeT), which combines two mechanisms: a physics-inspired geometric message-passing module that encodes local detector-plane structure, and a hierarchical patch-based attention scheme that computes exact attention within small particle groups while preserving global context through lightweight patch-token communication. Within a restricted budget, PHAT-JeT achieves state-of-the-art accuracy and background rejection among all resource-constrained jet tagging models on four benchmarks (\textsc{hls4ml}, JetClass, Top Tagging, and Quark&ndash;Gluon). Our code is available at https://github.com/aaronw5/PHAT-JeT.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Probing SMEFT Operators through tt̅tt̅ Production with Hyper-Graph Neural Networks at the LHC</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-18382</link>
-    <guid isPermaLink="false">arxiv:2605.18382</guid>
-    <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Amir Subba et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (particle transformer) — abstract only, not yet read for a briefing.</em></p>
-<p>We present a phenomenological study of tt̅tt̅ production in proton-proton collisions at √(s) = 13~TeV, using a Hyper-Graph Neural Network (H-GNN) to discriminate multilepton signal events from the dominant SM backgrounds, namely tt̅W, tt̅Z, tt̅H, tt̅VV, single-top associated production, and diboson and triboson processes. In the H-GNN architecture each event is represented as a hypergraph whose nodes correspond to reconstructed jets and leptons and whose hyperedges encode higher-order correlations among arbitrary subsets of these objects, allowing the network to learn the many-body kinematic structures that characterize the tt̅tt̅ final state. Combining same-sign di-lepton, tri-lepton, and four-lepton channels following a CMS-like event selection, the H-GNN attains an area under the ROC curve of 0.951 for the tt̅tt̅ signal and yields a statistical significance of Z = 9.11 at an integrated luminosity of ℒ = 140 fb⁻¹, to be compared with Z = 8.62 for a SPANet baseline, Z = 7.37 for a Particle Transformer baseline, and Z = 5.13 obtained by the ATLAS analysis, evaluated under identical event selection. We exploit the improved signal extraction to derive one- and two-parameter 95% confidence level limits on the Wilson coefficients of the dimension-six operators 𝒪_Φu, 𝒪⁽¹⁾_tt, 𝒪⁽¹⁾_qq, 𝒪⁽¹⁾_qt, and 𝒪⁽⁸⁾_qt, and we project the expected sensitivity at the HL-LHC integrated luminosities of 1000 fb⁻¹ and 3000 fb⁻¹ with 50% uncertainty on the background estimation.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Quantum enhanced identification of boosted jets with quantum graph neural networks</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-18416</link>
-    <guid isPermaLink="false">arxiv:2605.18416</guid>
-    <pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Parichehr Kangaziankangazi et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (boosted jets) — abstract only, not yet read for a briefing.</em></p>
-<p>We present a quantum enhanced tagger to identify jets with large Lorentz boost at colliders. For the first time, a convolutional quantum graph neural network (QGNN) is designed to discriminate boosted jets arising from hadronic decays of the Z boson, against those produced from gluons with large momentum. The network receives data without any physics-driven refinement, relying solely on the dimensionality reduction. The reduction is performed using a convolutional autoencoder whose performance is improved in the presence of added noise. The latent data are put into a graph format and fed to the QGNN of ten qubits. The autoencoder and the QGNN are trained separately, and simultaneously, and the resulting performances are compared with a classic algorithm based on graph networks. The findings indicate a strong potential of quantum graph networks to reproduce the performance of classical methods.</p>]]></description>
   </item>
 
 </channel>
