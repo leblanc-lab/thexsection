@@ -7,7 +7,27 @@
   <description>Computer vision and pattern recognition</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Gradient-Aware Optimal Transport for Flow Matching</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2611-40590</link>
+    <guid isPermaLink="false">arxiv:2611.40590</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Eungyeol Han et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Flow Matching (FM) trains on source-target couplings, which define its training paths and velocity targets. Independent coupling can lead to curved trajectories, while minibatch Optimal Transport (OT) encourages straighter flows by minimizing squared Euclidean transport costs. Recent methods use the model&rsquo;s prediction error to guide coupling selection. However, neither criterion directly assesses how a coupling contributes to model learning. We present counterexamples in which two couplings have identical marginals, geometric costs, and prediction errors at every flow time, yet lead to different learning effects. To address this, we propose GOT-FM, a gradient-aware coupling framework whose transport cost measures how changing the coupling affects an FM loss after an optimizer update. To make this cost tractable, we differentiate the post-update loss with respect to the coupling, which yields one cost per source-target pair, and use it to rank a finite pool of feasible couplings. We experimentally demonstrate that GOT-FM consistently improves image quality in few-step generation.</p>]]></description>
+  </item>
+
+  <item>
+    <title>MURIS: A Map-Centric Multimodal Model and Benchmark for Indoor Spatial Reasoning</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2611-41423</link>
+    <guid isPermaLink="false">arxiv:2611.41423</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ming-Ming Yu et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Yi Chen) — original abstract; no AI summary.</em></p>
+<p>Maps provide compact spatial memory for multi-room exploration and long-horizon navigation, yet current spatial intelligence benchmarks predominantly focus on egocentric observations or reduce maps to lossy text and discrete choices. To advance Map Understanding and Reasoning in Indoor Spaces (MURIS), we introduce MURIS-Bench, a benchmark for direct visual-map reasoning through three continuous-coordinate tasks: ego-to-map localization (where am I), spatial language grounding (where to go), and path planning (how to get there). To support data-driven map reasoning, we develop a scalable pipeline that converts simulator and scan metadata into geometrically verified supervision, producing MURIS-Instruct with 186,646 synthetic and scan-derived examples. We evaluate 20 open-weight and proprietary MLLM configurations across synthetic and scan-derived environments, establishing a broad capability profile for direct visual-map reasoning. General-purpose MLLMs retain near-zero strict pose accuracy, while coarse semantic grounding and approximate route generation do not consistently translate into metric precision or collision-free execution. Controlled same-backbone experiments with MURIS further show that map-specific supervision can substantially improve these capabilities without task-specific architectural modules, while mixed-source training preserves synthetic performance and strengthens scan-domain generalization. Data-scale and difficulty analyses show that localization improves rapidly with supervision, while instance ambiguity and obstacle-constrained geometry remain the main grounding and planning challenges.</p>]]></description>
+  </item>
 
   <item>
     <title>Groups Shape Futures, Futures Define Groups: Hypothesis-Conditioned Hypergraph Flow Matching for Collective Motion Forecasting</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">D. Doutsas et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>We propose a novel approach based on optimal transport (OT) for tackling the problem of highly mixed data in blind hyperspectral unmixing. Our method constrains the distribution of the estimated abundance matrix to resemble a targeted Dirichlet distribution more closely. The novelty lies in using OT to measure the discrepancy between the targeted and true abundance distributions, which we incorporate as a regularization term in our optimization problem. We demonstrate the efficiency of our method through a case study involving an unsupervised deep learning approach. Our experiments show that the proposed approach allows for a better estimation of the endmembers in the presence of highly mixed data, while displaying robustness to the choice of target abundance distribution.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Gaussian Herding across Pens: An Optimal Transport Perspective on Global Gaussian Reduction for 3DGS</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2506-09534</link>
-    <guid isPermaLink="false">arxiv:2506.09534</guid>
-    <pubDate>Tue, 23 Sep 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tao Wang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>3D Gaussian Splatting (3DGS) has emerged as a powerful technique for radiance field rendering, but it typically requires millions of redundant Gaussian primitives, overwhelming memory and rendering budgets. Existing compaction approaches address this by pruning Gaussians based on heuristic importance scores, without global fidelity guarantee. To bridge this gap, we propose a novel optimal transport perspective that casts 3DGS compaction as global Gaussian mixture reduction. Specifically, we first minimize the composite transport divergence over a KD-tree partition to produce a compact geometric representation, and then decouple appearance from geometry by fine-tuning color and opacity attributes with far fewer Gaussian primitives. Experiments on benchmark datasets show that our method (i) yields negligible loss in rendering quality (PSNR, SSIM, LPIPS) compared to vanilla 3DGS with only 10% Gaussians; and (ii) consistently outperforms state-of-the-art 3DGS compaction techniques. Notably, our method is applicable to any stage of vanilla or accelerated 3DGS pipelines, providing an efficient and agnostic pathway to lightweight neural rendering. The code is publicly available at https://github.com/DrunkenPoet/GHAP</p>]]></description>
-  </item>
-
-  <item>
-    <title>Pre-training CLIP against Data Poisoning with Optimal Transport-based Matching and Alignment</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2509-18717</link>
-    <guid isPermaLink="false">arxiv:2509.18717</guid>
-    <pubDate>Tue, 23 Sep 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tong Zhang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>Recent studies have shown that Contrastive Language-Image Pre-training (CLIP) models are threatened by targeted data poisoning and backdoor attacks due to massive training image-caption pairs crawled from the Internet. Previous defense methods correct poisoned image-caption pairs by matching a new caption for each image. However, the matching process relies solely on the global representations of images and captions, overlooking fine-grained features of visual and textual features. It may introduce incorrect image-caption pairs and harm the CLIP pre-training. To address their limitations, we propose an Optimal Transport-based framework to reconstruct image-caption pairs, named OTCCLIP. We propose a new optimal transport-based distance measure between fine-grained visual and textual feature sets and re-assign new captions based on the proposed optimal transport distance. Additionally, to further reduce the negative impact of mismatched pairs, we encourage the inter- and intra-modality fine-grained alignment by employing optimal transport-based objective functions. Our experiments demonstrate that OTCCLIP can successfully decrease the attack success rates of poisoning attacks. Also, compared to previous methods, OTCCLIP significantly improves CLIP&rsquo;s zero-shot and linear probing performance trained on poisoned datasets.</p>]]></description>
   </item>
 
 </channel>

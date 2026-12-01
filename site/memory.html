@@ -38,128 +38,150 @@ digest thinks with. Read these to catch up after time away.</p>
 <article class="issue tier">
   <p class="kicker">The last seven days of postings, compressed.</p>
   <h2 class="issue-date">This week</h2>
-  <h1 id="the-cross-section-rolling-synthesis-week-ending-2026-11-30">The Cross Section: rolling synthesis, week ending 2026-11-30</h1>
-<p>The week&rsquo;s strongest thread was <strong>verification</strong>: proving that an output is right, not just that it was produced. It showed up in three ways. AI agents were scored against sealed injection tests rather than code inspection. Dark-matter and PTA results were stress-tested against assumptions usually left implicit. The look-elsewhere effect got a reference review just as the list of unclosed excesses grows. Model-building for the LZ 248 keV event continued, while the solar-capture bound still goes mostly unaddressed. Precision-theory and parton-extraction work kept arriving, and open data got two sharp demonstrations: one on CMS, one reviving DELPHI&rsquo;s archive.</p>
+  <h1 id="the-cross-section-rolling-synthesis-week-ending-2026-12-01">The Cross Section: rolling synthesis, week ending 2026-12-01</h1>
+<p>The week&rsquo;s sharpest movement was in <strong>statistical bookkeeping</strong>. A look-elsewhere review, a census of unsearched LHC signatures and a public excess catalogue landed within six days. Together they turn &ldquo;what counts as elsewhere&rdquo; into something countable, just as the open-excess list keeps growing. <strong>Agent tooling</strong> kept converging on one design, deterministic verifiers gating LLM proposals, and the gate is now being built into the tools themselves. <strong>LZ event models</strong> continued to multiply, still mostly without addressing solar capture. Two inverse problems hardened: <strong>Minkowski-space parton physics</strong> (tensor networks) and <strong>GPD extraction</strong> (provably non-unique pointwise). Precision flavour stayed quiet but got sharper. The PTA phase-transition case remains hostage to binary hardening times.</p>
 <h2 id="running-themes">Running themes</h2>
 <ul>
-<li><strong>Agents graded by verifiable output (heating up).</strong> HEP-Ex-Bench <a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a> runs agent-built workflows on sealed CMS open data with injected signals. Gemini 4 Argon scored 60% of the expert reference, GPT 6 Astra 38% and Claude Opus 5.5 31%. The rankings will date; the injection design is the lasting part. CANON <a href="https://arxiv.org/abs/2611.33100">arXiv:2611.33100</a> repeats the agent-plus-deterministic-verifier pattern from Petit Rosas (11-23) for canonical bases. Devoto et al. <a href="https://arxiv.org/abs/2611.33279">arXiv:2611.33279</a> (NNLO subtraction code) and NuSrcAgent <a href="https://arxiv.org/abs/2611.33324">arXiv:2611.33324</a> (IceCube reproduction) extend the pattern. The working standard is Alimena&rsquo;s evidence-over-code criterion (11-19).</li>
-<li><strong>Auditing quiet assumptions (heating up).</strong></li>
-<li><strong>Halo anisotropy</strong> <a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a> moves LZ limits by up to 10× below 15 GeV.</li>
-<li><strong>Resonant freeze-out without kinetic equilibrium</strong> <a href="https://arxiv.org/abs/2611.28230">arXiv:2611.28230</a> shifts relic couplings by up to 10×.</li>
-<li><strong>PTA fit stress test.</strong> Tasillo&rsquo;s 20-variation test <a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a> finds the GW template choice dominates the inferred scale.</li>
-<li><strong>Look-elsewhere review.</strong> Grosso et al. <a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a> leave two points unsettled: what counts as &ldquo;elsewhere,&rdquo; and post-selection bias in ML searches.</li>
-<li><strong>LZ 248 keV model proliferation (steady, unresolved).</strong> New this week: a deflected-AMSB higgsino <a href="https://arxiv.org/abs/2611.33787">arXiv:2611.33787</a>, which names solar capture as a test; dimension-five endothermic leptophilic scattering <a href="https://arxiv.org/abs/2611.34438">arXiv:2611.34438</a>; and 2→3 scattering <a href="https://arxiv.org/abs/2611.35653">arXiv:2611.35653</a>. The last two never mention solar capture.</li>
-<li><strong>Partons from Hamiltonians and ill-posed inversions (heating up).</strong> Three Minkowski-space tensor-network PDF papers appeared in two days: <a href="https://arxiv.org/abs/2611.31749">arXiv:2611.31749</a>, <a href="https://arxiv.org/abs/2611.31745">arXiv:2611.31745</a> and <a href="https://arxiv.org/abs/2611.33280">arXiv:2611.33280</a>. On GPDs, finite elements make the shadow-GPD problem ill-conditioned rather than non-invertible <a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a>. The pixel-GPD Bayesian approach <a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a> confirms there is no pointwise uniqueness.</li>
-<li><strong>Jet observables: IRC safety under pressure (steady).</strong> Particle Transformer uses IRC-safe information but does not encode it in an IRC-safe way <a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a>, echoing Bonnet-Guerrini (11-23). Time-weighted energy correlators are IR unsafe at two loops <a href="https://arxiv.org/abs/2611.34886">arXiv:2611.34886</a>. Positivity bounds now constrain multi-point EECs <a href="https://arxiv.org/abs/2611.31587">arXiv:2611.31587</a>.</li>
-<li><strong>Precision loop technology (steady).</strong> Calabi–Yau and elliptic kernels cover all non-polylogarithmic constants of the planar four-loop electron <span class="arithmatex">\(g-2\)</span> <a href="https://arxiv.org/abs/2611.32854">arXiv:2611.32854</a>. IBP-free canonical differential equations come from intersection numbers <a href="https://arxiv.org/abs/2611.32544">arXiv:2611.32544</a>.</li>
+<li>
+<p><strong>Significance bookkeeping (heating).</strong> Grosso et al. <a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a> reviewed look-elsewhere from Gross–Vitells to ML searches. It left two points open: what counts as &ldquo;elsewhere,&rdquo; and ML post-selection bias with no analytic correction. Five days later, Niedziela <a href="https://arxiv.org/abs/2611.38131">arXiv:2611.38131</a> supplied a programme-level denominator: 570 unsearched 2–4-object signatures, 69 of which arise in simplified BSM models. Soffi <a href="https://arxiv.org/abs/2611.40953">arXiv:2611.40953</a> added a filterable catalogue linking reported excesses to their counterpart searches. Expect future excess claims to be judged against these.</p>
+</li>
+<li>
+<p><strong>Agents behind deterministic gates (heating).</strong> CANON <a href="https://arxiv.org/abs/2611.33100">arXiv:2611.33100</a> used independent verifiers to force retries in canonical-basis construction, following Petit Rosas&rsquo;s design (11-23). DiaGen <a href="https://arxiv.org/abs/2611.41668">arXiv:2611.41668</a> now offers byte-identical output as a built-in verifiable component. ADROIT <a href="https://arxiv.org/abs/2611.38197">arXiv:2611.38197</a> delegates the physics to established codes. Maier et al. <a href="https://arxiv.org/abs/2611.41264">arXiv:2611.41264</a> add an acceptance test with known truth to weight editing, and all 18 CP-odd-Higgs networks improved. The open gap is outcome reporting: Devoto et al. <a href="https://arxiv.org/abs/2611.33279">arXiv:2611.33279</a> (LLM-written NNLO subtraction) gives no verdict against the human reference.</p>
+</li>
+<li>
+<p><strong>LZ event model-building (steady; scrutiny tightening).</strong> This week brought three more models: Li et al. <a href="https://arxiv.org/abs/2611.33787">arXiv:2611.33787</a>, Biondini et al. <a href="https://arxiv.org/abs/2611.34438">arXiv:2611.34438</a> and Fang et al. <a href="https://arxiv.org/abs/2611.35653">arXiv:2611.35653</a>. Only Li mentions solar capture, the bound that killed September&rsquo;s consensus higgsino. LZ&rsquo;s own DD calibration <a href="https://arxiv.org/abs/2611.41671">arXiv:2611.41671</a> finds nuclear-recoil fluctuations exceed current models but doesn&rsquo;t discuss the 248 keV event. Yaguna <a href="https://arxiv.org/abs/2611.40076">arXiv:2611.40076</a> sets a ceiling: even XLZD likely can&rsquo;t distinguish multi-component DM above ~30 GeV.</p>
+</li>
+<li>
+<p><strong>Partons from Hamiltonians; GPDs as an inverse problem (heating).</strong> Three Minkowski-space tensor-network PDF papers appeared in two days: <a href="https://arxiv.org/abs/2611.31749">arXiv:2611.31749</a>, <a href="https://arxiv.org/abs/2611.31745">arXiv:2611.31745</a> and <a href="https://arxiv.org/abs/2611.33280">arXiv:2611.33280</a>. On GPDs, Čuić et al. <a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a> turned the shadow-GPD problem from non-invertible into ill-conditioned. Yu et al. <a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a> confirmed that GPDs are never uniquely determined pointwise, even with an exactly solvable linear Bayesian setup.</p>
+</li>
+<li>
+<p><strong>Precision flavour, quiet but sharper (steady).</strong> NNLO <span class="arithmatex">\(B_c\)</span> form factors arrived twice. Tao et al. <a href="https://arxiv.org/abs/2611.34263">arXiv:2611.34263</a> put <span class="arithmatex">\(R(J/\psi)=0.2836\)</span> between lattice and LHCb. Shi <a href="https://arxiv.org/abs/2611.40172">arXiv:2611.40172</a> moved the helicity-interference moment toward lattice. Belle/Belle II <span class="arithmatex">\(B^0\to\rho^0\gamma\)</span> <a href="https://arxiv.org/abs/2611.40150">arXiv:2611.40150</a> is SM-consistent. Capolupo et al. <a href="https://arxiv.org/abs/2611.39980">arXiv:2611.39980</a> excluded the sign-reversed <span class="arithmatex">\(S_3\)</span> solution for <span class="arithmatex">\(C_9\)</span>.</p>
+</li>
+<li>
+<p><strong>PTA phase transitions (steady).</strong> Tasillo <a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a> stress-tested a fit across 20 modelling and data variations. The GW template dominates the inferred scale, and the phase-transition preference clears 3σ only if binaries take more than ~5 Gyr to harden. That is close to Bringmann et al.&rsquo;s 6.5 Gyr (11-19).</p>
+</li>
 </ul>
 <h2 id="turning-points">Turning points</h2>
 <ul>
-<li><strong>First injection-tested analysis benchmark</strong> <a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>. Agent analysis claims now have a falsifiable yardstick.</li>
-<li><strong>The <span class="arithmatex">\(V_{ud}\)</span> floor is nuclear, not QED.</strong> Two-loop β-decay QED cuts the neutron <span class="arithmatex">\(\delta_R\)</span> uncertainty about 70× <a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a>. The limit remains Novario&rsquo;s ~6×10⁻⁴ contact term (11-17).</li>
-<li><strong>The PTA phase-transition verdict hinges on binary hardening.</strong> The preference clears 3σ only if hardening takes more than ~5 Gyr <a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a>, consistent with Bringmann&rsquo;s 6.5 Gyr (11-19).</li>
-<li><strong>Signature-agnostic L1 selection fits the latency budget.</strong> Examples: a 147 ns learned encoder <a href="https://arxiv.org/abs/2611.28355">arXiv:2611.28355</a> and a 42.8 ns symbolic anomaly detector <a href="https://arxiv.org/abs/2611.30896">arXiv:2611.30896</a>. The AXOL1TL and GELATO anomaly triggers are already running in Run 3 <a href="https://arxiv.org/abs/2611.31311">arXiv:2611.31311</a>.</li>
-<li><strong>LEP archive reopened.</strong> DELPHI&rsquo;s bottom flux <a href="https://arxiv.org/abs/2611.35115">arXiv:2611.35115</a> and the companion <span class="arithmatex">\(\sin^2\theta_{\rm eff}\)</span> Letter <a href="https://arxiv.org/abs/2611.35105">arXiv:2611.35105</a> introduce a jet-free observable on an EDM4hep pipeline. This is a feasibility study at 10.6% relative precision.</li>
+<li><strong><span class="arithmatex">\(V_{ud}\)</span> budget isn&rsquo;t in QED.</strong> Cao et al. <a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a> cut the neutron radiative-correction error by 70×, and superallowed <span class="arithmatex">\(\alpha^2\)</span> terms are the expected size. The floor stays nuclear, at Novario&rsquo;s ~6×10⁻⁴ (11-17).</li>
+<li><strong>EDMs as a clean CKM probe.</strong> D&rsquo;Ambrosio et al. <a href="https://arxiv.org/abs/2611.34856">arXiv:2611.34856</a> showed the large two-photon paramagnetic piece conserves CP. This puts EDMs on a B-free kaon CKM plane.</li>
+<li><strong>Correlator caveat.</strong> Yu <a href="https://arxiv.org/abs/2611.34886">arXiv:2611.34886</a> showed time-weighted energy correlators are IR unsafe at two loops. Any timing-based correlator measurement must address this.</li>
+<li><strong>Interpretability with nulls.</strong> Neeraj et al. <a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a> found the ParT uses IRC-safe information but doesn&rsquo;t encode it IRC-safely. This echoes Bonnet-Guerrini (11-23) and sets a methodological bar.</li>
+<li><strong>Archive revival.</strong> DELPHI 1994 open data yielded the first bottom-flux measurement and a <span class="arithmatex">\(\sin^2\theta_{\rm eff}\)</span> extraction (<a href="https://arxiv.org/abs/2611.35115">arXiv:2611.35115</a>, <a href="https://arxiv.org/abs/2611.35105">arXiv:2611.35105</a>). It is a feasibility result at 10.6% <span class="arithmatex">\(A_{FB}\)</span> precision.</li>
+<li><strong>Free sensitivity.</strong> Fonoll et al. <a href="https://arxiv.org/abs/2611.38175">arXiv:2611.38175</a> showed sidereal-phase scheduling gains 10× for FLASH and 4× for BabyIAXO with no hardware change.</li>
 </ul>
 <h2 id="open-questions">Open questions</h2>
 <ul>
-<li><strong>LZ event vs. solar capture.</strong> Will any new model confront the bound that has excluded the higgsino reading since Pospelov? Anisotropic halos give kinematic access for higgsino splittings, but the authors stress this does not establish viability <a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a>.</li>
-<li><strong>Unclosed excesses and look-elsewhere.</strong> The ATLAS 3.5σ instanton-like excess has no look-elsewhere treatment. Keshet&rsquo;s triads (2.8σ blind, 6.1σ combined) are unresolved. Watch for whether practice changes after <a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>.</li>
-<li><strong>Mass ordering.</strong> T2K&rsquo;s Gd-loaded update <a href="https://arxiv.org/abs/2611.32106">arXiv:2611.32106</a> favours normal ordering but quotes no significances. It bears on the 1.9σ global hint (Machado, 11-11).</li>
-<li><strong>Toponium.</strong> Djouadi&rsquo;s complex-<span class="arithmatex">\(\kappa\)</span> interference <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a> extends Monday&rsquo;s toponium paper <a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>. The <span class="arithmatex">\(t\bar t\)</span>-threshold reanalysis <a href="https://arxiv.org/abs/2611.36746">arXiv:2611.36746</a> includes no pseudoscalar, so the interference requirement is still untested.</li>
-<li><strong>Heavy-quark <span class="arithmatex">\(A_{FB}\)</span> tension.</strong> It is not settled by the DELPHI result, so watch for a calibrated tagger or SLC follow-up.</li>
-<li><strong>Agent verdicts still missing.</strong> Devoto et al. <a href="https://arxiv.org/abs/2611.33279">arXiv:2611.33279</a> give no comparison outcome.</li>
-<li><strong>Smaller hints to track.</strong></li>
-<li>CMS&rsquo;s 146 GeV <span class="arithmatex">\(e\mu\)</span> excess, with an FCC-ee probe in <a href="https://arxiv.org/abs/2611.31388">arXiv:2611.31388</a>.</li>
-<li>ACT DR6 birefringence, β = 0.204°±0.058° <a href="https://arxiv.org/abs/2611.37678">arXiv:2611.37678</a>.</li>
-<li><span class="arithmatex">\(R(J/\psi)\)</span> falling between lattice and LHCb <a href="https://arxiv.org/abs/2611.34263">arXiv:2611.34263</a>.</li>
+<li><strong>ATLAS 3.5σ instanton-like excess.</strong> It has no look-elsewhere discussion. Watch whether the new census and catalogue get applied to it.</li>
+<li><strong>Neutrino ordering.</strong> T2K&rsquo;s first Gd-loaded data (<a href="https://arxiv.org/abs/2611.32106">arXiv:2611.32106</a>) still favours normal ordering but quotes no significances. The bearing on Machado&rsquo;s 1.9σ global hint (11-11) is unresolved.</li>
+<li><strong>LZ event.</strong> Do models survive solar capture, and do LZ&rsquo;s excess recoil fluctuations matter for the event?</li>
+<li><strong>Heavy-quark <span class="arithmatex">\(A_{FB}\)</span> tension.</strong> Can bottom-flux precision improve enough to bite?</li>
+<li><strong>Toponium interference.</strong> Desai et al. <a href="https://arxiv.org/abs/2611.36746">arXiv:2611.36746</a> doesn&rsquo;t test the pseudoscalar interference requirement from <a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>. Djouadi <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a> extends the same complex <span class="arithmatex">\(\kappa\)</span> to heavy MSSM Higgs searches, where interference matters mainly at HL-LHC.</li>
+<li><strong>Smaller live items:</strong></li>
+<li>CMS 146 GeV <span class="arithmatex">\(e\mu\)</span> excess: FCC-ee reach in <a href="https://arxiv.org/abs/2611.31388">arXiv:2611.31388</a>.</li>
+<li>Ne+Ne/O+O <span class="arithmatex">\(\langle p_T\rangle\)</span> ratio at 6.6σ: <a href="https://arxiv.org/abs/2611.32516">arXiv:2611.32516</a>.</li>
+<li>ACT DR6 birefringence, β = 0.204°±0.058°: <a href="https://arxiv.org/abs/2611.37678">arXiv:2611.37678</a>.</li>
+<li><span class="arithmatex">\(X(2370)\)</span>: a third argument against the glueball reading, <a href="https://arxiv.org/abs/2611.40963">arXiv:2611.40963</a>.</li>
+<li>Top-mass colour-reconnection calibration only valid within one tune: <a href="https://arxiv.org/abs/2611.40436">arXiv:2611.40436</a>.</li>
 </ul>
 <h2 id="recurring-references">Recurring references</h2>
 <ul>
-<li><a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>: HEP-Ex-Bench. It reappeared in the 11-25 listing and anchors the agents thread.</li>
-<li><a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>: the toponium <span class="arithmatex">\(\kappa\)</span> formalism. It reappeared in the 11-25 listing and was extended by <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a>.</li>
-<li><a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a>: halo anisotropy, the LZ-limit and higgsino-access anchor.</li>
-<li><a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>: the look-elsewhere reference for future significance debates.</li>
-<li><a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a>: the PTA stress-test template.</li>
-<li><a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a> and <a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a>: the paired limits on GPD extraction.</li>
-<li><a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a>: the interpretability standard (null controls) and the IRC-encoding result.</li>
-<li><a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a>: the <span class="arithmatex">\(V_{ud}\)</span> radiative-correction benchmark.</li>
-<li><a href="https://arxiv.org/abs/2611.32854">arXiv:2611.32854</a>: the four-loop <span class="arithmatex">\(g-2\)</span> geometric input.</li>
+<li><a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>: look-elsewhere review, anchor for significance debates</li>
+<li><a href="https://arxiv.org/abs/2611.38131">arXiv:2611.38131</a>: unsearched-signature census</li>
+<li><a href="https://arxiv.org/abs/2611.33100">arXiv:2611.33100</a>: CANON, deterministic-gate agent design</li>
+<li><a href="https://arxiv.org/abs/2611.41668">arXiv:2611.41668</a>: DiaGen as verifiable component</li>
+<li><a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a>: GPD ill-conditioning</li>
+<li><a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a>: GPD pixel/finite-element extraction</li>
+<li><a href="https://arxiv.org/abs/2611.34263">arXiv:2611.34263</a>: NNLO <span class="arithmatex">\(B_c\)</span> form factors, <span class="arithmatex">\(R(J/\psi)\)</span></li>
+<li><a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a>: PTA stress test, hardening threshold</li>
+<li><a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>: toponium <span class="arithmatex">\(\kappa\)</span> formalism, reappeared mid-week</li>
+<li><a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>: HEP-Ex-Bench, reappeared mid-week</li>
+<li><a href="https://arxiv.org/abs/2611.32854">arXiv:2611.32854</a>: Calabi–Yau periods in four-loop electron <span class="arithmatex">\(g-2\)</span> (the four-loop integral thread, with <a href="https://arxiv.org/abs/2611.32544">arXiv:2611.32544</a>)</li>
 </ul>
 </article>
 
 <article class="issue tier">
   <p class="kicker">The month's trajectories.</p>
   <h2 class="issue-date">This month</h2>
-  <h1 id="the-cross-section-rolling-synthesis-month-ending-2026-09-30">The Cross Section: Rolling Synthesis, month ending 2026-09-30</h1>
-<p>September belonged to a single LZ nuclear recoil: one 248 keV event at 2.6σ (<a href="https://arxiv.org/abs/2609.02823">arXiv:2609.02823</a>). The theory response ran a full arc. It started with a consensus model, saw that model excluded, scattered into evasion strategies and then revived at high volume. Solar capture became the constraint every model is built around. Several other trajectories gained ground. Precision QCD became a center of gravity from mid-month. Flavor physics flipped from an LFU anomaly to a <span class="arithmatex">\(|V_{cb}|\)</span> puzzle. Spectroscopy had its strongest run of the season. The axion program widened from lattice work into detection and cosmology. ML tooling moved steadily up the stack, from agents to inference. The overall mood was consolidation: anomalies were mostly being settled by bounds rather than amplified.</p>
+  <h1 id="the-cross-section-monthly-synthesis-november-2026">The Cross Section: Monthly synthesis, November 2026</h1>
+<p>November&rsquo;s defining habit was <strong>auditing uncertainties the field had treated as settled</strong>. That covered fit identifiability, how expected limits are built, the inputs to GW forecasts, superradiance cloud sizes, and default references (YR4 gave way to YR5, and LHCb published a new γ). Two live threads ran through the month. The LZ 248 keV event attracted more and more models while its key cross-check, solar capture, was increasingly skipped. The tt̄ threshold excess ended the month reframed as an interference problem. Neutrino ordering became an interaction-modeling problem. AI agents emerged late, with verifiability as the dividing line. <em>Coverage: weekly syntheses run through 11-26. Days 11-12 and 11-27 to 11-30 were not summarized.</em></p>
 <h2 id="running-themes">Running themes</h2>
-<p><strong>LZ inelastic dark matter (heating → fading → revived; always shaped by solar capture).</strong>
-- <strong>W36, consensus:</strong> Groups converged on a ~1.1 TeV endothermic higgsino with ~300–370 keV splitting (<a href="https://arxiv.org/abs/2609.01504">arXiv:2609.01504</a>, <a href="https://arxiv.org/abs/2609.01583">arXiv:2609.01583</a>).
-- <strong>Exclusion:</strong> Pospelov&rsquo;s solar-capture + IceCube bound excluded that reading (<a href="https://arxiv.org/abs/2609.02775">arXiv:2609.02775</a>). Bose pushed the splitting bound to ≳557 keV (<a href="https://arxiv.org/abs/2609.07807">arXiv:2609.07807</a>).
-- <strong>W37, evasion:</strong> The thermal higgsino survives only at 10⁵–10⁶ GeV (Langhoff <a href="https://arxiv.org/abs/2609.09385">arXiv:2609.09385</a>). The exothermic reframing gave the main escape route (Dent <a href="https://arxiv.org/abs/2609.04673">arXiv:2609.04673</a>).
-- <strong>W38, cooling:</strong> The thread thinned to cosmological survival strategies, including An&rsquo;s endo/exo selection (<a href="https://arxiv.org/abs/2609.17412">arXiv:2609.17412</a>).
-- <strong>W39, revival:</strong> Output rose to 5–7 papers a day, each built to dodge solar capture (<a href="https://arxiv.org/abs/2609.21823">arXiv:2609.21823</a>). Examples include confining sectors and Murayama&rsquo;s 11–20 TeV inert doublet (<a href="https://arxiv.org/abs/2609.28819">arXiv:2609.28819</a>).
-- <strong>Lesson repeated all month:</strong> The event&rsquo;s kinematics pin down mass and splitting, and astrophysics then decides which models survive.</p>
-<p><strong>Precision QCD and nucleon structure (heating since W38).</strong>
-- Four-loop non-singlet splitting functions (<a href="https://arxiv.org/abs/2609.17267">arXiv:2609.17267</a>).
-- First GPD review in two decades (<a href="https://arxiv.org/abs/2609.19544">arXiv:2609.19544</a>) and lattice GPDs near <span class="arithmatex">\(x=\pm\xi\)</span> (<a href="https://arxiv.org/abs/2609.20545">arXiv:2609.20545</a>).
-- W39 added three-loop massive form factors (<a href="https://arxiv.org/abs/2609.22034">arXiv:2609.22034</a>) and a four-loop massive cusp anomalous dimension (<a href="https://arxiv.org/abs/2609.23247">arXiv:2609.23247</a>).
-- Much of this work is aimed at the EIC and FCC.</p>
-<p><strong>Flavor: from LFU tension to <span class="arithmatex">\(|V_{cb}|\)</span> puzzle (pivoting).</strong>
-- The exact-<span class="arithmatex">\(m_c\)</span> NNLO calculation of B→Xsγ made the radiative sector fully consistent with the SM (<a href="https://arxiv.org/abs/2608.29863">arXiv:2608.29863</a>).
-- Belle II&rsquo;s <span class="arithmatex">\(R(D^*)=0.242\)</span> (<a href="https://arxiv.org/abs/2609.21947">arXiv:2609.21947</a>) then eased the semileptonic side.
-- The tension migrated to inclusive vs exclusive <span class="arithmatex">\(|V_{cb}|\)</span> (<a href="https://arxiv.org/abs/2609.28752">arXiv:2609.28752</a> vs <a href="https://arxiv.org/abs/2608.24332">arXiv:2608.24332</a>). The inclusive fit quality is poor.</p>
-<p><strong>Hadron spectroscopy (heating).</strong>
-- W38: f0(980) was triangulated as a scale-dependent state from three independent methods.
-- W39: LHCb observed <span class="arithmatex">\(\Omega_{cc}^+\)</span> at 8.7σ (<a href="https://arxiv.org/abs/2609.21921">arXiv:2609.21921</a>) and a light exotic beauty-strange state at &gt;7σ (<a href="https://arxiv.org/abs/2609.25178">arXiv:2609.25178</a>). BESIII observed <span class="arithmatex">\(\eta(2600)\)</span> (<a href="https://arxiv.org/abs/2609.25158">arXiv:2609.25158</a>).</p>
-<p><strong>Axions and strong CP (steady-to-heating, widening).</strong>
-- Lattice: a second <span class="arithmatex">\(\bar g_0\)</span> determination (<a href="https://arxiv.org/abs/2609.04129">arXiv:2609.04129</a>).
-- Detection: high-temperature-superconductor and higher-order-mode haloscopes (<a href="https://arxiv.org/abs/2609.08144">arXiv:2609.08144</a>, <a href="https://arxiv.org/abs/2609.09717">arXiv:2609.09717</a>).
-- Cosmology: JWST limits exclude 0.5–2.5 eV QCD-axion dark matter (<a href="https://arxiv.org/abs/2609.10674">arXiv:2609.10674</a>).
-- Late-month benchmark: lattice <span class="arithmatex">\(\mathcal{C}_{\rm QCD}=1.965(35)\)</span> (<a href="https://arxiv.org/abs/2609.22698">arXiv:2609.22698</a>).</p>
-<p><strong>ML and statistics tooling (steady, climbing the stack).</strong>
-- Agentic standards came first: HEPToolBench (<a href="https://arxiv.org/abs/2608.28232">arXiv:2608.28232</a>) and versioned scientific operations (<a href="https://arxiv.org/abs/2609.00107">arXiv:2609.00107</a>).
-- Autodiff reached the inference layer: IRIS-HEP blueprint (<a href="https://arxiv.org/abs/2609.19992">arXiv:2609.19992</a>).
-- SBI was then applied to a live physics question (<a href="https://arxiv.org/abs/2609.26965">arXiv:2609.26965</a>).</p>
+<ul>
+<li><strong>Uncertainty self-audit (heating, month-long).</strong></li>
+<li>It began with identifiability papers (<a href="https://arxiv.org/abs/2611.04600">arXiv:2611.04600</a>, <a href="https://arxiv.org/abs/2611.06129">arXiv:2611.06129</a>) and spread to lattice and quantum-information fits (<a href="https://arxiv.org/abs/2611.10773">arXiv:2611.10773</a>, <a href="https://arxiv.org/abs/2611.08586">arXiv:2611.08586</a>).</li>
+<li>It then reached experimental practice: 99.2% of ATLAS observed limits fall inside the 2σ band (<a href="https://arxiv.org/abs/2611.24065">arXiv:2611.24065</a>).</li>
+<li>A look-elsewhere review (<a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>) arrived while several excesses still lack that treatment.</li>
+<li><strong>LZ 248 keV event (heating, then templated).</strong></li>
+<li>There was a single Higgs-portal model on 11-03 (<a href="https://arxiv.org/abs/2611.01158">arXiv:2611.01158</a>).</li>
+<li>Mid-month brought an elastic anapole fit (<a href="https://arxiv.org/abs/2611.15957">arXiv:2611.15957</a>) and the first three-bin likelihood (<a href="https://arxiv.org/abs/2611.16553">arXiv:2611.16553</a>).</li>
+<li>The solar-capture recomputation (<a href="https://arxiv.org/abs/2611.16689">arXiv:2611.16689</a>) then tightened the inelastic-higgsino bound.</li>
+<li>Late-month photon-mediated templates (<a href="https://arxiv.org/abs/2611.25931">arXiv:2611.25931</a>, <a href="https://arxiv.org/abs/2611.26274">arXiv:2611.26274</a>, <a href="https://arxiv.org/abs/2611.34438">arXiv:2611.34438</a>) mostly skip that test. The exceptions are <a href="https://arxiv.org/abs/2611.21737">arXiv:2611.21737</a> and <a href="https://arxiv.org/abs/2611.33787">arXiv:2611.33787</a>.</li>
+<li>Halo anisotropy offers a caveated kinematic opening (<a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a>).</li>
+<li><strong>GW phase-transition forecasts (heating).</strong></li>
+<li>Early in the month, papers removed idealizations. One showed that the <span class="arithmatex">\(v_c/T_c\)</span> criterion flags transitions that never complete (<a href="https://arxiv.org/abs/2611.01634">arXiv:2611.01634</a>).</li>
+<li>These escalated into W47&rsquo;s daily fragility findings:<ul>
+<li>Wall hydrodynamics is non-unique (<a href="https://arxiv.org/abs/2611.17402">arXiv:2611.17402</a>).</li>
+<li>The PTA preference drops from 2.8σ to 1.5σ under realistic priors (<a href="https://arxiv.org/abs/2611.23371">arXiv:2611.23371</a>).</li>
+<li>The thermal resummation choice alone moves the peak amplitude by up to 10⁹ (<a href="https://arxiv.org/abs/2611.26417">arXiv:2611.26417</a>).</li>
+</ul>
+</li>
+<li>The nucleation rate was cleared as a weak link (<a href="https://arxiv.org/abs/2611.18794">arXiv:2611.18794</a>).</li>
+<li>Fixes have started (<a href="https://arxiv.org/abs/2611.26303">arXiv:2611.26303</a>, <a href="https://arxiv.org/abs/2611.31359">arXiv:2611.31359</a>). The latter erases the SM barrier, but its authors flag the treatment as unreliable there.</li>
+<li><strong>Neutrino ordering became interaction physics (steady).</strong></li>
+<li>Machado et al. (<a href="https://arxiv.org/abs/2611.13629">arXiv:2611.13629</a>) showed the 1.9σ preference against inverted ordering is a balance of opposing pulls, and that JUNO alone tops out near 3σ.</li>
+<li>The percent-level target now falls on ν–nucleus modeling (<a href="https://arxiv.org/abs/2611.13618">arXiv:2611.13618</a>, SBND <a href="https://arxiv.org/abs/2611.25098">arXiv:2611.25098</a>).</li>
+<li>T2K&rsquo;s first Gd-loaded data favour normal ordering but quote no significance (<a href="https://arxiv.org/abs/2611.32106">arXiv:2611.32106</a>).</li>
+<li><strong>Superradiance bounds weakening (late surge, consolidating).</strong> Three independent depletion mechanisms appeared (<a href="https://arxiv.org/abs/2611.18833">arXiv:2611.18833</a>, <a href="https://arxiv.org/abs/2611.23384">arXiv:2611.23384</a>, <a href="https://arxiv.org/abs/2611.26541">arXiv:2611.26541</a>). Binary-environment effects followed (<a href="https://arxiv.org/abs/2611.29939">arXiv:2611.29939</a>). Black-hole spin bounds on axions need revision.</li>
+<li><strong><span class="arithmatex">\(V_{ud}\)</span> (steady).</strong> The floor is <span class="arithmatex">\(\delta V_{ud}\simeq6\times10^{-4}\)</span>, set by nuclear contact terms (<a href="https://arxiv.org/abs/2611.18830">arXiv:2611.18830</a>). QMC three-body terms shift it at 10⁻⁴ (<a href="https://arxiv.org/abs/2611.24825">arXiv:2611.24825</a>). QED is no longer limiting (<a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a>).</li>
+<li><strong>AI agents (emerging).</strong> Agents produced verified new results where output is exactly checkable (<a href="https://arxiv.org/abs/2611.26688">arXiv:2611.26688</a>). On the blind analysis benchmark they scored 31–60% of expert level (<a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>).</li>
+<li><strong>Fading.</strong> These threads did not recur after W45–46:</li>
+<li>Light-ion collectivity as nuclear-structure data</li>
+<li>X17/DAMA closure</li>
+<li>Compact FPGA ML</li>
+<li>SU(5) loop order</li>
+</ul>
+<p>HVP, W45&rsquo;s hottest thread, resurfaced only via <a href="https://arxiv.org/abs/2611.27883">arXiv:2611.27883</a>.</p>
 <h2 id="turning-points">Turning points</h2>
 <ul>
-<li><strong>Pospelov&rsquo;s solar-capture exclusion</strong> (<a href="https://arxiv.org/abs/2609.02775">arXiv:2609.02775</a>), <strong>generalized</strong> by Nguyen (<a href="https://arxiv.org/abs/2609.11833">arXiv:2609.11833</a>). This is the constraint every LZ model must now beat.</li>
-<li><strong>Neutrino-scattering explanations of LZ ruled out</strong> (Chattaraj <a href="https://arxiv.org/abs/2609.10504">arXiv:2609.10504</a>).</li>
-<li><strong>Belle II <span class="arithmatex">\(R(D^{(*)})\)</span></strong> (<a href="https://arxiv.org/abs/2609.21947">arXiv:2609.21947</a>): the first major result of the season to weaken the LFU tension.</li>
-<li><strong>Atomki reopened.</strong> Cosmic muons reproduce the 17 MeV opening-angle peaks (<a href="https://arxiv.org/abs/2609.18383">arXiv:2609.18383</a>).</li>
-<li><strong>Sterile-neutrino preference down to 2.7σ</strong> in a joint MiniBooNE+MicroBooNE fit, with the two experiments in internal tension (<a href="https://arxiv.org/abs/2609.26965">arXiv:2609.26965</a>).</li>
-<li><strong>Direct Higgs width <span class="arithmatex">\(\Gamma_H&lt;307\)</span> MeV</strong> from ATLAS (<a href="https://arxiv.org/abs/2609.19948">arXiv:2609.19948</a>).</li>
+<li><strong>Minimal SUSY SU(5) excluded at three loops</strong> (<a href="https://arxiv.org/abs/2610.40821">arXiv:2610.40821</a>). This was the most-cited paper of early November.</li>
+<li><strong>BaBar disagrees with itself.</strong> Its two ISR ππ analyses sit ~8×10⁻¹⁰ apart (<a href="https://arxiv.org/abs/2611.04596">arXiv:2611.04596</a>).</li>
+<li><strong>Toponium and a pseudoscalar must be fitted with interference</strong> (<a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>). This capped a chain from NNLO toponium (<a href="https://arxiv.org/abs/2611.03782">arXiv:2611.03782</a>) through <a href="https://arxiv.org/abs/2611.09299">arXiv:2611.09299</a> and <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a>.</li>
+<li><strong>Default references replaced.</strong> YR5 replaces YR4 (<a href="https://arxiv.org/abs/2611.26281">arXiv:2611.26281</a>), and LHCb&rsquo;s combination gives γ = 63.2°⁺²·³₋₂.₂ (<a href="https://arxiv.org/abs/2611.26449">arXiv:2611.26449</a>).</li>
+<li><strong>Proposals killed.</strong> The gallium non-factorization fix fails (<a href="https://arxiv.org/abs/2611.09788">arXiv:2611.09788</a>). The neutrino-current route to CMB birefringence is closed (<a href="https://arxiv.org/abs/2611.07578">arXiv:2611.07578</a>).</li>
+<li><strong>First unbinned, fully differential cross section</strong>, using OmniFold (<a href="https://arxiv.org/abs/2611.24270">arXiv:2611.24270</a>).</li>
+<li><strong>KPW rule under strain.</strong> Its prediction for Ξc⁰→pK⁻ overshoots the measured rate at 6.3σ (<a href="https://arxiv.org/abs/2611.27716">arXiv:2611.27716</a>).</li>
 </ul>
 <h2 id="open-questions">Open questions</h2>
 <ul>
-<li><strong>Which LZ reading survives?</strong> Two decisive tests are pending:</li>
-<li>an LZ 271–800 keV sideband search (<a href="https://arxiv.org/abs/2609.26698">arXiv:2609.26698</a>);</li>
-<li>argon&rsquo;s 336 keV line at DEAP-3600 (<a href="https://arxiv.org/abs/2609.15782">arXiv:2609.15782</a>).</li>
+<li><strong>Unclosed excesses.</strong> These lack look-elsewhere status:</li>
+<li>ATLAS instanton-like 3.5σ (<a href="https://arxiv.org/abs/2611.22092">arXiv:2611.22092</a>)</li>
+<li>13.6 GeV diphoton</li>
+<li>146 GeV eμ</li>
+<li><strong>LZ.</strong> Does any model survive a full solar-capture analysis? Will LZ&rsquo;s full run show the anapole model&rsquo;s predicted low-recoil events?</li>
+<li><strong>tt̄ threshold.</strong> Will refits adopt the interference treatment?</li>
+<li><strong>HVP generators.</strong> How do KKMC–SHERPA agreement at ≲0.04% (<a href="https://arxiv.org/abs/2611.07067">arXiv:2611.07067</a>) and the YFS–KKMC difference of up to 2% for radiative return (<a href="https://arxiv.org/abs/2611.27883">arXiv:2611.27883</a>) fit together? How compatible are BaBar&rsquo;s two analyses?</li>
+<li><strong>CMB birefringence.</strong> It stands at 4.8σ (3.5σ post-dust) with no neutrino explanation.</li>
+<li><strong>Watch list:</strong></li>
+<li>Belle II K⁺+invisible (<a href="https://arxiv.org/abs/2611.10218">arXiv:2611.10218</a>)</li>
+<li>The |V_cb| inclusive/exclusive split</li>
+<li>¹⁰C coupled-cluster vs QMC (30% apart)</li>
+<li>LHCb A_CP(KK) and A_CP(ππ) values</li>
+<li>NA62&rsquo;s measured BR(K⁺→π⁺νν̄) (<a href="https://arxiv.org/abs/2611.16530">arXiv:2611.16530</a>)</li>
+<li>Thermal-resummation fixes that would make LISA projections meaningful</li>
 </ul>
-<p>Annual modulation (McCabe <a href="https://arxiv.org/abs/2609.04181">arXiv:2609.04181</a>) is also untested. Heavy multiplets may require FCC-hh or a muon collider (<a href="https://arxiv.org/abs/2609.26870">arXiv:2609.26870</a>).
-- <strong><span class="arithmatex">\(|V_{cb}|\)</span>:</strong> Is missing theory behind the poor inclusive fit? Watch for new correlated moment measurements.
-- <strong>Beauty-strange mass deficit</strong> (<a href="https://arxiv.org/abs/2609.25178">arXiv:2609.25178</a>): watch for interpretation papers and partner states.
-- <strong>17 MeV boson:</strong> does the beam-off data survive the cosmic-muon reinterpretation (<a href="https://arxiv.org/abs/2609.18383">arXiv:2609.18383</a>)?
-- <strong>Collider quantum information:</strong> entanglement is being pitched as a BSM probe (<a href="https://arxiv.org/abs/2609.02691">arXiv:2609.02691</a>). Against this, standard tomography may fail at NLO (<a href="https://arxiv.org/abs/2609.25217">arXiv:2609.25217</a>).
-- <strong>Smaller threads to watch:</strong>
-  - toponium vs scalar (<a href="https://arxiv.org/abs/2609.11641">arXiv:2609.11641</a>);
-  - <span class="arithmatex">\(C_9\)</span> via <span class="arithmatex">\(Z'\)</span> (<a href="https://arxiv.org/abs/2609.15026">arXiv:2609.15026</a>);
-  - the spread in event-shape <span class="arithmatex">\(\alpha_s\)</span> (<a href="https://arxiv.org/abs/2609.03002">arXiv:2609.03002</a>);
-  - BBN vs supercooled transitions, new late in the month (<a href="https://arxiv.org/abs/2609.28348">arXiv:2609.28348</a>).</p>
 <h2 id="recurring-references">Recurring references</h2>
 <ul>
-<li><a href="https://arxiv.org/abs/2609.02823">arXiv:2609.02823</a>: LZ event paper.</li>
-<li><a href="https://arxiv.org/abs/2609.02775">arXiv:2609.02775</a>, <a href="https://arxiv.org/abs/2609.11833">arXiv:2609.11833</a>, <a href="https://arxiv.org/abs/2609.21823">arXiv:2609.21823</a>: solar-capture bounds.</li>
-<li><a href="https://arxiv.org/abs/2609.04673">arXiv:2609.04673</a>: exothermic reframing.</li>
-<li><a href="https://arxiv.org/abs/2609.09385">arXiv:2609.09385</a>: thermal higgsino at 10⁵–10⁶ GeV.</li>
-<li><a href="https://arxiv.org/abs/2609.15782">arXiv:2609.15782</a>, <a href="https://arxiv.org/abs/2609.26698">arXiv:2609.26698</a>: pending decisive tests.</li>
-<li><a href="https://arxiv.org/abs/2609.17267">arXiv:2609.17267</a>: four-loop splitting functions.</li>
-<li><a href="https://arxiv.org/abs/2608.29863">arXiv:2608.29863</a>: B→Xsγ SM baseline.</li>
-<li><a href="https://arxiv.org/abs/2609.21947">arXiv:2609.21947</a>: Belle II <span class="arithmatex">\(R(D^{(*)})\)</span>.</li>
-<li><a href="https://arxiv.org/abs/2609.28752">arXiv:2609.28752</a> / <a href="https://arxiv.org/abs/2608.24332">arXiv:2608.24332</a>: inclusive / exclusive <span class="arithmatex">\(|V_{cb}|\)</span>.</li>
-<li><a href="https://arxiv.org/abs/2609.22698">arXiv:2609.22698</a>: lattice <span class="arithmatex">\(\mathcal{C}_{\rm QCD}\)</span>.</li>
-<li><a href="https://arxiv.org/abs/2609.26965">arXiv:2609.26965</a>: SBI 3+1 fit.</li>
+<li><a href="https://arxiv.org/abs/2610.40821">arXiv:2610.40821</a>: SU(5) loop-order flip</li>
+<li><a href="https://arxiv.org/abs/2611.04596">arXiv:2611.04596</a>: BaBar ISR ππ</li>
+<li><a href="https://arxiv.org/abs/2611.16689">arXiv:2611.16689</a>: solar-capture recomputation (the LZ yardstick)</li>
+<li><a href="https://arxiv.org/abs/2611.26417">arXiv:2611.26417</a>: GW resummation spread</li>
+<li><a href="https://arxiv.org/abs/2611.13629">arXiv:2611.13629</a>: anatomy of the ordering preference</li>
+<li><a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>: toponium/A interference</li>
+<li><a href="https://arxiv.org/abs/2611.26541">arXiv:2611.26541</a>: superradiance self-gravity (with <a href="https://arxiv.org/abs/2611.18833">arXiv:2611.18833</a> and <a href="https://arxiv.org/abs/2611.23384">arXiv:2611.23384</a>)</li>
+<li><a href="https://arxiv.org/abs/2611.18830">arXiv:2611.18830</a>: <span class="arithmatex">\(V_{ud}\)</span> contact-term floor</li>
+<li><a href="https://arxiv.org/abs/2611.24065">arXiv:2611.24065</a>: ATLAS limit coverage</li>
+<li><a href="https://arxiv.org/abs/2611.26281">arXiv:2611.26281</a>: YR5</li>
+<li><a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>: HEP-Ex-Bench</li>
 </ul>
 </article>
 
@@ -249,7 +271,7 @@ digest thinks with. Read these to catch up after time away.</p>
 
 
 <details class="memory-archive">
-  <summary>Archived syntheses (26)</summary>
+  <summary>Archived syntheses (27)</summary>
   
   <article class="issue tier">
     <p class="kicker">year</p>
@@ -332,6 +354,91 @@ digest thinks with. Read these to catch up after time away.</p>
 <li><a href="https://arxiv.org/abs/2608.12463">arXiv:2608.12463</a> — collider-QI&rsquo;s entanglement→CP turn.</li>
 <li><a href="https://arxiv.org/abs/2608.26376">arXiv:2608.26376</a>, <a href="https://arxiv.org/abs/2608.25963">arXiv:2608.25963</a> — autodiff/GPU tooling anchors.</li>
 <li><a href="https://arxiv.org/abs/2608.25705">arXiv:2608.25705</a>, <a href="https://arxiv.org/abs/2608.16998">arXiv:2608.16998</a> — Higgs self-coupling thread.</li>
+</ul>
+  </article>
+  
+  <article class="issue tier">
+    <p class="kicker">month</p>
+    <h2 class="issue-date">2026-11</h2>
+    <h1 id="the-cross-section-monthly-synthesis-november-2026">The Cross Section: Monthly synthesis, November 2026</h1>
+<p>November&rsquo;s defining habit was <strong>auditing uncertainties the field had treated as settled</strong>. That covered fit identifiability, how expected limits are built, the inputs to GW forecasts, superradiance cloud sizes, and default references (YR4 gave way to YR5, and LHCb published a new γ). Two live threads ran through the month. The LZ 248 keV event attracted more and more models while its key cross-check, solar capture, was increasingly skipped. The tt̄ threshold excess ended the month reframed as an interference problem. Neutrino ordering became an interaction-modeling problem. AI agents emerged late, with verifiability as the dividing line. <em>Coverage: weekly syntheses run through 11-26. Days 11-12 and 11-27 to 11-30 were not summarized.</em></p>
+<h2 id="running-themes">Running themes</h2>
+<ul>
+<li><strong>Uncertainty self-audit (heating, month-long).</strong></li>
+<li>It began with identifiability papers (<a href="https://arxiv.org/abs/2611.04600">arXiv:2611.04600</a>, <a href="https://arxiv.org/abs/2611.06129">arXiv:2611.06129</a>) and spread to lattice and quantum-information fits (<a href="https://arxiv.org/abs/2611.10773">arXiv:2611.10773</a>, <a href="https://arxiv.org/abs/2611.08586">arXiv:2611.08586</a>).</li>
+<li>It then reached experimental practice: 99.2% of ATLAS observed limits fall inside the 2σ band (<a href="https://arxiv.org/abs/2611.24065">arXiv:2611.24065</a>).</li>
+<li>A look-elsewhere review (<a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>) arrived while several excesses still lack that treatment.</li>
+<li><strong>LZ 248 keV event (heating, then templated).</strong></li>
+<li>There was a single Higgs-portal model on 11-03 (<a href="https://arxiv.org/abs/2611.01158">arXiv:2611.01158</a>).</li>
+<li>Mid-month brought an elastic anapole fit (<a href="https://arxiv.org/abs/2611.15957">arXiv:2611.15957</a>) and the first three-bin likelihood (<a href="https://arxiv.org/abs/2611.16553">arXiv:2611.16553</a>).</li>
+<li>The solar-capture recomputation (<a href="https://arxiv.org/abs/2611.16689">arXiv:2611.16689</a>) then tightened the inelastic-higgsino bound.</li>
+<li>Late-month photon-mediated templates (<a href="https://arxiv.org/abs/2611.25931">arXiv:2611.25931</a>, <a href="https://arxiv.org/abs/2611.26274">arXiv:2611.26274</a>, <a href="https://arxiv.org/abs/2611.34438">arXiv:2611.34438</a>) mostly skip that test. The exceptions are <a href="https://arxiv.org/abs/2611.21737">arXiv:2611.21737</a> and <a href="https://arxiv.org/abs/2611.33787">arXiv:2611.33787</a>.</li>
+<li>Halo anisotropy offers a caveated kinematic opening (<a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a>).</li>
+<li><strong>GW phase-transition forecasts (heating).</strong></li>
+<li>Early in the month, papers removed idealizations. One showed that the <span class="arithmatex">\(v_c/T_c\)</span> criterion flags transitions that never complete (<a href="https://arxiv.org/abs/2611.01634">arXiv:2611.01634</a>).</li>
+<li>These escalated into W47&rsquo;s daily fragility findings:<ul>
+<li>Wall hydrodynamics is non-unique (<a href="https://arxiv.org/abs/2611.17402">arXiv:2611.17402</a>).</li>
+<li>The PTA preference drops from 2.8σ to 1.5σ under realistic priors (<a href="https://arxiv.org/abs/2611.23371">arXiv:2611.23371</a>).</li>
+<li>The thermal resummation choice alone moves the peak amplitude by up to 10⁹ (<a href="https://arxiv.org/abs/2611.26417">arXiv:2611.26417</a>).</li>
+</ul>
+</li>
+<li>The nucleation rate was cleared as a weak link (<a href="https://arxiv.org/abs/2611.18794">arXiv:2611.18794</a>).</li>
+<li>Fixes have started (<a href="https://arxiv.org/abs/2611.26303">arXiv:2611.26303</a>, <a href="https://arxiv.org/abs/2611.31359">arXiv:2611.31359</a>). The latter erases the SM barrier, but its authors flag the treatment as unreliable there.</li>
+<li><strong>Neutrino ordering became interaction physics (steady).</strong></li>
+<li>Machado et al. (<a href="https://arxiv.org/abs/2611.13629">arXiv:2611.13629</a>) showed the 1.9σ preference against inverted ordering is a balance of opposing pulls, and that JUNO alone tops out near 3σ.</li>
+<li>The percent-level target now falls on ν–nucleus modeling (<a href="https://arxiv.org/abs/2611.13618">arXiv:2611.13618</a>, SBND <a href="https://arxiv.org/abs/2611.25098">arXiv:2611.25098</a>).</li>
+<li>T2K&rsquo;s first Gd-loaded data favour normal ordering but quote no significance (<a href="https://arxiv.org/abs/2611.32106">arXiv:2611.32106</a>).</li>
+<li><strong>Superradiance bounds weakening (late surge, consolidating).</strong> Three independent depletion mechanisms appeared (<a href="https://arxiv.org/abs/2611.18833">arXiv:2611.18833</a>, <a href="https://arxiv.org/abs/2611.23384">arXiv:2611.23384</a>, <a href="https://arxiv.org/abs/2611.26541">arXiv:2611.26541</a>). Binary-environment effects followed (<a href="https://arxiv.org/abs/2611.29939">arXiv:2611.29939</a>). Black-hole spin bounds on axions need revision.</li>
+<li><strong><span class="arithmatex">\(V_{ud}\)</span> (steady).</strong> The floor is <span class="arithmatex">\(\delta V_{ud}\simeq6\times10^{-4}\)</span>, set by nuclear contact terms (<a href="https://arxiv.org/abs/2611.18830">arXiv:2611.18830</a>). QMC three-body terms shift it at 10⁻⁴ (<a href="https://arxiv.org/abs/2611.24825">arXiv:2611.24825</a>). QED is no longer limiting (<a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a>).</li>
+<li><strong>AI agents (emerging).</strong> Agents produced verified new results where output is exactly checkable (<a href="https://arxiv.org/abs/2611.26688">arXiv:2611.26688</a>). On the blind analysis benchmark they scored 31–60% of expert level (<a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>).</li>
+<li><strong>Fading.</strong> These threads did not recur after W45–46:</li>
+<li>Light-ion collectivity as nuclear-structure data</li>
+<li>X17/DAMA closure</li>
+<li>Compact FPGA ML</li>
+<li>SU(5) loop order</li>
+</ul>
+<p>HVP, W45&rsquo;s hottest thread, resurfaced only via <a href="https://arxiv.org/abs/2611.27883">arXiv:2611.27883</a>.</p>
+<h2 id="turning-points">Turning points</h2>
+<ul>
+<li><strong>Minimal SUSY SU(5) excluded at three loops</strong> (<a href="https://arxiv.org/abs/2610.40821">arXiv:2610.40821</a>). This was the most-cited paper of early November.</li>
+<li><strong>BaBar disagrees with itself.</strong> Its two ISR ππ analyses sit ~8×10⁻¹⁰ apart (<a href="https://arxiv.org/abs/2611.04596">arXiv:2611.04596</a>).</li>
+<li><strong>Toponium and a pseudoscalar must be fitted with interference</strong> (<a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>). This capped a chain from NNLO toponium (<a href="https://arxiv.org/abs/2611.03782">arXiv:2611.03782</a>) through <a href="https://arxiv.org/abs/2611.09299">arXiv:2611.09299</a> and <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a>.</li>
+<li><strong>Default references replaced.</strong> YR5 replaces YR4 (<a href="https://arxiv.org/abs/2611.26281">arXiv:2611.26281</a>), and LHCb&rsquo;s combination gives γ = 63.2°⁺²·³₋₂.₂ (<a href="https://arxiv.org/abs/2611.26449">arXiv:2611.26449</a>).</li>
+<li><strong>Proposals killed.</strong> The gallium non-factorization fix fails (<a href="https://arxiv.org/abs/2611.09788">arXiv:2611.09788</a>). The neutrino-current route to CMB birefringence is closed (<a href="https://arxiv.org/abs/2611.07578">arXiv:2611.07578</a>).</li>
+<li><strong>First unbinned, fully differential cross section</strong>, using OmniFold (<a href="https://arxiv.org/abs/2611.24270">arXiv:2611.24270</a>).</li>
+<li><strong>KPW rule under strain.</strong> Its prediction for Ξc⁰→pK⁻ overshoots the measured rate at 6.3σ (<a href="https://arxiv.org/abs/2611.27716">arXiv:2611.27716</a>).</li>
+</ul>
+<h2 id="open-questions">Open questions</h2>
+<ul>
+<li><strong>Unclosed excesses.</strong> These lack look-elsewhere status:</li>
+<li>ATLAS instanton-like 3.5σ (<a href="https://arxiv.org/abs/2611.22092">arXiv:2611.22092</a>)</li>
+<li>13.6 GeV diphoton</li>
+<li>146 GeV eμ</li>
+<li><strong>LZ.</strong> Does any model survive a full solar-capture analysis? Will LZ&rsquo;s full run show the anapole model&rsquo;s predicted low-recoil events?</li>
+<li><strong>tt̄ threshold.</strong> Will refits adopt the interference treatment?</li>
+<li><strong>HVP generators.</strong> How do KKMC–SHERPA agreement at ≲0.04% (<a href="https://arxiv.org/abs/2611.07067">arXiv:2611.07067</a>) and the YFS–KKMC difference of up to 2% for radiative return (<a href="https://arxiv.org/abs/2611.27883">arXiv:2611.27883</a>) fit together? How compatible are BaBar&rsquo;s two analyses?</li>
+<li><strong>CMB birefringence.</strong> It stands at 4.8σ (3.5σ post-dust) with no neutrino explanation.</li>
+<li><strong>Watch list:</strong></li>
+<li>Belle II K⁺+invisible (<a href="https://arxiv.org/abs/2611.10218">arXiv:2611.10218</a>)</li>
+<li>The |V_cb| inclusive/exclusive split</li>
+<li>¹⁰C coupled-cluster vs QMC (30% apart)</li>
+<li>LHCb A_CP(KK) and A_CP(ππ) values</li>
+<li>NA62&rsquo;s measured BR(K⁺→π⁺νν̄) (<a href="https://arxiv.org/abs/2611.16530">arXiv:2611.16530</a>)</li>
+<li>Thermal-resummation fixes that would make LISA projections meaningful</li>
+</ul>
+<h2 id="recurring-references">Recurring references</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2610.40821">arXiv:2610.40821</a>: SU(5) loop-order flip</li>
+<li><a href="https://arxiv.org/abs/2611.04596">arXiv:2611.04596</a>: BaBar ISR ππ</li>
+<li><a href="https://arxiv.org/abs/2611.16689">arXiv:2611.16689</a>: solar-capture recomputation (the LZ yardstick)</li>
+<li><a href="https://arxiv.org/abs/2611.26417">arXiv:2611.26417</a>: GW resummation spread</li>
+<li><a href="https://arxiv.org/abs/2611.13629">arXiv:2611.13629</a>: anatomy of the ordering preference</li>
+<li><a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>: toponium/A interference</li>
+<li><a href="https://arxiv.org/abs/2611.26541">arXiv:2611.26541</a>: superradiance self-gravity (with <a href="https://arxiv.org/abs/2611.18833">arXiv:2611.18833</a> and <a href="https://arxiv.org/abs/2611.23384">arXiv:2611.23384</a>)</li>
+<li><a href="https://arxiv.org/abs/2611.18830">arXiv:2611.18830</a>: <span class="arithmatex">\(V_{ud}\)</span> contact-term floor</li>
+<li><a href="https://arxiv.org/abs/2611.24065">arXiv:2611.24065</a>: ATLAS limit coverage</li>
+<li><a href="https://arxiv.org/abs/2611.26281">arXiv:2611.26281</a>: YR5</li>
+<li><a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>: HEP-Ex-Bench</li>
 </ul>
   </article>
   
@@ -455,53 +562,65 @@ digest thinks with. Read these to catch up after time away.</p>
   <article class="issue tier">
     <p class="kicker">week</p>
     <h2 class="issue-date">2026-W49</h2>
-    <h1 id="the-cross-section-rolling-synthesis-week-ending-2026-11-30">The Cross Section: rolling synthesis, week ending 2026-11-30</h1>
-<p>The week&rsquo;s strongest thread was <strong>verification</strong>: proving that an output is right, not just that it was produced. It showed up in three ways. AI agents were scored against sealed injection tests rather than code inspection. Dark-matter and PTA results were stress-tested against assumptions usually left implicit. The look-elsewhere effect got a reference review just as the list of unclosed excesses grows. Model-building for the LZ 248 keV event continued, while the solar-capture bound still goes mostly unaddressed. Precision-theory and parton-extraction work kept arriving, and open data got two sharp demonstrations: one on CMS, one reviving DELPHI&rsquo;s archive.</p>
+    <h1 id="the-cross-section-rolling-synthesis-week-ending-2026-12-01">The Cross Section: rolling synthesis, week ending 2026-12-01</h1>
+<p>The week&rsquo;s sharpest movement was in <strong>statistical bookkeeping</strong>. A look-elsewhere review, a census of unsearched LHC signatures and a public excess catalogue landed within six days. Together they turn &ldquo;what counts as elsewhere&rdquo; into something countable, just as the open-excess list keeps growing. <strong>Agent tooling</strong> kept converging on one design, deterministic verifiers gating LLM proposals, and the gate is now being built into the tools themselves. <strong>LZ event models</strong> continued to multiply, still mostly without addressing solar capture. Two inverse problems hardened: <strong>Minkowski-space parton physics</strong> (tensor networks) and <strong>GPD extraction</strong> (provably non-unique pointwise). Precision flavour stayed quiet but got sharper. The PTA phase-transition case remains hostage to binary hardening times.</p>
 <h2 id="running-themes">Running themes</h2>
 <ul>
-<li><strong>Agents graded by verifiable output (heating up).</strong> HEP-Ex-Bench <a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a> runs agent-built workflows on sealed CMS open data with injected signals. Gemini 4 Argon scored 60% of the expert reference, GPT 6 Astra 38% and Claude Opus 5.5 31%. The rankings will date; the injection design is the lasting part. CANON <a href="https://arxiv.org/abs/2611.33100">arXiv:2611.33100</a> repeats the agent-plus-deterministic-verifier pattern from Petit Rosas (11-23) for canonical bases. Devoto et al. <a href="https://arxiv.org/abs/2611.33279">arXiv:2611.33279</a> (NNLO subtraction code) and NuSrcAgent <a href="https://arxiv.org/abs/2611.33324">arXiv:2611.33324</a> (IceCube reproduction) extend the pattern. The working standard is Alimena&rsquo;s evidence-over-code criterion (11-19).</li>
-<li><strong>Auditing quiet assumptions (heating up).</strong></li>
-<li><strong>Halo anisotropy</strong> <a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a> moves LZ limits by up to 10× below 15 GeV.</li>
-<li><strong>Resonant freeze-out without kinetic equilibrium</strong> <a href="https://arxiv.org/abs/2611.28230">arXiv:2611.28230</a> shifts relic couplings by up to 10×.</li>
-<li><strong>PTA fit stress test.</strong> Tasillo&rsquo;s 20-variation test <a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a> finds the GW template choice dominates the inferred scale.</li>
-<li><strong>Look-elsewhere review.</strong> Grosso et al. <a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a> leave two points unsettled: what counts as &ldquo;elsewhere,&rdquo; and post-selection bias in ML searches.</li>
-<li><strong>LZ 248 keV model proliferation (steady, unresolved).</strong> New this week: a deflected-AMSB higgsino <a href="https://arxiv.org/abs/2611.33787">arXiv:2611.33787</a>, which names solar capture as a test; dimension-five endothermic leptophilic scattering <a href="https://arxiv.org/abs/2611.34438">arXiv:2611.34438</a>; and 2→3 scattering <a href="https://arxiv.org/abs/2611.35653">arXiv:2611.35653</a>. The last two never mention solar capture.</li>
-<li><strong>Partons from Hamiltonians and ill-posed inversions (heating up).</strong> Three Minkowski-space tensor-network PDF papers appeared in two days: <a href="https://arxiv.org/abs/2611.31749">arXiv:2611.31749</a>, <a href="https://arxiv.org/abs/2611.31745">arXiv:2611.31745</a> and <a href="https://arxiv.org/abs/2611.33280">arXiv:2611.33280</a>. On GPDs, finite elements make the shadow-GPD problem ill-conditioned rather than non-invertible <a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a>. The pixel-GPD Bayesian approach <a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a> confirms there is no pointwise uniqueness.</li>
-<li><strong>Jet observables: IRC safety under pressure (steady).</strong> Particle Transformer uses IRC-safe information but does not encode it in an IRC-safe way <a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a>, echoing Bonnet-Guerrini (11-23). Time-weighted energy correlators are IR unsafe at two loops <a href="https://arxiv.org/abs/2611.34886">arXiv:2611.34886</a>. Positivity bounds now constrain multi-point EECs <a href="https://arxiv.org/abs/2611.31587">arXiv:2611.31587</a>.</li>
-<li><strong>Precision loop technology (steady).</strong> Calabi–Yau and elliptic kernels cover all non-polylogarithmic constants of the planar four-loop electron <span class="arithmatex">\(g-2\)</span> <a href="https://arxiv.org/abs/2611.32854">arXiv:2611.32854</a>. IBP-free canonical differential equations come from intersection numbers <a href="https://arxiv.org/abs/2611.32544">arXiv:2611.32544</a>.</li>
+<li>
+<p><strong>Significance bookkeeping (heating).</strong> Grosso et al. <a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a> reviewed look-elsewhere from Gross–Vitells to ML searches. It left two points open: what counts as &ldquo;elsewhere,&rdquo; and ML post-selection bias with no analytic correction. Five days later, Niedziela <a href="https://arxiv.org/abs/2611.38131">arXiv:2611.38131</a> supplied a programme-level denominator: 570 unsearched 2–4-object signatures, 69 of which arise in simplified BSM models. Soffi <a href="https://arxiv.org/abs/2611.40953">arXiv:2611.40953</a> added a filterable catalogue linking reported excesses to their counterpart searches. Expect future excess claims to be judged against these.</p>
+</li>
+<li>
+<p><strong>Agents behind deterministic gates (heating).</strong> CANON <a href="https://arxiv.org/abs/2611.33100">arXiv:2611.33100</a> used independent verifiers to force retries in canonical-basis construction, following Petit Rosas&rsquo;s design (11-23). DiaGen <a href="https://arxiv.org/abs/2611.41668">arXiv:2611.41668</a> now offers byte-identical output as a built-in verifiable component. ADROIT <a href="https://arxiv.org/abs/2611.38197">arXiv:2611.38197</a> delegates the physics to established codes. Maier et al. <a href="https://arxiv.org/abs/2611.41264">arXiv:2611.41264</a> add an acceptance test with known truth to weight editing, and all 18 CP-odd-Higgs networks improved. The open gap is outcome reporting: Devoto et al. <a href="https://arxiv.org/abs/2611.33279">arXiv:2611.33279</a> (LLM-written NNLO subtraction) gives no verdict against the human reference.</p>
+</li>
+<li>
+<p><strong>LZ event model-building (steady; scrutiny tightening).</strong> This week brought three more models: Li et al. <a href="https://arxiv.org/abs/2611.33787">arXiv:2611.33787</a>, Biondini et al. <a href="https://arxiv.org/abs/2611.34438">arXiv:2611.34438</a> and Fang et al. <a href="https://arxiv.org/abs/2611.35653">arXiv:2611.35653</a>. Only Li mentions solar capture, the bound that killed September&rsquo;s consensus higgsino. LZ&rsquo;s own DD calibration <a href="https://arxiv.org/abs/2611.41671">arXiv:2611.41671</a> finds nuclear-recoil fluctuations exceed current models but doesn&rsquo;t discuss the 248 keV event. Yaguna <a href="https://arxiv.org/abs/2611.40076">arXiv:2611.40076</a> sets a ceiling: even XLZD likely can&rsquo;t distinguish multi-component DM above ~30 GeV.</p>
+</li>
+<li>
+<p><strong>Partons from Hamiltonians; GPDs as an inverse problem (heating).</strong> Three Minkowski-space tensor-network PDF papers appeared in two days: <a href="https://arxiv.org/abs/2611.31749">arXiv:2611.31749</a>, <a href="https://arxiv.org/abs/2611.31745">arXiv:2611.31745</a> and <a href="https://arxiv.org/abs/2611.33280">arXiv:2611.33280</a>. On GPDs, Čuić et al. <a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a> turned the shadow-GPD problem from non-invertible into ill-conditioned. Yu et al. <a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a> confirmed that GPDs are never uniquely determined pointwise, even with an exactly solvable linear Bayesian setup.</p>
+</li>
+<li>
+<p><strong>Precision flavour, quiet but sharper (steady).</strong> NNLO <span class="arithmatex">\(B_c\)</span> form factors arrived twice. Tao et al. <a href="https://arxiv.org/abs/2611.34263">arXiv:2611.34263</a> put <span class="arithmatex">\(R(J/\psi)=0.2836\)</span> between lattice and LHCb. Shi <a href="https://arxiv.org/abs/2611.40172">arXiv:2611.40172</a> moved the helicity-interference moment toward lattice. Belle/Belle II <span class="arithmatex">\(B^0\to\rho^0\gamma\)</span> <a href="https://arxiv.org/abs/2611.40150">arXiv:2611.40150</a> is SM-consistent. Capolupo et al. <a href="https://arxiv.org/abs/2611.39980">arXiv:2611.39980</a> excluded the sign-reversed <span class="arithmatex">\(S_3\)</span> solution for <span class="arithmatex">\(C_9\)</span>.</p>
+</li>
+<li>
+<p><strong>PTA phase transitions (steady).</strong> Tasillo <a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a> stress-tested a fit across 20 modelling and data variations. The GW template dominates the inferred scale, and the phase-transition preference clears 3σ only if binaries take more than ~5 Gyr to harden. That is close to Bringmann et al.&rsquo;s 6.5 Gyr (11-19).</p>
+</li>
 </ul>
 <h2 id="turning-points">Turning points</h2>
 <ul>
-<li><strong>First injection-tested analysis benchmark</strong> <a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>. Agent analysis claims now have a falsifiable yardstick.</li>
-<li><strong>The <span class="arithmatex">\(V_{ud}\)</span> floor is nuclear, not QED.</strong> Two-loop β-decay QED cuts the neutron <span class="arithmatex">\(\delta_R\)</span> uncertainty about 70× <a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a>. The limit remains Novario&rsquo;s ~6×10⁻⁴ contact term (11-17).</li>
-<li><strong>The PTA phase-transition verdict hinges on binary hardening.</strong> The preference clears 3σ only if hardening takes more than ~5 Gyr <a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a>, consistent with Bringmann&rsquo;s 6.5 Gyr (11-19).</li>
-<li><strong>Signature-agnostic L1 selection fits the latency budget.</strong> Examples: a 147 ns learned encoder <a href="https://arxiv.org/abs/2611.28355">arXiv:2611.28355</a> and a 42.8 ns symbolic anomaly detector <a href="https://arxiv.org/abs/2611.30896">arXiv:2611.30896</a>. The AXOL1TL and GELATO anomaly triggers are already running in Run 3 <a href="https://arxiv.org/abs/2611.31311">arXiv:2611.31311</a>.</li>
-<li><strong>LEP archive reopened.</strong> DELPHI&rsquo;s bottom flux <a href="https://arxiv.org/abs/2611.35115">arXiv:2611.35115</a> and the companion <span class="arithmatex">\(\sin^2\theta_{\rm eff}\)</span> Letter <a href="https://arxiv.org/abs/2611.35105">arXiv:2611.35105</a> introduce a jet-free observable on an EDM4hep pipeline. This is a feasibility study at 10.6% relative precision.</li>
+<li><strong><span class="arithmatex">\(V_{ud}\)</span> budget isn&rsquo;t in QED.</strong> Cao et al. <a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a> cut the neutron radiative-correction error by 70×, and superallowed <span class="arithmatex">\(\alpha^2\)</span> terms are the expected size. The floor stays nuclear, at Novario&rsquo;s ~6×10⁻⁴ (11-17).</li>
+<li><strong>EDMs as a clean CKM probe.</strong> D&rsquo;Ambrosio et al. <a href="https://arxiv.org/abs/2611.34856">arXiv:2611.34856</a> showed the large two-photon paramagnetic piece conserves CP. This puts EDMs on a B-free kaon CKM plane.</li>
+<li><strong>Correlator caveat.</strong> Yu <a href="https://arxiv.org/abs/2611.34886">arXiv:2611.34886</a> showed time-weighted energy correlators are IR unsafe at two loops. Any timing-based correlator measurement must address this.</li>
+<li><strong>Interpretability with nulls.</strong> Neeraj et al. <a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a> found the ParT uses IRC-safe information but doesn&rsquo;t encode it IRC-safely. This echoes Bonnet-Guerrini (11-23) and sets a methodological bar.</li>
+<li><strong>Archive revival.</strong> DELPHI 1994 open data yielded the first bottom-flux measurement and a <span class="arithmatex">\(\sin^2\theta_{\rm eff}\)</span> extraction (<a href="https://arxiv.org/abs/2611.35115">arXiv:2611.35115</a>, <a href="https://arxiv.org/abs/2611.35105">arXiv:2611.35105</a>). It is a feasibility result at 10.6% <span class="arithmatex">\(A_{FB}\)</span> precision.</li>
+<li><strong>Free sensitivity.</strong> Fonoll et al. <a href="https://arxiv.org/abs/2611.38175">arXiv:2611.38175</a> showed sidereal-phase scheduling gains 10× for FLASH and 4× for BabyIAXO with no hardware change.</li>
 </ul>
 <h2 id="open-questions">Open questions</h2>
 <ul>
-<li><strong>LZ event vs. solar capture.</strong> Will any new model confront the bound that has excluded the higgsino reading since Pospelov? Anisotropic halos give kinematic access for higgsino splittings, but the authors stress this does not establish viability <a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a>.</li>
-<li><strong>Unclosed excesses and look-elsewhere.</strong> The ATLAS 3.5σ instanton-like excess has no look-elsewhere treatment. Keshet&rsquo;s triads (2.8σ blind, 6.1σ combined) are unresolved. Watch for whether practice changes after <a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>.</li>
-<li><strong>Mass ordering.</strong> T2K&rsquo;s Gd-loaded update <a href="https://arxiv.org/abs/2611.32106">arXiv:2611.32106</a> favours normal ordering but quotes no significances. It bears on the 1.9σ global hint (Machado, 11-11).</li>
-<li><strong>Toponium.</strong> Djouadi&rsquo;s complex-<span class="arithmatex">\(\kappa\)</span> interference <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a> extends Monday&rsquo;s toponium paper <a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>. The <span class="arithmatex">\(t\bar t\)</span>-threshold reanalysis <a href="https://arxiv.org/abs/2611.36746">arXiv:2611.36746</a> includes no pseudoscalar, so the interference requirement is still untested.</li>
-<li><strong>Heavy-quark <span class="arithmatex">\(A_{FB}\)</span> tension.</strong> It is not settled by the DELPHI result, so watch for a calibrated tagger or SLC follow-up.</li>
-<li><strong>Agent verdicts still missing.</strong> Devoto et al. <a href="https://arxiv.org/abs/2611.33279">arXiv:2611.33279</a> give no comparison outcome.</li>
-<li><strong>Smaller hints to track.</strong></li>
-<li>CMS&rsquo;s 146 GeV <span class="arithmatex">\(e\mu\)</span> excess, with an FCC-ee probe in <a href="https://arxiv.org/abs/2611.31388">arXiv:2611.31388</a>.</li>
-<li>ACT DR6 birefringence, β = 0.204°±0.058° <a href="https://arxiv.org/abs/2611.37678">arXiv:2611.37678</a>.</li>
-<li><span class="arithmatex">\(R(J/\psi)\)</span> falling between lattice and LHCb <a href="https://arxiv.org/abs/2611.34263">arXiv:2611.34263</a>.</li>
+<li><strong>ATLAS 3.5σ instanton-like excess.</strong> It has no look-elsewhere discussion. Watch whether the new census and catalogue get applied to it.</li>
+<li><strong>Neutrino ordering.</strong> T2K&rsquo;s first Gd-loaded data (<a href="https://arxiv.org/abs/2611.32106">arXiv:2611.32106</a>) still favours normal ordering but quotes no significances. The bearing on Machado&rsquo;s 1.9σ global hint (11-11) is unresolved.</li>
+<li><strong>LZ event.</strong> Do models survive solar capture, and do LZ&rsquo;s excess recoil fluctuations matter for the event?</li>
+<li><strong>Heavy-quark <span class="arithmatex">\(A_{FB}\)</span> tension.</strong> Can bottom-flux precision improve enough to bite?</li>
+<li><strong>Toponium interference.</strong> Desai et al. <a href="https://arxiv.org/abs/2611.36746">arXiv:2611.36746</a> doesn&rsquo;t test the pseudoscalar interference requirement from <a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>. Djouadi <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a> extends the same complex <span class="arithmatex">\(\kappa\)</span> to heavy MSSM Higgs searches, where interference matters mainly at HL-LHC.</li>
+<li><strong>Smaller live items:</strong></li>
+<li>CMS 146 GeV <span class="arithmatex">\(e\mu\)</span> excess: FCC-ee reach in <a href="https://arxiv.org/abs/2611.31388">arXiv:2611.31388</a>.</li>
+<li>Ne+Ne/O+O <span class="arithmatex">\(\langle p_T\rangle\)</span> ratio at 6.6σ: <a href="https://arxiv.org/abs/2611.32516">arXiv:2611.32516</a>.</li>
+<li>ACT DR6 birefringence, β = 0.204°±0.058°: <a href="https://arxiv.org/abs/2611.37678">arXiv:2611.37678</a>.</li>
+<li><span class="arithmatex">\(X(2370)\)</span>: a third argument against the glueball reading, <a href="https://arxiv.org/abs/2611.40963">arXiv:2611.40963</a>.</li>
+<li>Top-mass colour-reconnection calibration only valid within one tune: <a href="https://arxiv.org/abs/2611.40436">arXiv:2611.40436</a>.</li>
 </ul>
 <h2 id="recurring-references">Recurring references</h2>
 <ul>
-<li><a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>: HEP-Ex-Bench. It reappeared in the 11-25 listing and anchors the agents thread.</li>
-<li><a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>: the toponium <span class="arithmatex">\(\kappa\)</span> formalism. It reappeared in the 11-25 listing and was extended by <a href="https://arxiv.org/abs/2611.09666">arXiv:2611.09666</a>.</li>
-<li><a href="https://arxiv.org/abs/2611.29197">arXiv:2611.29197</a>: halo anisotropy, the LZ-limit and higgsino-access anchor.</li>
-<li><a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>: the look-elsewhere reference for future significance debates.</li>
-<li><a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a>: the PTA stress-test template.</li>
-<li><a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a> and <a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a>: the paired limits on GPD extraction.</li>
-<li><a href="https://arxiv.org/abs/2611.35801">arXiv:2611.35801</a>: the interpretability standard (null controls) and the IRC-encoding result.</li>
-<li><a href="https://arxiv.org/abs/2611.34804">arXiv:2611.34804</a>: the <span class="arithmatex">\(V_{ud}\)</span> radiative-correction benchmark.</li>
-<li><a href="https://arxiv.org/abs/2611.32854">arXiv:2611.32854</a>: the four-loop <span class="arithmatex">\(g-2\)</span> geometric input.</li>
+<li><a href="https://arxiv.org/abs/2611.34888">arXiv:2611.34888</a>: look-elsewhere review, anchor for significance debates</li>
+<li><a href="https://arxiv.org/abs/2611.38131">arXiv:2611.38131</a>: unsearched-signature census</li>
+<li><a href="https://arxiv.org/abs/2611.33100">arXiv:2611.33100</a>: CANON, deterministic-gate agent design</li>
+<li><a href="https://arxiv.org/abs/2611.41668">arXiv:2611.41668</a>: DiaGen as verifiable component</li>
+<li><a href="https://arxiv.org/abs/2611.34631">arXiv:2611.34631</a>: GPD ill-conditioning</li>
+<li><a href="https://arxiv.org/abs/2611.37868">arXiv:2611.37868</a>: GPD pixel/finite-element extraction</li>
+<li><a href="https://arxiv.org/abs/2611.34263">arXiv:2611.34263</a>: NNLO <span class="arithmatex">\(B_c\)</span> form factors, <span class="arithmatex">\(R(J/\psi)\)</span></li>
+<li><a href="https://arxiv.org/abs/2611.35099">arXiv:2611.35099</a>: PTA stress test, hardening threshold</li>
+<li><a href="https://arxiv.org/abs/2611.27704">arXiv:2611.27704</a>: toponium <span class="arithmatex">\(\kappa\)</span> formalism, reappeared mid-week</li>
+<li><a href="https://arxiv.org/abs/2611.28194">arXiv:2611.28194</a>: HEP-Ex-Bench, reappeared mid-week</li>
+<li><a href="https://arxiv.org/abs/2611.32854">arXiv:2611.32854</a>: Calabi–Yau periods in four-loop electron <span class="arithmatex">\(g-2\)</span> (the four-loop integral thread, with <a href="https://arxiv.org/abs/2611.32544">arXiv:2611.32544</a>)</li>
 </ul>
   </article>
   
@@ -1679,7 +1798,7 @@ digest thinks with. Read these to catch up after time away.</p>
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-01 07:50 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-01 09:04 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

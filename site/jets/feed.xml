@@ -7,7 +7,163 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Heavy-flavor energy correlators and transverse-momentum projections in forward proton-nucleus collisions</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-38117</link>
+    <guid isPermaLink="false">arxiv:2611.38117</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lei Wang</dc:creator>
+    <description><![CDATA[<p>The author builds three observables for forward D⁰D̄⁰ and B⁰B̄⁰ pairs at LHCb, computed in a massive hybrid-CGC framework (rcBK/AAMQS dipoles, threshold-matched SCET/bHQET Sudakov, finite-mass fragmentation):</p>
+<ul>
+<li><strong>HF-TEEC.</strong> Pairs are weighted by (E_T1 E_T2)^n. This shifts the sampled fragmentation Mellin moment by +n and reduces the relative DPS fraction, because SPS pairs have correlated p_T and DPS pairs do not.</li>
+<li><strong>HF-ATEEC.</strong> This is Σ(τ)−Σ(1−τ). It cancels a flat DPS pedestal and all even harmonics exactly, and it can be built directly from LHCb&rsquo;s symmetric ΔΦ histograms.</li>
+<li><strong>K⊥ ≡ a_T.</strong> This is the pair imbalance projected orthogonal to the di-meson axis. It is even in the fragmentation asymmetry ε, so the linear longitudinal recoil drops out. In the factorized back-to-back limit, its 1D cosine transform cancels S_P and S_NP in the pPb/pp ratio.</li>
+</ul>
+<p>At LO the calculation reproduces the away-side shape of LHCb D⁰D̄⁰ data in pp at 7 TeV and pPb at 8.16 TeV. For the HF-ATEEC it does so over τ∈[0.10,0.50]. The data dip negative at τ≲0.08, which the paper attributes to the near-side NLO g→cc̄ peak that LO undershoots. The abstract reports that saturation broadens K⊥ more than both nNNPDF3.0 shadowing and Gaussian broadening, with the largest separation for B⁰B̄⁰. The hierarchy is stated to survive the five-point C_NP scan, c_match∈{0.5,2}, and detector smearing.</p>
+<p>Relevance to this topic is moderate. These are energy correlators and a_T on identified heavy-meson pairs, not on jet constituents. The DPS-cancelling antisymmetrization and the ε-insensitive projection are portable ideas. The text cuts off in Sec. 5.2, right after &ldquo;the ratio drops to 0.82&rdquo; at τ→0, so the quantitative K⊥ results are not in hand. Two further caveats from the text:
+- The whole calculation is LO in the hard factor.
+- The 1D cosine-transform cancellation holds only approximately at finite acceptance.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Higher logarithmic accuracy with disordered parton showers</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-38143</link>
+    <guid isPermaLink="false">arxiv:2611.38143</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Melissa van Beekveld et al.</dc:creator>
+    <description><![CDATA[<p>PanScales extends its NNLL machinery for global event shapes to PanLocal, the dipole-local-recoil shower. Under strict ordering, the ratio ω^(S)/ω^(E) of shower to exact double-soft weight has a &ldquo;fissure&rdquo; that vanishes exponentially in rapidity separation. No finite overhead Ω can therefore bound the acceptance probability.</p>
+<p>The fix is to allow the second emission to be disordered by up to Δ^(disord)=1 in ln v:
+- Ordered histories are capped at min(ω^E/Ωω^(S,ord), 1).
+- Disordered histories fill the remainder, max(ω^E−Ωω^(S,ord), 0)/Ωω^(S,disord).
+- Because the region is O(1) in the Lund plane, the change enters only at NNLL. The induced Sudakov effect enters only at α_s³.</p>
+<p>The resulting overheads are:</p>
+<table>
+<thead>
+<tr>
+<th>Shower</th>
+<th>Overhead Ω</th>
+<th>Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PanLocal</td>
+<td>3</td>
+<td>Bounded for the first time</td>
+</tr>
+<tr>
+<td>PanGlobal β_ps=½</td>
+<td>2 (was ~20)</td>
+<td>Roughly an order-of-magnitude speed gain</td>
+</tr>
+</tbody>
+</table>
+<p>The paper also gives drift coefficients ⟨Δ_y⟩ and ⟨Δ_lnkt⟩, which fix ΔB₂ and ΔK₂ (Table 2). Separately, spin correlations are made compatible with the double-soft correction: the azimuth is generated with the collinear projection of the splitting amplitude, while the full amplitudes still propagate the density matrices. This gives a pure cos 2Δψ modulation, so the shower denominator is tractable.</p>
+<p>For substructure specifically, Table 1 is the key point. The paper targets NNDL for subjet multiplicity, NSL for non-global observables and NNLL for global event shapes. It explicitly does <strong>not</strong> yet reach NSL for mMDT/SoftDrop or fragmentation functions, because the triple-collinear real correction and B₂(z) are still missing from the shower. The text truncates inside the fixed-order tests, before the all-order validation and timing tables.</p>]]></description>
+  </item>
+
+  <item>
+    <title>JetFUEL: A physics-informed recipe for particle cloud generation with flow matching</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-39235</link>
+    <guid isPermaLink="false">arxiv:2611.39235</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Arjun Sharma et al.</dc:creator>
+    <description><![CDATA[<p>This is an ML4PS workshop paper presenting a 617k-parameter generator built from three ingredients:
+- <strong>Architecture.</strong> A Lorentz-equivariant, LorentzNet-derived velocity field that uses only scalars and four-vectors, with no geometric-algebra multivectors and no local canonicalization.
+- <strong>Riemannian flow matching on a mass shell.</strong> The light cone has a degenerate metric, so massless constituents are lifted to a regulator hyperboloid H_m with m=0.1 in scaled units. Training and exponential-Euler sampling stay on that shell, so E&gt;0 holds by construction.
+- <strong>Class-conditional classifier-free guidance.</strong> This is claimed to be the first use of CFG for jet generation.</p>
+<p>A short theorem shows that an equivariant flow from a rotation-invariant prior can only produce rotation-invariant distributions. The model therefore needs a jet-axis-aligned prior (Gaussian, σ=0.15 in η and φ) and the jet four-vector as an extra reference input.</p>
+<p>Results on JetNet-30, FPND (lower is better):</p>
+<table>
+<thead>
+<tr>
+<th>Class</th>
+<th>JetFUEL</th>
+<th>MPGAN</th>
+<th>OmniLearn</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gluon</td>
+<td>0.080 (W1M 8.1×10⁻⁴)</td>
+<td>0.12</td>
+<td>0.02</td>
+</tr>
+<tr>
+<td>Light quark</td>
+<td>0.155 (0.133 with w=0.25)</td>
+<td>0.35</td>
+<td>0.02</td>
+</tr>
+<tr>
+<td>Top</td>
+<td>0.369 (0.174 with w=0.5)</td>
+<td>0.36</td>
+<td>0.04</td>
+</tr>
+</tbody>
+</table>
+<p>&ldquo;Competitive&rdquo; is fair against MPGAN and PC-JeDi only. JetFUEL is clearly behind FPCD, PET and OmniLearn on FPND and on most W1M/W1P values.</p>
+<p>Caveats:
+- The CFG weight was chosen per class to minimize FPND, and FPD degrades badly with guidance (top: 8.3 → 28.3).
+- Generation takes about 3700 s for 128 steps on one A40, and quality is very step-sensitive (FPND 0.41 at 32 steps).
+- The appendix notes top and light-quark N-subjettiness is less well reproduced.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Probing the space-time structure of the jet-induced medium response with HBT interferometry</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-39338</link>
+    <guid isPermaLink="false">arxiv:2611.39338</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Dexing Zhu et al.</dc:creator>
+    <description><![CDATA[<p>This is a proceedings contribution. The authors propose π⁺π⁺ HBT correlations in γ-triggered events (p_T^γ&gt;100 GeV) as a coordinate-space probe of the Mach-cone and diffusion-wake response. They use CoLBT-hydro for 0–10% O+O at 5.36 TeV, with Lednický–Lyuboshits correlation functions and same-event/mixed-event construction.</p>
+<p>The two results:
+- <strong>Response alone.</strong> Using only freeze-out pions, the medium response suppresses C(k<em>) by about 0.2% over k</em>≈0.03–0.08 GeV, with a minimum near 0.06 GeV (~1.7 fm inhomogeneity scale).
+- <strong>With jet fragmentation and MPI pions added.</strong> The ratio falls to about 0.9 at k*≈0.01–0.02 GeV and about 0.4 in the lowest bin, with a ~4% bump near 0.07 GeV. This swamps the response signal.</p>
+<p>This is tangential to substructure proper; it belongs to jet–medium interaction. The authors flag the MPI treatment as inconsistent, since minijets should alter the bulk initial condition. They also say no subtraction strategy exists yet, so it is effectively a statement that the signal is currently background-dominated.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Disentangling Colour Reconnection and Top-Quark Mass Using Charged-Particle Flow</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2611-40436</link>
+    <guid isPermaLink="false">arxiv:2611.40436</guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ahmed Bellagroudi et al.</dc:creator>
+    <description><![CDATA[<p>This is a Pythia 8.318 particle-level study in the dilepton eμ channel, using an m_ℓb (minimax) template fit. Across CR models the fitted mass moves by −0.73 to +0.28 GeV.</p>
+<p><strong>Mechanism.</strong> The m_ℓb shift tracks the fractional change in in-cone charged p_T as δm/m ≈ ½ δE_b/E_b. For top-specific CR at s=0.15, a −1.1% change in in-cone charged p_T predicts −0.8 GeV, against −0.73 GeV observed. CR switched off does not follow this pattern.</p>
+<p><strong>Flow features.</strong> Nine charged-particle features (in-cone and out-of-jet multiplicities and p_T, multiplicity tails, p̄_T quantiles) barely respond to m_t. Their means alone are degenerate with b-fragmentation; the shape features break that degeneracy. Lund a=0.78 can still mimic gluon-move CR.</p>
+<p><strong>Joint fit and blind tests.</strong> The mass and flow are fitted together with a continuous CR strength s:</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>In-family (24 blind samples)</td>
+<td>RMS error 0.18 → 0.096 GeV; coverage 16/24 at 68%, 24/24 at 95%</td>
+</tr>
+<tr>
+<td>Out-of-family (12 samples)</td>
+<td>Goodness-of-fit flags CR-off, but not top1/2/4 or early resonance decays</td>
+</tr>
+<tr>
+<td>CMS tunes (CP5, CP5-CR1, CP5-CR2)</td>
+<td>All flagged, but shifted +0.43 to +0.67 GeV; fallback intervals miss 5/6</td>
+</tr>
+</tbody>
+</table>
+<p>The calibration is therefore tune-specific. Within CP5, the CMS CR variants mimic s≈0.13–0.15 in the flow features while barely moving the mass.</p>
+<p><strong>NLO check (MC@NLO).</strong> It confirms the CR response (−0.48±0.11 GeV) and the FSR response (−0.61±0.11 GeV), with stable flow directions; the closure residual is −0.18±0.12 GeV.</p>
+<p><strong>Not corrected.</strong> Recoil-to-b (+0.25±0.10 GeV) and Bowler r_b=1.05 (−0.16±0.11 GeV) shift the mass by similar amounts and lie largely outside the CR–FSR flow plane.</p>
+<p><strong>ATLAS data.</strong> The out-of-jet measurement is CR-sensitive, but CP5 describes it poorly (χ²=93/6), so it does not constrain s.</p>
+<p>For this topic, the useful content is b-jet charged constituents used as an in-situ response handle. The demonstration that FSR coupling and recoil scheme matter as much as CR also connects to the shower-accuracy programme in <a href="https://arxiv.org/abs/2611.38143">arXiv:2611.38143</a>. The text truncates in Sec. 9.</p>]]></description>
+  </item>
 
   <item>
     <title>What does the Particle Transformer know about QCD? Sparse autoencoders and concept erasure with null controls</title>
@@ -3409,56 +3565,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">V. Ciccarella et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (hadronic energy reconstruction, jet energy resolution, ParticleNet) — abstract only, not yet read for a briefing.</em></p>
 <p>Future electron-positron Higgs factories require excellent jet energy resolution to perform precision measurements of Higgs boson couplings to quarks and gluons. Although homogeneous crystal calorimeters provide remarkable electromagnetic energy resolution, their highly non-compensating response makes hadronic energy reconstruction particularly challenging. In this work, software compensation techniques are investigated for CRILIN, a longitudinally segmented Cherenkov crystal electromagnetic calorimeter based on PbF_2 crystals. Using Geant4 simulations of pion showers, it is shown that shower-shape observables are strongly correlated with the fraction of deposited energy reconstructed in a CRILIN module. Simple event-by-event corrections based on the shower transverse RMS and longitudinal center-of-gravity already yield a substantial improvement in hadronic energy reconstruction. A ParticleNet Graph Neural Network exploiting the full three-dimensional shower topology achieves significantly improved performance with respect to simple energy sum reconstruction. Under several different assumptions for the downstream hadronic calorimeter resolution, the GNN-based reconstruction significantly reduces the effective CRILIN contribution to the combined calorimetric resolution, therefore preserving an excellent combined ECAL+HCAL performance. The dependence of the result on the assumed HCAL resolution is also studied and found to be limited within the range considered. These results demonstrate that highly granular crystal calorimeters can recover a large fraction of the information lost because of their intrinsically non-compensating response through software-based compensation techniques, enabling excellent hadronic energy resolution in a combined ECAL+HCAL system and making such detectors promising candidates for future collider experiments.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Azimuthal decorrelation in diffractive dijet production</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-02230</link>
-    <guid isPermaLink="false">arxiv:2606.02230</guid>
-    <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ding Yu Shao et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (energy-energy correlator, energy correlator, jet axis) — abstract only, not yet read for a briefing.</em></p>
-<p>We calculate the azimuthal angular decorrelation of diffractive dijets in ultra-peripheral heavy-ion, ep, and eA collisions to probe non-perturbative diffractive transverse momentum-dependent distributions. Focusing on the dominant semi-inclusive channel with an unobserved semi-hard gluon, we perform an all-order resummation of soft gluon emissions for the transverse energy-energy correlator observable, accounting for both initial and final state radiation. We also analyze heavy-quark pair production and demonstrate the sensitivity of the decorrelation to the jet axis definition. Finally, we provide numerical predictions for relevant kinematics at LHC UPCs, HERA, and the future EIC. Our results demonstrate that the acoplanarity of diffractive dijet production could serve as a promising probe of diffractive transverse momentum-dependent distributions.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Projected Energy Correlators: Two-Loop Jet Functions and NNLL Resummation</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-02714</link>
-    <guid isPermaLink="false">arxiv:2606.02714</guid>
-    <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kyle Lee et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (energy correlator, energy correlators, jet function, jet functions) — abstract only, not yet read for a briefing.</em></p>
-<p>We present the next-to-next-to-leading logarithmic (NNLL) collinear resummation of projected N-point energy correlators (ENCs) up to N=6, matched to fixed-order predictions at NLO, in both electron-positron annihilation and Higgs decay to gluons. The key new ingredient is the two-loop jet function for N=4,5,6, which we compute semi-analytically using Integration-by-Parts and differential equations. We further include the leading non-perturbative corrections for ENCs, described by two universal soft matrix elements _1q,_1g of order Λ_QCD, whose evolution is governed by anomalous dimensions for (N-1)-point correlators. The matched distributions are compared with parton-shower simulations from Pythia8 and Herwig7, and we study the sensitivity of both the absolute spectra and their ratios to the two-point energy correlator under variations of α_s and _1q,1g. Our results show that higher-point projected energy correlators are now under quantitative control at NNLL accuracy, opening the door to future α_s extractions with complementary systematics.</p>]]></description>
-  </item>
-
-  <item>
-    <title>QUIVER: Quantum-Informed Views for Enhanced Representations in Large ML Models</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-02785</link>
-    <guid isPermaLink="false">arxiv:2606.02785</guid>
-    <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Aritra Bal et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet flavor) — abstract only, not yet read for a briefing.</em></p>
-<p>Large machine learning models benefit substantially from multimodal inputs that provide a complementary view of the same example. We introduce QUIVER (QUantum-Informed Views for Enhanced Representations, a paradigm that enriches classical data-driven features with a quantum Fisher view: a geometrically motivated, basis-independent summary of higher-order correlations captured by a variational quantum circuit (VQC) trained to perform the same task. Unlike classical feature augmentation, the quantum Fisher information matrix encodes the intrinsic geometry of the learned quantum state manifold. While this feature map, motivated by quantum information theory, is ordinarily non-trivial to model classically, it can surface statistical structure that additional classical data or model capacity finds difficult to learn. This makes the quantum Fisher view a genuinely complementary modality rather than a redundant one. We demonstrate that QUIVER improves standard performance metrics on two benchmark datasets from very different fields: QM9 for predicting molecule properties, and JetClass for predicting jet flavor at the Large Hadron Collider (LHC). The core contribution, however, is domain-agnostic: the quantum Fisher view can be fused into a broad class of model architectures via targeted modifications to the base architecture, to incorporate information about the quantum geometry of the problem. These results demonstrate that quantum-geometric features, extracted from simulated variational circuits, can deliver measurable value for standard machine learning tasks, well before the advent of fault-tolerant quantum hardware.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Search for single production of a vector-like B' quark decaying to a top quark and a W boson in the single-lepton final state in proton-proton collisions at √(s) = 13 TeV</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-01423</link>
-    <guid isPermaLink="false">arxiv:2606.01423</guid>
-    <pubDate>Sun, 31 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMS Collaboration</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (large-radius jet, large-radius jets) — abstract only, not yet read for a briefing.</em></p>
-<p>A search is presented for the single production of a narrow-width vector-like B&rsquo; quark that decays to a t quark and a W boson, with one of the decay products yielding an electron or muon. The data were collected from 2016 to 2018 by the CMS experiment at the LHC in proton-proton collisions at √(s) = 13 TeV, corresponding to an integrated luminosity of 138 fb⁻². The search is performed in a single-lepton final state, where the B&rsquo; quark candidate is reconstructed from an electron or muon, missing transverse momentum, one large-radius jet, and one small-radius jet if the t quark decays leptonically. The originating particles of large-radius jets are identified using a neural-network-based tagger, and the dominant background contributions are modeled from data using a neural autoregressive flow network. This search is the most sensitive to date to the single production of narrow-width B&rsquo; quarks, excluding singlet B&rsquo; quarks with Γ/m_B&rsquo; = 5% for masses between 0.8 and 1.23 TeV. Limits are also placed on the production cross section of single B&rsquo; quarks produced in association with t quarks, and on the coupling factor of the B&rsquo; quark to electroweak bosons.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Energy-energy correlators inside single inclusive jets in heavy-ion collisions with CoLBT-hydro model</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2605-28788</link>
-    <guid isPermaLink="false">arxiv:2605.28788</guid>
-    <pubDate>Wed, 27 May 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Zhong Yang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (energy-energy correlator, energy correlator, energy correlators) — abstract only, not yet read for a briefing.</em></p>
-<p>The energy-energy correlator (EEC) inside jets is a sensitive observable for studying jet modification in the quark-gluon plasma (QGP). However, its interpretation in heavy-ion collisions remains challenging, requiring a consistent understanding of jet evolution across multiple dynamical scales together with a proper treatment of the background subtraction. In this work, we employ an updated CoLBT-hydro framework in which a medium scale Q_M = 2.0 GeV is introduced to separate the vacuum and in-medium stages of the parton shower, enabling a more self-consistent treatment of jet evolution. Using a theoretical background subtraction within the model, the resulting simulation reproduces the recent CMS measurement of the in-jet EEC, and through a decomposition of different contributions, highlights the impact of medium modification on the observable. To further validate the experimental procedure, we also implement the CMS mixed-event background-subtraction method directly in the simulation and find the results are consistent with those obtained with the theoretical background subtraction. Using p_T-ranked jets in each event, we further investigate the dependence of medium modification on the in-medium path length, reflected in the different EECs of leading and sub-leading jets. Finally, we explore the dependence of the leading-jet EEC on the dijet rapidity gap as a signal of the jet-induced diffusion wake.</p>]]></description>
   </item>
 
 </channel>
