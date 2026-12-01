@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from pipeline import category_scan as scan, build_site, common
+from pipeline import category_scan as scan, build_site, common, fetch
 
 
 class CategoryScanTests(unittest.TestCase):
@@ -93,9 +93,9 @@ class CategoryScanTests(unittest.TestCase):
     def test_fetch_deduplicates_and_filters_replacements(self):
         entry = dict(id='https://arxiv.org/abs/2609.12345v1', title='LHC', summary='Abstract: test',
                      arxiv_announce_type='new')
-        response = unittest.mock.Mock(content=b'feed')
+        response = unittest.mock.Mock(content=b'feed', status_code=200)
         feed = unittest.mock.Mock(bozo=False, version='atom10', entries=[entry, entry, dict(entry, id='2609.99999', arxiv_announce_type='replace')])
-        with patch.object(scan.httpx, 'get', return_value=response), patch.object(scan.feedparser, 'parse', return_value=feed):
+        with patch.object(fetch.httpx, 'get', return_value=response), patch.object(fetch.feedparser, 'parse', return_value=feed):
             self.assertEqual(len(scan.fetch_category('cs.LG', ['new', 'cross'])), 1)
             feed.bozo = True
             with self.assertRaises(ValueError):

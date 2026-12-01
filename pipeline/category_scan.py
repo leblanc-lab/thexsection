@@ -10,11 +10,9 @@ import json
 import time
 from pathlib import Path
 
-import feedparser
-import httpx
 
 from .common import ROOT, load_config, parse_date
-from .fetch import FEED_URL, _entry_to_paper
+from .fetch import fetch_announcements
 from .scan import render, scan_day
 
 DATA_DIR = ROOT / "data" / "category-scan"
@@ -63,17 +61,8 @@ def source_slug(topic: dict) -> str:
 
 
 def fetch_category(category: str, announce_types: list[str]) -> list[dict]:
-    response = httpx.get(FEED_URL.format(cat=category), timeout=60, follow_redirects=True)
-    response.raise_for_status()
-    feed = feedparser.parse(response.content)
-    if feed.bozo or not feed.version:
-        raise ValueError(f"Invalid arXiv feed for {category}; leaving stored data intact")
-    papers = {}
-    for entry in feed.entries:
-        paper = _entry_to_paper(entry)
-        if paper and paper["announce_type"] in announce_types:
-            papers.setdefault(paper["id"], paper)
-    return sorted(papers.values(), key=lambda p: p["id"])
+    papers = fetch_announcements(category, announce_types, parse_date(None))
+    return sorted(papers, key=lambda p: p["id"])
 
 
 def scan_file(path: Path, topic: dict, *, history: bool = False) -> int:
