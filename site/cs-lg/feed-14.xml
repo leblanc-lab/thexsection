@@ -6,7 +6,57 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Wasserstein Variational Inference</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2018.html#a1805-11284</link>
+    <guid isPermaLink="false">arxiv:1805.11284</guid>
+    <pubDate>Mon, 04 Jun 2018 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Luca Ambrogioni et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>This paper introduces Wasserstein variational inference, a new form of approximate Bayesian inference based on optimal transport theory. Wasserstein variational inference uses a new family of divergences that includes both f-divergences and the Wasserstein distance as special cases. The gradients of the Wasserstein variational loss are obtained by backpropagating through the Sinkhorn iterations. This technique results in a very stable likelihood-free training method that can be used with implicit distributions and probabilistic programs. Using the Wasserstein variational inference framework, we introduce several new forms of autoencoders and test their robustness and performance against existing variational autoencoding techniques.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Differential Properties of Sinkhorn Approximation for Learning with Wasserstein Distance</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2018.html#a1805-11897</link>
+    <guid isPermaLink="false">arxiv:1805.11897</guid>
+    <pubDate>Wed, 30 May 2018 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Giulia Luise et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein, title: sinkhorn) — original abstract; no AI summary.</em></p>
+<p>Applications of optimal transport have recently gained remarkable attention thanks to the computational advantages of entropic regularization. However, in most situations the Sinkhorn approximation of the Wasserstein distance is replaced by a regularized version that is less accurate but easy to differentiate. In this work we characterize the differential properties of the original Sinkhorn distance, proving that it enjoys the same smoothness as its regularized version and we explicitly provide an efficient algorithm to compute its gradient. We show that this result benefits both theory and applications: on one hand, high order smoothness confers statistical guarantees to learning with Wasserstein approximations. On the other hand, the gradient formula allows us to efficiently solve learning and optimization problems in practice. Promising preliminary experiments complement our analysis.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Unsupervised Alignment of Embeddings with Wasserstein Procrustes</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2018.html#a1805-11222</link>
+    <guid isPermaLink="false">arxiv:1805.11222</guid>
+    <pubDate>Tue, 29 May 2018 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Edouard Grave et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>We consider the task of aligning two sets of points in high dimension, which has many applications in natural language processing and computer vision. As an example, it was recently shown that it is possible to infer a bilingual lexicon, without supervised data, by aligning word embeddings trained on monolingual data. These recent advances are based on adversarial training to learn the mapping between the two embeddings. In this paper, we propose to use an alternative formulation, based on the joint estimation of an orthogonal matrix and a permutation matrix. While this problem is not convex, we propose to initialize our optimization algorithm by using a convex relaxation, traditionally considered for the graph isomorphism problem. We propose a stochastic algorithm to minimize our cost function on large scale problems. Finally, we evaluate our method on the problem of unsupervised word translation, by aligning word embeddings trained on monolingual data. On this task, our method obtains state of the art results, while requiring less computational resources than competing approaches.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Robust Hypothesis Testing Using Wasserstein Uncertainty Sets</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2018.html#a1805-10611</link>
+    <guid isPermaLink="false">arxiv:1805.10611</guid>
+    <pubDate>Sun, 27 May 2018 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rui Gao et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>We develop a novel computationally efficient and general framework for robust hypothesis testing. The new framework features a new way to construct uncertainty sets under the null and the alternative distributions, which are sets centered around the empirical distribution defined via Wasserstein metric, thus our approach is data-driven and free of distributional assumptions. We develop a convex safe approximation of the minimax formulation and show that such approximation renders a nearly-optimal detector among the family of all possible tests. By exploiting the structure of the least favorable distribution, we also develop a tractable reformulation of such approximation, with complexity independent of the dimension of observation space and can be nearly sample-size-independent in general. Real-data example using human activity data demonstrated the excellent performance of the new robust detector.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Primal-Dual Wasserstein GAN</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2018.html#a1805-09575</link>
+    <guid isPermaLink="false">arxiv:1805.09575</guid>
+    <pubDate>Thu, 24 May 2018 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mevlana Gemici et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>We introduce Primal-Dual Wasserstein GAN, a new learning algorithm for building latent variable models of the data distribution based on the primal and the dual formulations of the optimal transport (OT) problem. We utilize the primal formulation to learn a flexible inference mechanism and to create an optimal approximate coupling between the data distribution and the generative model. In order to learn the generative model, we use the dual formulation and train the decoder adversarially through a critic network that is regularized by the approximate coupling obtained from the primal. Unlike previous methods that violate various properties of the optimal critic, we regularize the norm and the direction of the gradients of the critic function. Our model shares many of the desirable properties of auto-encoding models in terms of mode coverage and latent structure, while avoiding their undesirable averaging properties, e.g. their inability to capture sharp visual features when modeling real images. We compare our algorithm with several other generative modeling techniques that utilize Wasserstein distances on Frechet Inception Distance (FID) and Inception Scores (IS).</p>]]></description>
+  </item>
 
   <item>
     <title>Wasserstein Discriminant Analysis</title>

@@ -7,7 +7,57 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Quantum Graph Neural Networks for Jet Tagging on Quantum Hardware</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2609-04367</link>
+    <guid isPermaLink="false">arxiv:2609.04367</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Benjamin Jobilal et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (jet charge, particle flow, jet tagging, flavor tagging, Large Hadron Collider, collider, colliders) — original abstract; no AI summary.</em></p>
+<p>Jets are central to the physics programs of both current and future colliders, from precision Standard Model measurements and searches for new physics at the Large Hadron Collider to studies of nucleon structure at the future Electron-Ion Collider. Motivated by these applications, we explore quantum machine learning for jet classification and present a permutation-invariant Quantum Graph Neural Network (QGNN) applied to particle-cloud representations of jets. We apply the model to two such discrimination tasks: quark vs. gluon and up vs. down quark flavor tagging, with the latter being, to our knowledge, the first application of a quantum model to this problem. In the ideal simulation, the QGNN performs competitively against the Particle Flow Network and traditional QCD observables. We further deploy scaled-down models to IBM and IonQ quantum processing units (QPUs), where we train and evaluate them, obtaining promising results. Finally, we perform an interpretability analysis to characterize the observables learned by the quantum model, relating them to generalized angularities for the quark-gluon study and to jet charge for the flavor study.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Bridging the generator gap: weight-space repair of neural networks for jet tagging with Fisher steering</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-00181</link>
+    <guid isPermaLink="false">arxiv:2612.00181</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Aritra Bal et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (jet tagging, quark and gluon jets, gluon jets, ParticleNet, Large Hadron Collider, collider) — original abstract; no AI summary.</em></p>
+<p>At the Large Hadron Collider, the separation of quark-enriched signals, such as those produced by vector boson fusion, from gluon-rich QCD backgrounds is important for many analyses. Machine learning taggers for this task are typically trained on simulated samples from Monte-Carlo event generators, which often differ in how they model quark and gluon jets. A neural network trained on one generator can lose discrimination power on another, reducing the gluon rejection at a given quark efficiency and contributing to the systematic uncertainty of analyses that use the tagger. We introduce weight-space repair, a technique in which we use the Fisher information matrix of the network in parameter space, to locate the layers most sensitive to a change of generator (Fisher scouting) and identify the directions along which to adjust their weights (Fisher steering). The correction is a linear combination of these directions, with coefficients fitted on labelled target jets. We test the method on a convolutional neural network and the ParticleNet architecture. For ParticleNet, we show that five directions recover most of the gain in discrimination obtained by finetuning tens of thousands of weights on the same jets, for transfers in either direction between Herwig and Pythia. The convolutional network also approaches its finetuning benchmark with a larger set of steering directions. The method can in principle adapt differentiable classifiers to new input distributions well beyond particle physics.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Representations + Lie Algebra = Explanations</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-00439</link>
+    <guid isPermaLink="false">arxiv:2612.00439</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Callie Sardina et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (winner-take-all) — original abstract; no AI summary.</em></p>
+<p>Graph Neural Networks (GNNs) are powerful yet remain `black box&rsquo; models, and their use in high-stakes domains requires explanation methods that are both mathematically principled and semantically faithful. Existing factual explainers identify influential subgraphs via discrete combinatorial search, while counterfactual methods perturb the latent embedding without geometric constraints, frequently producing out-of-distribution (OOD) artifacts that are infeasible or structurally invalid. We address both limitations by framing GNN reasoning as symmetry transformation on a learned latent manifold. We introduce GLIDE: Graph LIe Decomposition Explainer. We model the GNN latent space as a smooth manifold acted upon by a continuous Lie group G, and we learn a basis {A_k} for the associated Lie algebra 𝔤. Factual explanations correspond to the factual flows {exp(X)·z : X∈𝔥_z}, generated by the subspace 𝔥_z⊂𝔤 of directions that preserve the predicted class to first order. Counterfactual explanations are transverse flows generated by the complement 𝔪, which traverse the decision boundary along the shortest algebraic path. We show that this decomposition is reductive, guarantee that all generated trajectories remain within a bounded neighborhood of latent space, establish that orthogonal generator bases produce locally independent counterfactual directions, and show that winner-take-all sparsity recovers the unique minimal-norm counterfactual generator. Empirical evaluation on synthetic (BA-2Motifs) and biochemical (MUTAG, PROTEINS, NCI1, AIDS) benchmarks demonstrates that our framework achieves high-quality factual and counterfactual explanations with strict latent proximity, outperforming all baseline methods.</p>]]></description>
+  </item>
+
+  <item>
+    <title>WADE: Wasserstein Distributional Alignment for Knowledge Erasure in LLMs</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-00534</link>
+    <guid isPermaLink="false">arxiv:2612.00534</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Hanyu Pei et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Machine unlearning for large language models aims to remove the influence of specified forget data while preserving retained knowledge. Retraining on the retained set is the gold standard, but is prohibitively expensive. Existing approximate methods typically optimize proxy forget losses or steer forget activations toward a single target vector, which can suppress forgotten answers without matching the distribution of forget-query behavior. We propose WADE, a closed-form activation-editing method that casts LLM unlearning as distributional alignment in activation space. WADE edits selected MLP down-projection matrices so that the mean and covariance of forget-query activations match a target distribution induced by unknown-entity prompts, under a second-order Wasserstein objective with a retain-key regularizer. A Bures-Procrustes reduction yields a non-iterative, ridge-regularized weight update that provably does not increase the surrogate objective. On TOFU across three LLM families, WADE attains the lowest KS distance to the retrain-only reference among the evaluated baselines at their published settings; under per-method hyperparameter sweeps it provides the low-KS end of the alignment-utility frontier, while NPO attains higher utility and K-FADE reaches a neighboring point at much higher cost. Membership-inference probes show retrain-comparable aggregate leakage, with a remaining gap under Min-K++.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Sharp error asymptotics for expected batch optimal transport plans: the semidiscrete case</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-01230</link>
+    <guid isPermaLink="false">arxiv:2612.01230</guid>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jongha Jeon</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Minibatch optimal transport couples k source samples with k target samples by solving a small assignment problem, and is widely used to build couplings for flow matching. The expected batch plan differs from the population optimal plan, and the available bounds on this error are compatible with any rate of decay of the squared Wasserstein distance between k⁻² and k⁻¹/2. We consider a smooth log-concave source on ℝ^d satisfying an integrability condition (Gaussians included) and a finitely supported target, and determine the exact asymptotic behaviour of the error: k³/2 times the squared 2-Wasserstein distance between the expected batch plan and the optimal plan converges to 4Λ/(3√(π)), where Λ is an explicit functional of the Laguerre cells of the optimal plan, the source density on their faces, and the covariance of the batch dual weights. The dimension enters only through Λ. The limit has a practical consequence: drawing the target points of each batch (its labels) in exact proportions (stratification), rather than independently, multiplies the constant by 2⁻³/2. We also show that the natural &ldquo;mislabelled mass times squared distance&rdquo; functional asymptotically underestimates the error by a factor of exactly √(2). The proof combines a stability estimate for batch dual weights under replacement of one sample, a cancellation of their bias obtained from the exact marginal constraint, a Kantorovich dual certificate that depends only on the coordinate normal to the cell faces, and a multiscale Poincaré argument near the junctions of cells.</p>]]></description>
+  </item>
 
   <item>
     <title>Minimax Optimality for Factored Optimal-Transport Distributionally-Robust Policy Learning in Contextual Bandits</title>
@@ -1957,56 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Haoyi Jia et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (Large Hadron Collider, collider, colliders) — original abstract; no AI summary.</em></p>
 <p>Generic event-level anomaly detection for collider physics has two recurring problems: anomaly scores are hard to interpret, and they correlate strongly with energy scale and object multiplicity. We present Organized Representation via Contrastive learning for Anomaly detection (ORCA), a two-stage framework that first learns an embedding space via supervised contrastive learning across a diverse set of physics processes, then runs a standard autoencoder in that space to generate event-level anomaly scores. On a simulated dataset consistent with conditions at the High-Luminosity Large Hadron Collider, ORCA delivers significant gains in both breadth and depth of sensitivity to new physics signals with respect to a baseline autoencoder architecture. Beyond improved sensitivity, the contrastive embedding makes the anomalous sample interpretable: because known processes occupy distinct regions of the space, a maximum-likelihood template fit to the embedding distributions can attribute events in an anomalous sample to template physics processes with quantified uncertainties. We demonstrate that the fit accurately recovers injected signal yields, including for signals excluded from the training of the embedding, and characterizes signals absent from the template library through the known processes they most resemble. These results establish ORCA as a route to interpretable anomaly detection-based searches at colliders, where the embedding geometry carries higher dimensional physics information compared to standard one-dimensional output fits, enhancing downstream statistical analysis.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Distance Is Not Enough: Forget-Retain Alignment Gap Predicts LLM Relearning Robustness</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-25429</link>
-    <guid isPermaLink="false">arxiv:2608.25429</guid>
-    <pubDate>Wed, 26 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Chen et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (Yi Chen) — original abstract; no AI summary.</em></p>
-<p>Machine unlearning aims to make a model forget specific data, yet unlearned LLMs often fail to stay unlearned: brief fine-tuning can revive removed knowledge. Existing robustness predictors rely on global weight-space displacement, but distance alone can be misleading when random or destructive updates collapse performance. We argue that relearning robustness depends on update structure: robust unlearning should affect forget-critical weights while sparing retain-critical ones. We introduce the Forget-Retain Alignment Gap (FRAG), a training-free predictor that scores an update&rsquo;s forget-retain alignment without running a relearning attack, and separates selective from dense updates more reliably than global distance. Building on the forget-critical, retain-sparing principle, Forget-Retain Pruning (FRP) improves relearning robustness. Our results suggest that weight selectivity better explains robustness than distance alone. Code is available at https://github.com/Yi1-Chen/FRAG.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Generative Modeling by Minimizing the Wasserstein-2 Loss</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2406-13619</link>
-    <guid isPermaLink="false">arxiv:2406.13619</guid>
-    <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yu-Jui Huang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>This paper develops a generative model by minimizing the second-order Wasserstein loss (the W_2 loss) through a distribution-dependent ordinary differential equation (ODE), whose dynamics involves the Kantorovich potential associated with the true data distribution and a current estimate of it. A main result shows that the time-marginal laws of the ODE form a gradient flow for the W_2 loss, which converges exponentially to the true data distribution. An Euler scheme for the ODE is proposed and it is shown to recover the gradient flow for the W_2 loss in the limit. An algorithm is designed by following the scheme and applying persistent training, which naturally fits our gradient-flow approach. In both low- and high-dimensional experiments, our algorithm outperforms Wasserstein generative adversarial networks by increasing the level of persistent training appropriately.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Cross-Domain Transfer with Particle Physics Foundation Models: From Jets to Neutrino Interactions</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2604-12364</link>
-    <guid isPermaLink="false">arxiv:2604.12364</guid>
-    <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Gregor Krzmanc et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (Ben Nachman, Vinicius Mikuni) — original abstract; no AI summary.</em></p>
-<p>Future AI-based studies in particle physics will likely start from a foundation model to accelerate training and enhance sensitivity. As a step toward a general-purpose foundation model for particle physics, we investigate whether the OmniLearned and ParticleViT foundation models pretrained on diverse high-Q² simulated and real pp and ep collisions retain useful knowledge to a few-GeV fixed-target neutrino experiment. We process MINERvA neutrino&ndash;nucleus scattering events and evaluate pretrained models on two types of tasks: regression of available energy and binary classification of charged-current pion final states (CC1π^±, CCNπ^±, and CC1π⁰). Pretrained OmniLearned and ParticleViT models outperform similarly sized models trained from scratch at the same compute budget, with the largest gains for OmniLearned on regression and for ParticleViT on classification. When the same transformer architecture is instead initialized from unrelated text pretraining (BERT), this advantage appears only marginally for classification in terms of compute efficiency and not in any way for regression. These results suggest that particle-level foundation models acquire inductive biases that generalize across large differences in energy scale, detector technology, and underlying physics processes, pointing toward detector-agnostic inference in particle physics.</p>]]></description>
-  </item>
-
-  <item>
-    <title>A Circuit, Not The Circuit: Non-Unique Causal Localisation of the Mamba-2 State Sink</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2606-00930</link>
-    <guid isPermaLink="false">arxiv:2606.00930</guid>
-    <pubDate>Tue, 25 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yuhang Jiang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (track function) — original abstract; no AI summary.</em></p>
-<p>Mechanistic interpretability routinely reads a probe and labels its top-activating units as the circuit executing the computation. We test the move in Mamba, on the state sink: the selective state-space analogue of the Transformer attention sink, where the Delta-gate fires disproportionately on boundary tokens such as BOS and newline. At Mamba-1 channel granularity the probe&rsquo;s units carry the causal effect. At Mamba-2 head granularity the label-to-locus link breaks in three ways. The causal set is not unique: a near-disjoint set of top-activation heads, sharing almost none of the specialists, matches or exceeds their ablation effect. Representation does not track function: dual heads, a quarter to over a third of all heads, respond alike to BOS and newline yet do not reproduce the specialists&rsquo; causal profile. And the effect dissociates by intervention surface: perturbing the input-dependent Delta the probe reads moves the loss by at most 0.16 nats, while suppressing the same heads&rsquo; output moves it by 1.5 to 7.3 nats. The heads still matter behaviourally, dropping needle-retrieval success on a RULER-style probe from 30/30 to 0/30 at 1024 context on both flagship checkpoints. A representational signature in a selective state-space model thus marks a behaviourally important head set without pinning down the circuit: a single probe recovers a circuit, not the circuit.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Generative Neural Networks for Sinkhorn Distributionally Robust Hypothesis Testing</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-22746</link>
-    <guid isPermaLink="false">arxiv:2608.22746</guid>
-    <pubDate>Mon, 24 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Fenglin Zhang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: sinkhorn) — original abstract; no AI summary.</em></p>
-<p>This paper studies the Sinkhorn distributionally robust hypothesis testing (SDRHT) problem, seeking a robust detector against least-favorable distributions in Sinkhorn discrepancy-based ambiguity sets centered at the empirical distributions. Existing approaches solve this problem by solving large-scale conic programs, which are not scalable. To overcome this, we propose a generative framework that learns least-favorable distributions and supports efficient training and end-to-end sampling. For the Sinkhorn discrepancy-based ambiguity sets, we first derive an equivalent conditional-KL-divergence representation with respect to kernel-smoothed reference distributions. This property allows us to prove strong duality for both constrained and unconstrained minimax SDRHT formulations. Based on the closed-form optimal detector and Brenier&rsquo;s theorem, we reformulate the max-min dual formulation as a maximization problem over convex potentials whose gradients characterize invertible transport maps between kernel-smoothed distributions and their least-favorable counterparts. We efficiently approximate these potentials using Hyper Input Convex Neural Networks (HyCNNs) equipped with stochastic gradient estimators and prove the representation power of HyCNNs and the distributional universality of their induced transport maps. Numerical results show that the proposed method achieves superior accuracy and robustness across different sample sizes and dimensions, while avoiding the scalability limitations of classical SDRHT methods.</p>]]></description>
   </item>
 
 </channel>
