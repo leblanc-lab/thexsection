@@ -7,7 +7,27 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Reweighting Adversarial Networks for Unbinned Unfolding</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-06603</link>
+    <guid isPermaLink="false">arxiv:2606.06603</guid>
+    <pubDate>Thu, 04 Jun 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Umar Sohail Qureshi et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (jet substructure) — abstract only, not yet read for a briefing.</em></p>
+<p>Differential cross sections are the currency of scientific exchange in particle and nuclear physics. Recently, machine learning methods have enabled unbinned and high-dimensional cross section measurements through new approaches to unfolding. A key challenge with unfolding is that it is a bi-level optimization problem where constraints are available at the detector level while the target is at the particle level, linked by a stochastic detector response. Further complications arise when the particle-level and detector-level distributions have non-overlapping or only partially overlapping support, which can destabilize training and degrade unfolding performance. In this paper, we introduce a new unbinned unfolding technique called the Reweighting Adversarial Network (RAN), which can be viewed as a generalization of the Moment Unfolding protocol to accommodate full phase-space unfolding. RANs address the bi-level optimization problem through a particle-level reweighting function steered by a Wasserstein critic at the detector level. RANs do not require overlapping support at the detector level, nor multiple iterations of training. We evaluate the performance of RANs with Gaussian data and jet substructure studies, including cases specifically designed to stress test the method under vanishing support overlap. We demonstrate that RANs outperform state-of-the-art methods in accuracy and have a lower computational overhead.</p>]]></description>
+  </item>
+
+  <item>
+    <title>3D software compensation of hadronic showers in the CRILIN crystal calorimeter</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-05111</link>
+    <guid isPermaLink="false">arxiv:2606.05111</guid>
+    <pubDate>Wed, 03 Jun 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">V. Ciccarella et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (hadronic energy reconstruction, jet energy resolution, ParticleNet) — abstract only, not yet read for a briefing.</em></p>
+<p>Future electron-positron Higgs factories require excellent jet energy resolution to perform precision measurements of Higgs boson couplings to quarks and gluons. Although homogeneous crystal calorimeters provide remarkable electromagnetic energy resolution, their highly non-compensating response makes hadronic energy reconstruction particularly challenging. In this work, software compensation techniques are investigated for CRILIN, a longitudinally segmented Cherenkov crystal electromagnetic calorimeter based on PbF_2 crystals. Using Geant4 simulations of pion showers, it is shown that shower-shape observables are strongly correlated with the fraction of deposited energy reconstructed in a CRILIN module. Simple event-by-event corrections based on the shower transverse RMS and longitudinal center-of-gravity already yield a substantial improvement in hadronic energy reconstruction. A ParticleNet Graph Neural Network exploiting the full three-dimensional shower topology achieves significantly improved performance with respect to simple energy sum reconstruction. Under several different assumptions for the downstream hadronic calorimeter resolution, the GNN-based reconstruction significantly reduces the effective CRILIN contribution to the combined calorimetric resolution, therefore preserving an excellent combined ECAL+HCAL performance. The dependence of the result on the assumed HCAL resolution is also studied and found to be limited within the range considered. These results demonstrate that highly granular crystal calorimeters can recover a large fraction of the information lost because of their intrinsically non-compensating response through software-based compensation techniques, enabling excellent hadronic energy resolution in a combined ECAL+HCAL system and making such detectors promising candidates for future collider experiments.</p>]]></description>
+  </item>
 
   <item>
     <title>Azimuthal decorrelation in diffractive dijet production</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">The Electron-Positron Alliance et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (event shape) — abstract only, not yet read for a briefing.</em></p>
 <p>The strong coupling constant (α_S) is a fundamental parameter of quantum chromodynamics (QCD), the theory of the strong force. Some of the earliest precise constraints on α_S came from measurements of event shape observables, such as thrust (T), using hadronic Z boson decays produced in e⁺e⁻ collisions. However, recent work has revealed discrepancies between event-shape-based extractions of α_S and values determined using other experimental methods. This work reexamines archived e⁺e⁻ data collected at a collision energy of √(s)=91.2 GeV by the ALEPH detector at the Large Electron-Positron Collider. Modern machine learning techniques are used to correct for detector effects in an unbinned manner, allowing the T distribution to be measured with higher granularity than previous ALEPH measurements. The new measurement reveals a small but systematic shift towards larger values of τ=1-T, and the potential implications of this shift for α_S extractions are illustrated by comparing to state-of-the-art theoretical calculations. In addition, the region of -6&lt;&lt;-2, where poorly-understood non-perturbative effects are large, is compared to modern parton shower Monte Carlo simulations. This measurement provides unique new inputs for α_S extractions and also improves constraints on phenomenological models of QCD dynamics such as parton fragmentation and hadronization.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Spatially Aware Linear Transformer (SAL-T) for Particle Jet Tagging</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2025.html#a2510-23641</link>
-    <guid isPermaLink="false">arxiv:2510.23641</guid>
-    <pubDate>Fri, 24 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Aaron Wang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet tagging) — abstract only, not yet read for a briefing.</em></p>
-<p>Transformers are very effective in capturing both global and local correlations within high-energy particle collisions, but they present deployment challenges in high-data-throughput environments, such as the CERN LHC. The quadratic complexity of transformer models demands substantial resources and increases latency during inference. In order to address these issues, we introduce the Spatially Aware Linear Transformer (SAL-T), a physics-inspired enhancement of the linformer architecture that maintains linear attention. Our method incorporates spatially aware partitioning of particles based on kinematic features, thereby computing attention between regions of physical significance. Additionally, we employ convolutional layers to capture local correlations, informed by insights from jet physics. In addition to outperforming the standard linformer in jet classification tasks, SAL-T also achieves classification results comparable to full-attention transformers, while using considerably fewer resources with lower latency during inference. Experiments on a generic point cloud classification dataset (ModelNet10) further confirm this trend. Our code is available at https://github.com/aaronw5/SAL-T4HEP.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Generative Unfolding of Jets and Their Substructure</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2025.html#a2510-19906</link>
-    <guid isPermaLink="false">arxiv:2510.19906</guid>
-    <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Antoine Petitjean et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet substructure) — abstract only, not yet read for a briefing.</em></p>
-<p>Unfolding, for example of distortions imparted by detectors, provides suitable and publishable representations of LHC data. Many methods for unbinned and high-dimensional unfolding using machine learning have been proposed, but no generative method scales to the several hundred dimensions necessary to fully characterize LHC collisions. This paper proposes a 3-stage generative unfolding framework that is capable of unfolding several hundred dimensions. It is effective to unfold the jet-level kinematics as well as the full substructure of light-flavor jets and of top jets, and is the first generative unfolding study to achieve high precision on high-dimensional jet substructure.</p>]]></description>
   </item>
 
 </channel>
