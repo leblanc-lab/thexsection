@@ -7,7 +7,27 @@
   <description>Computer vision and pattern recognition</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-02686</link>
+    <guid isPermaLink="false">arxiv:2612.02686</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">An Yu et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Dense frame sampling improves temporal coverage for video temporal grounding, yet substantially increases the visual-token cost of video large language models, while query-agnostic compression risks diluting query-relevant evidence under tight budgets. We propose QUOTE, a parameter-free Query-Anchored Unbalanced Optimal Transport compressor integrated into standard projector and LoRA fine-tuning. Within each clip, QUOTE uses query similarity to initialize anchors and source priors, refines anchors with clip features, and merges source tokens via KL-unbalanced transport, whose relaxed marginals reduce the transported mass of poorly matched tokens. We evaluate QUOTE across three benchmarks on LLaVA-NeXT-Video, plus Charades-STA on LLaVA-OneVision and Qwen2.5-VL. On QVHighlights, compressing 128 frames to 576 tokens (3.13% retention) outperforms ToMe by 3.93 test R1-avg points at the same budget, and surpasses the uncompressed 16-frame baseline by 15.05 points using one-quarter as many visual tokens. On Charades-STA, compressing 32 frames to 288 tokens yields a 1.35× speedup in time to first token and reduces peak GPU memory by 11\% over the uncompressed input.</p>]]></description>
+  </item>
+
+  <item>
+    <title>SimSure: Towards Behavior Guarantees for Interactive 3D Assets</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-04156</link>
+    <guid isPermaLink="false">arxiv:2612.04156</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Snehal Jauhri et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (colliders) — original abstract; no AI summary.</em></p>
+<p>Large 3D datasets have transformed 3D vision and graphics, making it possible to train models that produce assets with high visual fidelity. However, visually convincing assets can fail under simulated interaction: a cabinet may tip over when its door is pulled, or its door may swing open by itself. We present SimSure, a method that tests how 3D assets behave in simulation and automatically refines those that fail. At its core is a behavior specification that defines the properties and interactions an asset must support, such as a stable rest pose and joints that stay shut at rest but open under a plausible force. Each failed test triggers a targeted refinement of the asset&rsquo;s joints, colliders, rest pose, or mass. Across eight public 3D datasets totaling 145K assets, only 36% pass simulation verification. Sim-Sure raises this to 80%, with large gains even on datasets released as simulation-ready, and yields SimSure-100K, a dataset of 100K verified assets, each with joints, masses, materials, colliders, and an interaction profile. We show its value in two applications. An image-to-3D model trained on SimSure-100K generates articulated assets with joints, colliders, and per-part masses and materials. It roughly doubles the joint accuracy of the best prior method, and many more of its assets pass our tests with the colliders it predicts. Moreover, for robot task generation, selecting assets by their interaction profiles greatly improves the success rate of trained policies.</p>]]></description>
+  </item>
 
   <item>
     <title>Gradient-Aware Optimal Transport for Flow Matching</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ishan Deshpande et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
 <p>Generative adversarial nets (GANs) and variational auto-encoders have significantly improved our distribution modeling capabilities, showing promise for dataset augmentation, image-to-image translation and feature learning. However, to model high-dimensional distributions, sequential training and stacked architectures are common, increasing the number of tunable hyper-parameters as well as the training time. Nonetheless, the sample complexity of the distance metrics remains one of the factors affecting GAN training. We first show that the recently proposed sliced Wasserstein distance has compelling sample complexity properties when compared to the Wasserstein distance. To further improve the sliced Wasserstein distance we then analyze its `projection complexity&rsquo; and develop the max-sliced Wasserstein distance which enjoys compelling sample complexity while reducing projection complexity, albeit necessitating a max estimation. We finally illustrate that the proposed distance trains GANs on high-dimensional images up to a resolution of 256x256 easily.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Bispectral OT: Dataset Comparison using Symmetry-Aware Optimal Transport</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2509-20678</link>
-    <guid isPermaLink="false">arxiv:2509.20678</guid>
-    <pubDate>Thu, 25 Sep 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Annabel Ma et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>Optimal transport (OT) is a widely used technique in machine learning, graphics, and vision that aligns two distributions or datasets using their relative geometry. In symmetry-rich settings, however, OT alignments based solely on pairwise geometric distances between raw features can ignore the intrinsic coherence structure of the data. We introduce Bispectral Optimal Transport, a symmetry-aware extension of discrete OT that compares elements using their representation using the bispectrum, a group Fourier invariant that preserves all signal structure while removing only the variation due to group actions. Empirically, we demonstrate that the transport plans computed with Bispectral OT achieve greater class preservation accuracy than naive feature OT on benchmark datasets transformed with visual symmetries, improving the quality of meaningful correspondences that capture the underlying semantic label structure in the dataset while removing nuisance variation not affecting class or content.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Optimal Transport Based Hyperspectral Unmixing for Highly Mixed Observations</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2509-20417</link>
-    <guid isPermaLink="false">arxiv:2509.20417</guid>
-    <pubDate>Wed, 24 Sep 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">D. Doutsas et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>We propose a novel approach based on optimal transport (OT) for tackling the problem of highly mixed data in blind hyperspectral unmixing. Our method constrains the distribution of the estimated abundance matrix to resemble a targeted Dirichlet distribution more closely. The novelty lies in using OT to measure the discrepancy between the targeted and true abundance distributions, which we incorporate as a regularization term in our optimization problem. We demonstrate the efficiency of our method through a case study involving an unsupervised deep learning approach. Our experiments show that the proposed approach allows for a better estimation of the endmembers in the presence of highly mixed data, while displaying robustness to the choice of target abundance distribution.</p>]]></description>
   </item>
 
 </channel>

@@ -36,17 +36,50 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">712 papers</span>
-  <span class="count">615 days</span>
+  <span class="count">714 papers</span>
+  <span class="count">616 days</span>
   <span class="count">since 2010</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 <nav class="years" aria-label="By year">
-  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">157</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
+  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">159</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
 </nav>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    Thursday, December 3, 2026
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-02686">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.02686" target="_blank" rel="noopener">arXiv:2612.02686</a>
+      
+      <a class="permalink" href="#a2612-02686" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding</h3>
+    <p class="byline">An Yu et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Dense frame sampling improves temporal coverage for video temporal grounding, yet substantially increases the visual-token cost of video large language models, while query-agnostic compression risks diluting query-relevant evidence under tight budgets. We propose QUOTE, a parameter-free Query-Anchored Unbalanced Optimal Transport compressor integrated into standard projector and LoRA fine-tuning. Within each clip, QUOTE uses query similarity to initialize anchors and source priors, refines anchors with clip features, and merges source tokens via KL-unbalanced transport, whose relaxed marginals reduce the transported mass of poorly matched tokens. We evaluate QUOTE across three benchmarks on LLaVA-NeXT-Video, plus Charades-STA on LLaVA-OneVision and Qwen2.5-VL. On QVHighlights, compressing 128 frames to 576 tokens (3.13% retention) outperforms ToMe by 3.93 test R1-avg points at the same budget, and surpasses the uncompressed 16-frame baseline by 15.05 points using one-quarter as many visual tokens. On Charades-STA, compressing 32 frames to 288 tokens yields a 1.35<span class="arithmatex">\(\times\)</span> speedup in time to first token and reduces peak GPU memory by 11\% over the uncompressed input.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-04156">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.04156" target="_blank" rel="noopener">arXiv:2612.04156</a>
+      
+      <a class="permalink" href="#a2612-04156" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">SimSure: Towards Behavior Guarantees for Interactive 3D Assets</h3>
+    <p class="byline">Snehal Jauhri et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (colliders) — original abstract; no AI summary.</em></p>
+<p>Large 3D datasets have transformed 3D vision and graphics, making it possible to train models that produce assets with high visual fidelity. However, visually convincing assets can fail under simulated interaction: a cabinet may tip over when its door is pulled, or its door may swing open by itself. We present SimSure, a method that tests how 3D assets behave in simulation and automatically refines those that fail. At its core is a behavior specification that defines the properties and interactions an asset must support, such as a stable rest pose and joints that stay shut at rest but open under a plausible force. Each failed test triggers a targeted refinement of the asset&rsquo;s joints, colliders, rest pose, or mass. Across eight public 3D datasets totaling 145K assets, only 36% pass simulation verification. Sim-Sure raises this to 80%, with large gains even on datasets released as simulation-ready, and yields SimSure-100K, a dataset of 100K verified assets, each with joints, masses, materials, colliders, and an interaction profile. We show its value in two applications. An image-to-3D model trained on SimSure-100K generates articulated assets with joints, colliders, and per-part masses and materials. It roughly doubles the joint accuracy of the best prior method, and many more of its assets pass our tests with the colliders it predicts. Moreover, for robot task generation, selecting assets by their interaction profiles greatly improves the success rate of trained policies.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -3017,7 +3050,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-03 07:34 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-03 07:51 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
