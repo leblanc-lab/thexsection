@@ -39,6 +39,68 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Thursday, December 3, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
+  </div>
+  <h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<h3 id="arxiv261202907-hunting-for-quark-flavour-violating-decay-h125-bs-at-the-fcc-ee-aman-desai-et-al"><a href="https://arxiv.org/abs/2612.02907">arXiv:2612.02907</a> — Hunting for quark flavour violating decay H(125) → bs at the FCC-ee (Aman Desai et al.)</h3>
+<p>The authors run a four-channel search for e⁺e⁻ → ZH(→bs) at FCC-ee 240 GeV with 10.8 ab⁻¹, using Delphes with IDEA and the Winter2023 background samples. Jets are clustered with exclusive Durham k_T: N=2 for the ℓℓ and νν channels, N=4 for qq. ParticleNet supplies per-jet scores for b, c, s, u, d, g and τ. The analysis forms a combined score P(bs) = P₁(b)P₂(s) + P₁(s)P₂(b) and requires P(bs) &gt; 0.2. All 7×N_jet scores, plus P(bb), P(cc) and the Durham scales √d₂₃ through √d₅₆, then go into channel-specific XGBoost BDTs.</p>
+<p><strong>Expected 95% CL limits</strong> (AsymptoticLimits):</p>
+<table>
+<thead>
+<tr>
+<th>Normalisation uncertainty</th>
+<th>Combined</th>
+<th>νν̄ channel alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td>5.3×10⁻⁵</td>
+<td>1.02×10⁻⁴</td>
+</tr>
+<tr>
+<td>±5%</td>
+<td>5.6×10⁻⁵</td>
+<td>1.07×10⁻⁴</td>
+</tr>
+<tr>
+<td>±10%</td>
+<td>5.8×10⁻⁵</td>
+<td>1.13×10⁻⁴</td>
+</tr>
+</tbody>
+</table>
+<p>For comparison, the earlier FCC-ee νν̄-only study gave 3.1×10⁻⁴ and CEPC gave 2.2×10⁻⁴. The paper does not explain why its νν̄ limit is about 3× better than the earlier FCC-ee result.</p>
+<p><strong>Cut-and-count significances</strong> at B = 0.1%: qq̄ 9.5σ, νν̄ 8.9σ, μμ 5.9σ, ee 5.7σ.</p>
+<p><strong>Relevance to the topic.</strong> This is a flavour-tagging application, not a substructure study. The &ldquo;substructure variable&rdquo; d₂₃ is an event-level exclusive clustering resolution. It barely acts as a cut but is a leading BDT feature in the 4-jet channel. In νν̄, the leading BDT features are constituent multiplicities and the c, b and τ scores. After the BDT, the residual background is dominated by ZH (334 events), mainly from b/c mis-tags, followed by WW (120). Strange-tagging performance is therefore the lever on this limit.</p>
+<p><strong>Caveats.</strong>
+- No flavour-tagging or other shape systematics, and no luminosity uncertainty.
+- LO cross sections and fast simulation only.
+- &ldquo;Other&rdquo; backgrounds drop to exactly zero after the BDT, despite inputs of order 10⁸ events. This could partly reflect MC sample size, which the paper does not report.</p>
+<h3 id="arxiv261203829-a-study-of-entanglement-among-particle-momenta-ii-z-bosons-top-quarks-and-jets-at-the-lhc-marco-fabbrichesi-et-al"><a href="https://arxiv.org/abs/2612.03829">arXiv:2612.03829</a> — A study of entanglement among particle momenta, II: Z bosons, top quarks and jets at the LHC (Marco Fabbrichesi et al.)</h3>
+<p>This paper is only tangential to jets. Jets enter as LO massless partons (bb̄, γ+jet, qg) with a scattering-angle cut. There is no clustering, substructure or tagging. The provided text is cut off before the jet section, so the jet result here comes only from the abstract and introduction. The claim is that for these final states, the hemisphere-projected two-qubit momentum state is the Bell state |Ψ⁻⟩ for any acceptance. This follows from an azimuthal selection rule: in the helicity amplitudes, odd azimuthal modes e^{iνφ} feed |Ψ⁻⟩, ν=0 feeds |Ψ⁺⟩, and even ν≠0 modes drop out for transverse hemispheres.</p>
+<p><strong>Massive cases with full text available:</strong>
+- <strong>H → ZZ*:</strong> gives |Ψ⁺⟩ for any axis, with weight w = γ²/(2+γ²), i.e. 0.69 after Breit–Wigner averaging.
+- <strong>tt̄ at 14 TeV (PDF4LHC21, transverse hemispheres):</strong> inclusive concurrence C = 0.881 and Horodecki parameter m₁₂ = 1.78, i.e. above the CHSH violation threshold of 1. Concurrence rises from 0.82 at threshold to 0.98 at 3 TeV.</p>
+<p><strong>Caveats for the jet claims.</strong> The results depend on conventions:
+- Massless partons only admit the helicity basis.
+- Changing the third Euler angle of the helicity rotation changes the H → ZZ* spin state.
+- The canonical basis lowers tt̄ concurrence to 0.61–0.70.
+- An alternative pseudo-spin discretization gives |κ| = 0.32 for tt̄.</p>
+<p>The authors also concede that collider observables commute with momentum, so the off-diagonal coherence cannot be measured directly. These are S-matrix predictions, not observables.</p>
+<h2 id="muon-collider">Muon collider</h2>
+<h3 id="arxiv261203373-production-of-heavy-neutral-lepton-via-charged-higgs-at-muon-collider-fa-xin-yang-et-al"><a href="https://arxiv.org/abs/2612.03373">arXiv:2612.03373</a> — Production of Heavy Neutral Lepton via Charged Higgs at Muon Collider (Fa-Xin Yang et al.)</h3>
+<p><em>Abstract only.</em> The model is a low-scale seesaw with a TeV-scale heavy neutral lepton N coupled through yL̄Φ̃_νN to a second Higgs doublet Φ_ν. This opens N production via H^± at 3 and 10 TeV muon colliders through three channels:
+- μ⁺μ⁻ → NN
+- μ⁺μ⁻ → μ^± H^∓ N
+- μ⁺μ⁻ → H⁺H⁻ with H^± → μ^± N</p>
+<p>The Majorana decay N → μ^± W, with the W reconstructed as a fat jet J, gives lepton-number-violating signatures: same-sign μ^±μ^± JJ, and μ⁺μ⁻μ^±μ^± JJ from H⁺H⁻. The abstract reports a parameter-space survey but no reach numbers. The boosted-W fat-jet tagging is the only overlap with the substructure topic.</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Wednesday, December 2, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
@@ -3006,7 +3068,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-02 07:51 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-03 07:34 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

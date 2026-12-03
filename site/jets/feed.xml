@@ -7,7 +7,68 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Hunting for quark flavour violating decay H(125) → bs at the FCC-ee</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-02907</link>
+    <guid isPermaLink="false">arxiv:2612.02907</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Aman Desai et al.</dc:creator>
+    <description><![CDATA[<p>The authors run a four-channel search for e⁺e⁻ → ZH(→bs) at FCC-ee 240 GeV with 10.8 ab⁻¹, using Delphes with IDEA and the Winter2023 background samples. Jets are clustered with exclusive Durham k_T: N=2 for the ℓℓ and νν channels, N=4 for qq. ParticleNet supplies per-jet scores for b, c, s, u, d, g and τ. The analysis forms a combined score P(bs) = P₁(b)P₂(s) + P₁(s)P₂(b) and requires P(bs) &gt; 0.2. All 7×N_jet scores, plus P(bb), P(cc) and the Durham scales √d₂₃ through √d₅₆, then go into channel-specific XGBoost BDTs.</p>
+<p><strong>Expected 95% CL limits</strong> (AsymptoticLimits):</p>
+<table>
+<thead>
+<tr>
+<th>Normalisation uncertainty</th>
+<th>Combined</th>
+<th>νν̄ channel alone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td>5.3×10⁻⁵</td>
+<td>1.02×10⁻⁴</td>
+</tr>
+<tr>
+<td>±5%</td>
+<td>5.6×10⁻⁵</td>
+<td>1.07×10⁻⁴</td>
+</tr>
+<tr>
+<td>±10%</td>
+<td>5.8×10⁻⁵</td>
+<td>1.13×10⁻⁴</td>
+</tr>
+</tbody>
+</table>
+<p>For comparison, the earlier FCC-ee νν̄-only study gave 3.1×10⁻⁴ and CEPC gave 2.2×10⁻⁴. The paper does not explain why its νν̄ limit is about 3× better than the earlier FCC-ee result.</p>
+<p><strong>Cut-and-count significances</strong> at B = 0.1%: qq̄ 9.5σ, νν̄ 8.9σ, μμ 5.9σ, ee 5.7σ.</p>
+<p><strong>Relevance to the topic.</strong> This is a flavour-tagging application, not a substructure study. The &ldquo;substructure variable&rdquo; d₂₃ is an event-level exclusive clustering resolution. It barely acts as a cut but is a leading BDT feature in the 4-jet channel. In νν̄, the leading BDT features are constituent multiplicities and the c, b and τ scores. After the BDT, the residual background is dominated by ZH (334 events), mainly from b/c mis-tags, followed by WW (120). Strange-tagging performance is therefore the lever on this limit.</p>
+<p><strong>Caveats.</strong>
+- No flavour-tagging or other shape systematics, and no luminosity uncertainty.
+- LO cross sections and fast simulation only.
+- &ldquo;Other&rdquo; backgrounds drop to exactly zero after the BDT, despite inputs of order 10⁸ events. This could partly reflect MC sample size, which the paper does not report.</p>]]></description>
+  </item>
+
+  <item>
+    <title>A study of entanglement among particle momenta, II: Z bosons, top quarks and jets at the LHC</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-03829</link>
+    <guid isPermaLink="false">arxiv:2612.03829</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Marco Fabbrichesi et al.</dc:creator>
+    <description><![CDATA[<p>This paper is only tangential to jets. Jets enter as LO massless partons (bb̄, γ+jet, qg) with a scattering-angle cut. There is no clustering, substructure or tagging. The provided text is cut off before the jet section, so the jet result here comes only from the abstract and introduction. The claim is that for these final states, the hemisphere-projected two-qubit momentum state is the Bell state |Ψ⁻⟩ for any acceptance. This follows from an azimuthal selection rule: in the helicity amplitudes, odd azimuthal modes e^{iνφ} feed |Ψ⁻⟩, ν=0 feeds |Ψ⁺⟩, and even ν≠0 modes drop out for transverse hemispheres.</p>
+<p><strong>Massive cases with full text available:</strong>
+- <strong>H → ZZ*:</strong> gives |Ψ⁺⟩ for any axis, with weight w = γ²/(2+γ²), i.e. 0.69 after Breit–Wigner averaging.
+- <strong>tt̄ at 14 TeV (PDF4LHC21, transverse hemispheres):</strong> inclusive concurrence C = 0.881 and Horodecki parameter m₁₂ = 1.78, i.e. above the CHSH violation threshold of 1. Concurrence rises from 0.82 at threshold to 0.98 at 3 TeV.</p>
+<p><strong>Caveats for the jet claims.</strong> The results depend on conventions:
+- Massless partons only admit the helicity basis.
+- Changing the third Euler angle of the helicity rotation changes the H → ZZ* spin state.
+- The canonical basis lowers tt̄ concurrence to 0.61–0.70.
+- An alternative pseudo-spin discretization gives |κ| = 0.32 for tt̄.</p>
+<p>The authors also concede that collider observables commute with momentum, so the off-diagonal coherence cannot be measured directly. These are S-matrix predictions, not observables.</p>]]></description>
+  </item>
 
   <item>
     <title>An Impact-Parameter Representation of Power Corrections to EEC</title>
@@ -3556,26 +3617,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lei Wang</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (jet functions, quark/gluon) — abstract only, not yet read for a briefing.</em></p>
 <p>Forward jet production in proton&ndash;nucleus collisions probes a dilute projectile scattering from a dense small-x nuclear gluon field, while the charged-particle multiplicity inside the jet probes the final-state cascade in the jet cone. We develop a factorization framework for single-inclusive forward jets with an internal multiplicity measurement by combining the Color Glass Condensate (CGC) description of the production process with soft-collinear effective theory (SCET) semi-inclusive jet functions. The construction preserves the inclusive limit exactly: at zero multiplicity weight it reduces to the known inclusive next-to-leading order (NLO)/resummed CGC forward-jet cross section. We define the multiplicity-measured jet operator in a CGC background, formulate the matching that separates PDF, BK/JIMWLK, Sudakov, SiJF, and multiplicity-evolution radiation, and identify the Wilson-line resolution mechanism through which saturation can modify the internal multiplicity evolution. The resulting framework shows that high-multiplicity forward jets are sensitive both to the quark/gluon mixture generated by the CGC production kernel and to finite-Q_s corrections when an early in-cone splitting is resolved by the target. A baseline numerical implementation validates the factorized structure and illustrates the resulting multiplicity-conditioned nuclear modification.</p>]]></description>
-  </item>
-
-  <item>
-    <title>"Hadron-in-fat-jet'' AI Tagging to Detect Rare Decays Such as W^±^±γ</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-09458</link>
-    <guid isPermaLink="false">arxiv:2606.09458</guid>
-    <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Linrui Chen et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (soft-drop, large-radius jets, boosted jet) — abstract only, not yet read for a briefing.</em></p>
-<p>We investigate a novel class of boosted-object signatures at the LHC, where a high-p_T fat-jet contains an identifiable hadron or quarkonium state originating from rare or semi-exclusive decays. Unlike conventional boosted jet studies, which focus on multi-prong partonic substructure, our approach probes hybrid configurations such as W^±^±γ, where a localized hadronic or quarkonium signal is embedded within a collimated jet. By fine-tuning the signature-oriented, pre-trained Sophon AI model optimized for large-radius jets, and combining it with an event-level BDT and a soft-drop-mass shape fit, we obtain an expected 95\% CL upper limit of B(W^±^±γ)&lt;2.78×10⁻⁵ for 450 fb⁻¹ in our nominal setup. This study serves as a first proof-of-principle demonstration of the ``hadron-in-fat-jet&rsquo;&rsquo; paradigm; substantial gains in sensitivity are expected from improved trigger strategies, additional production channels, and dedicated taggers, while the methodology itself is broadly applicable to a wide range of rare Standard Model processes and searches for light or exotic resonances at present and future collider experiments.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Search for new physics using single-lepton events with high multiplicities of jets and b jets in proton-proton collisions at √(s) = 13 TeV</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-09567</link>
-    <guid isPermaLink="false">arxiv:2606.09567</guid>
-    <pubDate>Mon, 08 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMS Collaboration</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (large-radius jet, quark jets) — abstract only, not yet read for a briefing.</em></p>
-<p>This paper presents a search for beyond the standard model physics using single-lepton events with a high multiplicity of jets, including those identified as bottom quark jets, without a requirement on missing transverse momentum. The analysis is based on proton-proton collision data collected with the CMS detector at the CERN LHC at a center-of-mass energy of 13 TeV, corresponding to an integrated luminosity of 138 fb⁻¹. This search is sensitive to R-parity violating supersymmetry models, where supersymmetric particles can decay into standard-model particles through interactions that violate baryon number conservation. In particular, the signal model considered is gluino pair production, where each gluino decays into top, bottom, and strange quarks. The sum of large-radius jet masses is used to distinguish the signal from background, as it effectively captures the features of high jet multiplicity and high interaction energy. No significant excess of data over the background predictions is observed. Gluinos in this model have been excluded for masses below 1890 GeV at 95% confidence level.</p>]]></description>
   </item>
 
 </channel>

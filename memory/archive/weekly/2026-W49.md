@@ -1,62 +1,74 @@
-# The Cross Section: rolling synthesis, week ending 2026-12-02
+# The Cross Section: rolling synthesis, week ending 2026-12-03
 
-This week (11-26 to 12-02) was mostly about **how much a significance is worth**. A look-elsewhere review, a map of LHC search coverage and a catalogue of reported excesses landed within days of each other, and a reanalysis showed that much of the R(D*) tension comes from BaBar's two tags disagreeing with each other. Two other threads advanced:
+The week's center of gravity was **consistency checks on established tensions**. R(D*) lost half its preferred new-physics enhancement once BaBar's two tags were found to disagree. The inclusive-R review isolated BESIII as the HVP outlier, while BaBar's ISR ππ split still stands on the exclusive side. Two methodological threads kept strengthening:
 
-- **LLM agents** settled on one design: the agent plans or writes code, and a deterministic tool or known-truth test accepts or rejects the result.
-- **Second calculations** arrived for β-decay QED and for GPD identifiability.
+- **LLM agents gated by deterministic, verifiable tools.** This design is now built into tools and appears in a frontier two-loop calculation.
+- **Identifiability and fragility audits.** These covered GPDs and GW phase-transition forecasts, and both found hard limits on what fits can determine.
 
-Dark-matter model-building around LZ continued, but it is still not engaging the solar-capture bound.
+Excess bookkeeping also gained infrastructure: a map of unsearched LHC signatures and a public catalogue of reported excesses.
 
 ## Running themes
 
-**Significance accounting (heating).**
-- Grosso et al. ([arXiv:2611.34888](https://arxiv.org/abs/2611.34888)) left two questions open: what counts as "elsewhere," and how to correct the post-selection bias in ML-based searches.
-- Niedziela ([arXiv:2611.38131](https://arxiv.org/abs/2611.38131)) supplied a programme-level denominator. Of 990 two-, three- and four-object signatures, 570 have never been searched, and 69 of those appear in simplified BSM models.
-- Soffi ([arXiv:2611.40953](https://arxiv.org/abs/2611.40953)) catalogued reported excesses alongside the searches that cover the same signatures.
-- Serao et al. ([arXiv:2612.02076](https://arxiv.org/abs/2612.02076)) separated "tension with the SM" from "consistency between measurements."
-- A null XRISM line search ([arXiv:2612.00367](https://arxiv.org/abs/2612.00367)) shipped with a simulated look-elsewhere correction. That is the reporting practice the review recommends.
-
-**Agents behind deterministic gates (heating).**
-- DiaGen ([arXiv:2611.41668](https://arxiv.org/abs/2611.41668)) offers byte-identical output as the verifiable step in agent workflows.
-- flavorSU ([arXiv:2612.00923](https://arxiv.org/abs/2612.00923)) and ADROIT ([arXiv:2611.38197](https://arxiv.org/abs/2611.38197)) both hand the physics to established deterministic codes.
-- Maier et al. ([arXiv:2611.41264](https://arxiv.org/abs/2611.41264)) edit network weights after training and keep an edit only if it improves fits with known truth. Bal et al. ([arXiv:2612.00181](https://arxiv.org/abs/2612.00181)) apply the same idea to generator systematics in taggers.
-- Usovitsch ([arXiv:2612.01580](https://arxiv.org/abs/2612.01580)) has the first frank record of agent errors in a frontier calculation (11,515 diagrams).
-- Devoto et al. ([arXiv:2611.33279](https://arxiv.org/abs/2611.33279)) compared LLM-written NNLO subtraction code against human code, but gave no verdict.
-
-**LFU and $b\to c$ flavor (cooling).**
-- Two independent NNLO $B_c$ form-factor papers appeared: Tao et al. ([arXiv:2611.34263](https://arxiv.org/abs/2611.34263)), with $R(J/\psi)=0.2836$ between lattice and LHCb, and Shi ([arXiv:2611.40172](https://arxiv.org/abs/2611.40172)).
-- Serao et al. then roughly halved the preferred R(D*) enhancement.
-- The radiative sector stays SM-like: $B^0\to\rho^0\gamma$ gives $S=-0.86\pm0.51\pm0.12$ ([arXiv:2611.40150](https://arxiv.org/abs/2611.40150)).
-
-**GPD identifiability (heating).** Three papers in a week agree that GPDs are not uniquely determined pointwise:
-- Čuić et al. ([arXiv:2611.34631](https://arxiv.org/abs/2611.34631)) turn the shadow-GPD problem from non-invertible into ill-conditioned.
-- Yu et al. ([arXiv:2611.37868](https://arxiv.org/abs/2611.37868)) reach the same conclusion with an exactly solvable pixel-grid approach.
-- Cloët et al. ([arXiv:2612.00206](https://arxiv.org/abs/2612.00206)) quantify it: at LO, CFFs fix only ~15% of the u−d variation; at NLO they fix the input up to the D-term shape.
-
-**ML interpretability with null controls (steady).** Neeraj et al. ([arXiv:2611.35801](https://arxiv.org/abs/2611.35801)) find that the Particle Transformer uses IRC-safe information but does not encode it in an IRC-safe way. This is the same class of failure Bonnet-Guerrini found in a jet foundation model on 11-23.
+- **HVP inputs (heating up).** Boito et al. [arXiv:2612.02650](https://arxiv.org/abs/2612.02650) find the published $R_{uds}$ data mutually compatible and in agreement with pQCD within 2.4σ, with BESIII more than 3σ high. This complements the exclusive-channel problem, where BaBar's two ISR ππ analyses differ by ~8×10⁻¹⁰.
+  - Dong et al. [arXiv:2612.03725](https://arxiv.org/abs/2612.03725) publish tables of a self-consistent Born R and vacuum-polarization factor.
+  - Chen et al. [arXiv:2612.04216](https://arxiv.org/abs/2612.04216) give the first NNLO doubly-virtual π⁰ TFF, which will feed the next HLbL update.
+- **LFU and flavor (cooling on R(D*)).** Serao et al. [arXiv:2612.02076](https://arxiv.org/abs/2612.02076) is detailed under Turning points.
+  - The $B_c$ NNLO pair: Shi [arXiv:2611.40172](https://arxiv.org/abs/2611.40172) follows Tao et al. (11-26).
+  - Radiative decays stay SM-like: [arXiv:2611.40150](https://arxiv.org/abs/2611.40150).
+  - Capolupo et al. [arXiv:2611.39980](https://arxiv.org/abs/2611.39980) exclude the sign-reversed $S_3$ solution for $C_9$.
+- **Agents behind deterministic gates (heating up).** The verifier-gated design (CANON, Petit Rosas) recurred all week:
+  - DiaGen's byte-identical output, [arXiv:2611.41668](https://arxiv.org/abs/2611.41668).
+  - ADROIT, [arXiv:2611.38197](https://arxiv.org/abs/2611.38197).
+  - flavorSU, [arXiv:2612.00923](https://arxiv.org/abs/2612.00923).
+  - Usovitsch's agent-built two-loop EW hard function with a documented error log, [arXiv:2612.01580](https://arxiv.org/abs/2612.01580).
+  - A sibling line edits network weights after training: Maier et al. [arXiv:2611.41264](https://arxiv.org/abs/2611.41264) add an acceptance test with known truth, and Bal et al. [arXiv:2612.00181](https://arxiv.org/abs/2612.00181) extend this to generator systematics.
+- **GW phase-transition fragility (steady).**
+  - Tasillo [arXiv:2611.35099](https://arxiv.org/abs/2611.35099) finds the PTA phase-transition preference clears 3σ only if binaries take more than ~5 Gyr to harden. This is close to Bringmann et al.'s 6.5 Gyr from 11-19.
+  - Template choice moves the inferred scale by more than 10×.
+  - Kersten et al. [arXiv:2612.03636](https://arxiv.org/abs/2612.03636) add matching-scale dependence to the list of fragilities.
+  - Kuß et al. [arXiv:2612.02636](https://arxiv.org/abs/2612.02636) find little of the viable region within GW reach.
+- **GPD identifiability (heating up).** Three papers in a week say CFFs underdetermine GPDs: Čuić (11-26), Yu et al. [arXiv:2611.37868](https://arxiv.org/abs/2611.37868), and Cloët et al. [arXiv:2612.00206](https://arxiv.org/abs/2612.00206). At LO, CFFs fix only ~15% of the u−d variation.
+- **Excess bookkeeping and look-elsewhere (heating up).** Niedziela [arXiv:2611.38131](https://arxiv.org/abs/2611.38131) finds 570 unsearched signatures. Soffi [arXiv:2611.40953](https://arxiv.org/abs/2611.40953) provides the excess catalogue. Together they answer the "what is elsewhere" question left by Grosso et al.'s look-elsewhere review.
 
 ## Turning points
 
-- **$\mathcal{O}(\alpha^2)$ QED is not where the $V_{ud}$ uncertainty budget hides.** Cao et al. ([arXiv:2611.34804](https://arxiv.org/abs/2611.34804)) cut the neutron radiative-correction uncertainty 70×. Crosas et al. ([arXiv:2612.02397](https://arxiv.org/abs/2612.02397)) independently agree: the Z-independent terms move $V_{ud}$ only at ~10⁻⁵, while $\alpha^2 Z$ terms matter even for the neutron. The floor stays nuclear, at Novario's ~6×10⁻⁴ contact-term limit.
-- **BaBar disagrees with itself on R(D*).** Its two tags differ by χ²≈18 on 2 dof. Adding the new tag moves the preferred left-handed enhancement from 13.6% to 6.4%, and both dispersion models now include the SM. This is BaBar's second internal split this month, after the ISR ππ split that still hangs over HVP.
-- **The LEP archive is reopened.** Ko et al. ([arXiv:2611.35115](https://arxiv.org/abs/2611.35115), [arXiv:2611.35105](https://arxiv.org/abs/2611.35105)) measure a jet-free bottom-flux observable on DELPHI 1994 open data, converted to EDM4hep. At 10.6% relative precision it shows feasibility rather than settling the heavy-quark $A_{FB}$ tension. An FCC-ee ParT-tagged route followed ([arXiv:2612.01431](https://arxiv.org/abs/2612.01431)).
+- **R(D*) loses ground.** Serao et al. [arXiv:2612.02076](https://arxiv.org/abs/2612.02076) show BaBar's two tags disagree at χ²≈18 on 2 dof. Adding the new tag cuts the preferred left-handed rate enhancement from 13.6% to 6.4%, and both dispersion models give intervals that include the SM. This is BaBar's second internal disagreement in a month.
+- **BESIII isolated as the inclusive-R outlier.** This comes from Boito et al. [arXiv:2612.02650](https://arxiv.org/abs/2612.02650).
+- **Archive physics reopened.** Ko et al. measure the bottom flux in [arXiv:2611.35115](https://arxiv.org/abs/2611.35115) and extract $\sin^2\theta_{\rm eff}$ from it in [arXiv:2611.35105](https://arxiv.org/abs/2611.35105). Their DELPHI 1994 data runs through an EDM4hep pipeline, and the observable needs no jet or quark-axis reconstruction.
+  - This is a feasibility result at 10.6% precision.
+  - Liao et al. [arXiv:2612.01431](https://arxiv.org/abs/2612.01431) followed with an FCC-ee route to the same question.
+- **Interpretability gets null controls.** Neeraj et al. [arXiv:2611.35801](https://arxiv.org/abs/2611.35801) find ParT uses IRC-safe information but encodes it non-IRC-safely. This is the same failure class Bonnet-Guerrini found on 11-23.
+- **A published two-loop discrepancy explained.** Usovitsch traces the mismatch with the published fermionic result to a γ₅ reading point that breaks the photon Ward identity.
 
 ## Open questions
 
-- **ATLAS 3.5σ instanton-like excess.** It still has no look-elsewhere treatment. Capolupo et al. ([arXiv:2612.01255](https://arxiv.org/abs/2612.01255)) find that narrow dark-shower portals fall short of the required rate at NLO. A broad scalar reaches the rate but pushes events out of the charged-track window.
-- **The 248 keV LZ event.** New models keep omitting solar capture, the bound that killed September's consensus higgsino: Biondini ([arXiv:2611.34438](https://arxiv.org/abs/2611.34438)) and Fang ([arXiv:2611.35653](https://arxiv.org/abs/2611.35653)) do not mention it, though Li ([arXiv:2611.33787](https://arxiv.org/abs/2611.33787)) lists it as a test. LZ's own calibration ([arXiv:2611.41671](https://arxiv.org/abs/2611.41671)) finds nuclear-recoil fluctuations larger than current models describe. Watch whether that feeds back into readings of the event.
-- **PTA phase transition.** Tasillo ([arXiv:2611.35099](https://arxiv.org/abs/2611.35099)) finds the preference clears 3σ only if binaries take more than ~5 Gyr to harden, close to Bringmann's 6.5 Gyr from 11-19. The choice of GW template shifts the inferred scale by more than an order of magnitude.
-- **Toponium.** Desai ([arXiv:2611.36746](https://arxiv.org/abs/2611.36746)) and Huss ([arXiv:2612.00159](https://arxiv.org/abs/2612.00159)) both leave untested the pseudoscalar interference that Djouadi et al. showed any toponium-plus-A fit must include.
-- **Light-meson structure.** Chen ([arXiv:2611.40963](https://arxiv.org/abs/2611.40963)) gives the third argument against reading X(2370) as a glueball. Klempt ([arXiv:2612.02392](https://arxiv.org/abs/2612.02392)) finds a 12% extra component in the η′, at 3.2σ from decays alone and 4.0–6.5σ with transition form factors.
-- **Bound dineutron claim** ([arXiv:2612.01361](https://arxiv.org/abs/2612.01361)). The claim is extraordinary and rests on background-subtracted activity. Watch for replication.
+- **BaBar's self-consistency.** Both the ISR ππ split and the R(D*) tag split are unresolved.
+- **BESIII inclusive R.** BESIII sits more than 3σ above pQCD. Watch for an experimental response.
+- **ATLAS 3.5σ instanton-like excess.** It still has no look-elsewhere treatment. The dark-shower reading is strained: Capolupo et al. [arXiv:2612.01255](https://arxiv.org/abs/2612.01255) find narrow portals fall short and a broad scalar breaks the track window. Lu [arXiv:2612.04028](https://arxiv.org/abs/2612.04028) offers an uncalibrated charm/scale test.
+- **Toponium.** Huss et al. [arXiv:2612.00159](https://arxiv.org/abs/2612.00159) firm up the NNLO η_t baseline. However, neither it nor Desai et al. [arXiv:2611.36746](https://arxiv.org/abs/2611.36746) addresses the pseudoscalar interference that Djouadi et al. require.
+- **LZ 248 keV event.**
+  - Fang et al. [arXiv:2611.35653](https://arxiv.org/abs/2611.35653) fit it without addressing solar capture.
+  - LZ's calibration [arXiv:2611.41671](https://arxiv.org/abs/2611.41671) shows nuclear-recoil fluctuations exceed current models but is silent on the event.
+- **PTA source.** Whether binaries harden in more than ~5 Gyr is the deciding question.
+- **Heavy-quark $A_{FB}$ tension.** It was reopened this week but not resolved.
+- **Smaller hints to track:**
+  - X(2370): the glueball reading faces its third recent challenge in [arXiv:2611.40963](https://arxiv.org/abs/2611.40963).
+  - η′: a 12% extra component, per [arXiv:2612.02392](https://arxiv.org/abs/2612.02392).
+  - CMB birefringence: ACT DR6 finds β≈0.2°, per [arXiv:2611.37678](https://arxiv.org/abs/2611.37678).
+  - Bound dineutron: an extraordinary claim in [arXiv:2612.01361](https://arxiv.org/abs/2612.01361).
 
 ## Recurring references
 
-- **[arXiv:2611.34888](https://arxiv.org/abs/2611.34888):** look-elsewhere review, the anchor for all significance arguments.
-- **[arXiv:2611.38131](https://arxiv.org/abs/2611.38131):** LHC search-coverage map, the programme-level trials denominator.
-- **[arXiv:2612.02076](https://arxiv.org/abs/2612.02076):** R(D*) consistency audit.
-- **[arXiv:2611.34804](https://arxiv.org/abs/2611.34804), [arXiv:2612.02397](https://arxiv.org/abs/2612.02397):** the agreeing $\mathcal{O}(\alpha^2)$ β-decay pair.
-- **[arXiv:2611.34631](https://arxiv.org/abs/2611.34631):** GPD ill-conditioning, cited by both later GPD papers.
-- **[arXiv:2611.41668](https://arxiv.org/abs/2611.41668), [arXiv:2611.41264](https://arxiv.org/abs/2611.41264):** gated-agent and accept-only-if-better editing templates.
-- **[arXiv:2611.34263](https://arxiv.org/abs/2611.34263):** NNLO $B_c$ baseline.
-- **[arXiv:2611.35105](https://arxiv.org/abs/2611.35105):** DELPHI open-data $\sin^2\theta_{\rm eff}$ extraction.
+Papers marked † recurred across digests this week. The rest are anchors for follow-ups.
+
+- † [arXiv:2611.35115](https://arxiv.org/abs/2611.35115) / [arXiv:2611.35105](https://arxiv.org/abs/2611.35105): DELPHI bottom flux and $\sin^2\theta_{\rm eff}$.
+- † [arXiv:2611.41264](https://arxiv.org/abs/2611.41264): Maier, weight edits with an acceptance test.
+- † [arXiv:2611.41668](https://arxiv.org/abs/2611.41668): DiaGen, the deterministic gate.
+- [arXiv:2612.02076](https://arxiv.org/abs/2612.02076): R(D*) consistency.
+- [arXiv:2612.02650](https://arxiv.org/abs/2612.02650): inclusive R vs pQCD.
+- [arXiv:2612.01580](https://arxiv.org/abs/2612.01580): agent-built two-loop EW and the γ₅ discrepancy.
+- [arXiv:2611.35099](https://arxiv.org/abs/2611.35099): PTA phase-transition stress test.
+- [arXiv:2611.38131](https://arxiv.org/abs/2611.38131), [arXiv:2611.40953](https://arxiv.org/abs/2611.40953): coverage map and excess catalogue.
+- [arXiv:2611.35801](https://arxiv.org/abs/2611.35801): ParT interpretability with null controls.
+- [arXiv:2612.00206](https://arxiv.org/abs/2612.00206): GPD shadow ambiguity quantified.
+- [arXiv:2612.01255](https://arxiv.org/abs/2612.01255): instanton-like excess vs dark showers.
