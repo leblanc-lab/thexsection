@@ -7,7 +7,17 @@
   <description>Artificial intelligence</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Fisher Information-Assisted Wasserstein Attention Mechanism for Image Segmentation in Multiclass Fundus Lesion</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-ai/2026.html#a2612-05156</link>
+    <guid isPermaLink="false">arxiv:2612.05156</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">V. N. V. Ratna Shyam et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>The computer-aided diagnosis framework for the early identification of diabetic retinopathy is reliant on robust automatic lesion segmentation for the accurate delineation of lesion boundaries. To address this challenging segmentation task in fundus images, we propose a novel attention mechanism that aims to enhance the dissimilarity between salient and background feature distributions in the convolutional feature space. Our approach establishes the connection between the optimal separability characteristics of Fisher information and the salient feature space associated with the complex lesions in fundus images. The finding of an optimum threshold parameter signifies that the discriminative feature locations are most accurately identifiable by maximizing the cumulative Fisher information of the salient and background feature spaces. The Wasserstein distance facilitates the derivation of a closed-form expression for attention weights by measuring the separability of intrinsic salient and background feature distributions. The symmetrical combination of the attention weights increases the Wasserstein distance by displacing the intrinsic feature distributions in opposite directions, thereby highlighting the important features while suppressing the irrelevant background information. The proposed Fisher information-assisted Wasserstein attention mechanism is seamlessly integrated into the U-Net backbone, leading to the improved segmentation performance without increasing the deep network&rsquo;s trainable parameters. The proposed attention network&rsquo;s superiority over the existing state-of-the-art methods for multiclass lesion segmentation has been demonstrated by extensive experimental evaluations on the benchmark E-Ophtha and IDRiD fundus image datasets, by using the common evaluation metrics AUC, mAUC, Dice score and IoU.</p>]]></description>
+  </item>
 
   <item>
     <title>G2AN: Wasserstein generative adversarial networks with multi-conditional classification for gait signals in extreme data scarcity</title>
@@ -1997,16 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xin Tian et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>Multiple Instance Learning (MIL) is the dominant framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, current MIL aggregators route all instances through a shared pathway, constraining their capacity to specialise across the pathological heterogeneity inherent in each slide. Mixture-of-Experts (MoE) methods offer a natural remedy by partitioning instances across specialised expert subnetworks; yet unconstrained softmax routing may yield highly imbalanced utilisation, where one or a few experts absorb most routing mass, collapsing the mixture back to a near-single-pathway solution. To address these limitations, we propose ROAM (Region-graph OptimAl-transport Mixture-of-experts), a spatially aware MoE-MIL aggregator that routes region tokens to expert poolers via capacity-constrained entropic optimal transport, promoting balanced expert utilisation by construction. ROAM operates on spatial region tokens, obtained by compressing dense patch bags into spatially binned units that align routing with local tissue neighbourhoods and introduces two key mechanisms: (i) region-to-expert assignment formulated as entropic optimal transport (Sinkhorn) with explicit per slide capacity marginals, enforcing balanced expert utilisation without auxiliary load-balancing losses; and (ii) graph-regularised Sinkhorn iterations that diffuse routing assignments over the spatial region graph, encouraging neighbouring regions to coherently route to the same experts. Evaluated on four WSI benchmarks with frozen foundation-model patch embeddings, ROAM achieves performance competitive against strong MIL and MoE baselines, and on NSCLC generalisation (TCGA-CPTAC) reaches external AUC 0.845 +- 0.019.</p>]]></description>
-  </item>
-
-  <item>
-    <title>WFR-FM: Simulation-Free Dynamic Unbalanced Optimal Transport</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-ai/2026.html#a2601-06810</link>
-    <guid isPermaLink="false">arxiv:2601.06810</guid>
-    <pubDate>Thu, 02 Apr 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Qiangwei Peng et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>The Wasserstein-Fisher-Rao (WFR) metric extends dynamic optimal transport (OT) by coupling displacement with change of mass, providing a principled geometry for modeling unbalanced snapshot dynamics. Existing WFR solvers, however, are often unstable, computationally expensive, and difficult to scale. Here we introduce WFR Flow Matching (WFR-FM), a simulation-free training algorithm that unifies flow matching with dynamic unbalanced OT. Unlike classical flow matching which regresses only a transport vector field, WFR-FM simultaneously regresses a vector field for displacement and a scalar growth rate function for birth-death dynamics, yielding continuous flows under the WFR geometry. Theoretically, we show that minimizing the WFR-FM loss exactly recovers WFR geodesics. Empirically, WFR-FM yields more accurate and robust trajectory inference in single-cell biology, reconstructing consistent dynamics with proliferation and apoptosis, estimating time-varying growth fields, and applying to generative dynamics under imbalanced data. It outperforms state-of-the-art baselines in efficiency, stability, and reconstruction accuracy. Overall, WFR-FM establishes a unified and efficient paradigm for learning dynamical systems from unbalanced snapshots, where not only states but also mass evolve over time. The Python code is available at https://github.com/QiangweiPeng/WFR-FM.</p>]]></description>
   </item>
 
 </channel>
