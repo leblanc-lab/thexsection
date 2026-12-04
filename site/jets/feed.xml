@@ -7,7 +7,122 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-05846</link>
+    <guid isPermaLink="false">arxiv:2612.05846</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Wen-Jing Xing et al.</dc:creator>
+    <description><![CDATA[<p><strong>What they did.</strong> This is the most central paper today. The authors split jet evolution into three stages:
+- Pythia vacuum shower down to Q_M,
+- LBT transport through CLVisc hydro,
+- resumed Pythia shower from Q_M to Q_h = 0.5 GeV, then Lund hadronization.</p>
+<p><strong>Key result: EEC breaks a degeneracy that jet R_AA cannot.</strong> Both Q_M = 0.5 GeV (α_s = 0.12) and Q_M = 2 GeV (α_s = 0.25) fit ATLAS R=0.4 jet R_AA. The EEC distinguishes them: Q_M = 2 GeV moves the onset of the intermediate-angle suppression to larger θ, as the CMS Pb+Pb data favour. The mechanism is visible in the partonic-stage decomposition (Fig. 5):
+- Truncating the shower at Q_M removes small-angle splittings before the medium stage.
+- Those splittings are regenerated after the partons exit the QGP.
+- The net effect is less EEC at θ~0.1 and more at small and large θ in the self-normalized ratio.</p>
+<p><strong>Data comparisons.</strong>
+- CMS (120–180 GeV) is described well.
+- ALICE R=0.2 charged jets (40–120 GeV) are described well.
+- They predict a clear large-θ enhancement for R=0.4 charged jets out to θ=0.4.
+- In the pp baseline, the EEC peak sits at p_T,jet·θ_peak ≈ 2 GeV for ALICE charged jets and ≈ 3 GeV for CMS full jets.</p>
+<p><strong>Heavy-flavour prediction.</strong> D- and B-tagged jets show both weaker intermediate suppression and weaker large-angle enhancement. The authors attribute this to less heavy-quark energy loss, weaker medium response and dead-cone suppression of induced radiation.</p>
+<p><strong>Caveats.</strong>
+- The abstract attributes the small-angle enhancement to selection bias. The body&rsquo;s Fig. 5 discussion instead credits LBT medium-induced collinear gluons and the second shower stage. Read the attribution with care.
+- Only two Q_M values are compared, and Q_M = 2 GeV is inherited from earlier fits rather than scanned.
+- The model overshoots at large θ for 160–180 GeV jets, which the authors ascribe to the perturbative (non-hydro) treatment of medium response.
+- Bands are statistical only.
+- Code and data are public.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Reconstruction of b-Hadron Semileptonic Decays: Analytical Approximation vs. Machine Learning</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-06087</link>
+    <guid isPermaLink="false">arxiv:2612.06087</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yevgeny Kats et al.</dc:creator>
+    <description><![CDATA[<p><strong>What they did.</strong> They regress the neutrino direction in the Λ_b rest frame for exclusive Λ_b → Λ_c⁺(all-charged) μν X inside anti-k_t R=0.5 b jets. The setup is Pythia 14 TeV b b̄ with a parameterized ATLAS/CMS-like detector. Default SV/TV resolution is 60 μm transverse and 100 μm longitudinal, taken from CMS HL-LHC primary-vertex projections. The jet-substructure angle is the transformer: self-attention over the 10 leading constituents, carrying one-hot type and PV/SV/TV flags, in an SV-aligned rotated frame. Adding all constituents gives no further gain.</p>
+<p><strong>Analytical baseline is poor.</strong>
+- b&lt;0 (no real solution) occurs in 19.8% of events without smearing and 48.5% with smearing.
+- MET picks the correct twofold solution about 84% of the time.</p>
+<p><strong>Degradation in N_3σ relative to truth (with smearing):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Observable</th>
+<th>Analytical</th>
+<th>DNN</th>
+<th>Transformer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P_k</td>
+<td>11.7</td>
+<td>2.7</td>
+<td>2.3</td>
+</tr>
+<tr>
+<td>P_r</td>
+<td>9.3</td>
+<td>3.1</td>
+<td>3.4</td>
+</tr>
+<tr>
+<td>C_kk</td>
+<td>41</td>
+<td>5.6</td>
+<td>4.4</td>
+</tr>
+<tr>
+<td>C_kr⁺</td>
+<td>117</td>
+<td>8.6</td>
+<td>8.4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Where the gains come from.</strong>
+- The k̂-axis angle, which carries the twofold ambiguity, is nearly insensitive to vertex resolution for the networks.
+- The transverse axes are vertex-limited for any method.</p>
+<p><strong>HL-LHC projection.</strong> r_L²·Δc_kk goes from 0.019 (truth) to 0.040 (transformer). That corresponds to roughly 4–16σ on c_kk in QCD b b̄.</p>
+<p><strong>Caveats.</strong>
+- No pileup, which degrades the MET-based disambiguation.
+- No systematics.
+- Background enters only through sample purity.
+- Pythia-only training, so fragmentation and decay modelling dependence is untested.
+- The full text supplied was truncated mid-Appendix D.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Hunting for quark flavour violating decay H(125) → b s at the FCC-ee</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-02907</link>
+    <guid isPermaLink="false">arxiv:2612.02907</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Aman Desai et al.</dc:creator>
+    <description><![CDATA[<p><strong>Relevance.</strong> Tangential to substructure itself. It is a consumer of ParticleNet b/s tagging plus Durham-k_T clustering scales (√d23, √d34) in Delphes IDEA.</p>
+<p><strong>Method.</strong> The pair score is P(bs) = P_j1(b)P_j2(s) + P_j1(s)P_j2(b), cut at &gt;0.2, followed by channel BDTs fed with all 7 per-jet scores.</p>
+<p><strong>Results</strong> (10.8 ab⁻¹, expected 95% CL):
+- Z(νν)H alone: 1.02 (1.13)×10⁻⁴.
+- Four-channel combination: 5.3 (5.8)×10⁻⁵, for 0% (±10%) normalisation uncertainty.
+- Prior expected limits were 3.1×10⁻⁴ (FCC-ee) and 2.2×10⁻⁴ (CEPC).</p>
+<p><strong>Caveats.</strong>
+- No flavour-tagging shape systematics.
+- LO cross sections.
+- After BDT&gt;0.9 the surviving background counts are tiny in places (e.g. ZZ = 1 event in the ℓℓ channels), so MC statistics matter.
+- The result hinges on simulated s-tag performance.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Probing new physics with muon and missing energy plus b-jet at the LHC</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-04825</link>
+    <guid isPermaLink="false">arxiv:2612.04825</guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tatsuya Banno et al.</dc:creator>
+    <description><![CDATA[<p><strong>Relevance.</strong> Peripheral. The jet content is a b-tag working point taken from ATLAS GN3: ε_b = 0.60, c-</p>]]></description>
+  </item>
 
   <item>
     <title>Hunting for quark flavour violating decay H(125) → bs at the FCC-ee</title>
@@ -3577,46 +3692,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Guillaume Letellier et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (jet tagging, quark-gluon tagging, particle transformer) — abstract only, not yet read for a briefing.</em></p>
 <p>Jet tagging at the Large Hadron Collider increasingly relies on deep learning models trained on massive simulated datasets, leading to high computational costs and limited robustness to detector mismodeling. We introduce JetParticle-JEPA (JP-JEPA), a self-supervised Joint-Embedding Predictive Architecture that learns physically meaningful jet representations directly from continuous particle clouds without tokenization or reconstruction of raw inputs. Built on a Particle Transformer backbone, JP-JEPA predicts latent representations of masked particles while preserving fine-grained kinematic correlations. On the JetClass benchmark, JP-JEPA achieves performance comparable to fully supervised state-of-the-art methods on the full dataset, surpasses supervised baselines in low-label regimes, and significantly outperforms existing SSL approaches. On Top Quark and Quark-Gluon Tagging benchmarks, it remains on par with supervised methods. The learned representations also exhibit strong robustness to missing detector information and improved uncertainty behavior, highlighting JP-JEPA as a promising foundation-model framework for robust and data-efficient jet physics at the LHC.</p>]]></description>
-  </item>
-
-  <item>
-    <title>A generalised-k_t jet algorithm for Deep Inelastic Scattering</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-13077</link>
-    <guid isPermaLink="false">arxiv:2606.13077</guid>
-    <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Melissa van Beekveld et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet algorithm, jet radius) — abstract only, not yet read for a briefing.</em></p>
-<p>We introduce an inclusive generalised-k_t jet algorithm for Deep Inelastic Scattering, defined in the Breit frame and implemented in fjcontrib. The family of algorithms is governed by the usual parameter p, which controls the transverse-momentum dependence of the algorithm, as well as by a jet radius parameter R. The angular-ordered (p=0) version of the algorithm was already presented by some of us, and can be used to formulate observables with simple all-order structures. In this article we investigate phenomenological applications of the algorithms related to the identification of the jet associated with the struck quark, and assess their sensitivity to non-perturbative effects, such as hadronisation. We also perform comparisons with the recent Centauro algorithm.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Electroweak precision physics via angular distributions in hadronic τ decays</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-13139</link>
-    <guid isPermaLink="false">arxiv:2606.13139</guid>
-    <pubDate>Thu, 11 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">E. Estrada et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (hadronic tau) — abstract only, not yet read for a briefing.</em></p>
-<p>Hadronic tau decays provide a unique low-energy laboratory for the charged-current interaction between quarks and leptons. Their use as an electroweak precision sector is, however, limited by nonperturbative QCD dynamics in the resonance region, encoded in hadronic form factors. In this work we show that angular information in two-hadron tau decays can be used to construct observables in which these form factors cancel, leading to first-principles Standard Model predictions up to light-quark-mass and radiative corrections. We derive the fully differential distributions for arbitrary two-pseudoscalar final states, including tau polarization, and extend them to the Weak Effective Field Theory at linear order in new-physics couplings. We then illustrate our strategy with several benchmark observables, for both unpolarized and polarized taus, whose Standard Model predictions can be obtained without modelling the dominant hadronic form factors and which receive characteristic beyond-the-Standard-Model corrections, in particular from tensor currents. These results provide concrete targets for Belle II, polarized-tau proposals such as Chiral Belle, and future high-statistics facilities, including super-tau-charm factories and FCC-ee, to test the electroweak structure of hadronic tau decays.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Understanding Energy Dependent Hadronic Calorimeter Response from a Machine Learning Perspective</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-10960</link>
-    <guid isPermaLink="false">arxiv:2606.10960</guid>
-    <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Shuai-Chun Wang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (hadronic energy reconstruction) — abstract only, not yet read for a briefing.</em></p>
-<p>To meet the precision requirements of future high-energy physics experiments, improving the energy resolution of hadronic calorimeters remains a critical challenge. This work presents a systematic investigation of hadronic energy reconstruction using machine learning, highlighting the roles of various signal channels, including scintillation light, Cherenkov light, charged particles, and the full three-dimensional topology of hadronic showers in the energy range up to 10 GeV. Throughout this study, detector effects are not taken into account. Under these conditions, the intrinsic resolution of hadronic showers reaches approximately (10.8±0.3)% / √(E/GeV) when all signal channels and the full 3D shower information are fully utilized. Compared with the traditional signal-summing approach, machine-learning-based reconstruction can significantly improve energy resolution, even under a limited sampling fraction of 10\%, enhancing it from (57.6±3.7)%/√(E/GeV) to (34.1±2.8)%/√(E/GeV). These results highlight the critical importance of both multi-channel information and detailed spatial shower features in hadronic energy reconstruction, and demonstrate the substantial potential of combining high-granularity and dual-readout calorimeter designs with machine-learning-based reconstruction techniques for future experiments.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Multiplicity-dependent forward jet production in proton-nucleus collisions</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-11077</link>
-    <guid isPermaLink="false">arxiv:2606.11077</guid>
-    <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lei Wang</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet functions, quark/gluon) — abstract only, not yet read for a briefing.</em></p>
-<p>Forward jet production in proton&ndash;nucleus collisions probes a dilute projectile scattering from a dense small-x nuclear gluon field, while the charged-particle multiplicity inside the jet probes the final-state cascade in the jet cone. We develop a factorization framework for single-inclusive forward jets with an internal multiplicity measurement by combining the Color Glass Condensate (CGC) description of the production process with soft-collinear effective theory (SCET) semi-inclusive jet functions. The construction preserves the inclusive limit exactly: at zero multiplicity weight it reduces to the known inclusive next-to-leading order (NLO)/resummed CGC forward-jet cross section. We define the multiplicity-measured jet operator in a CGC background, formulate the matching that separates PDF, BK/JIMWLK, Sudakov, SiJF, and multiplicity-evolution radiation, and identify the Wilson-line resolution mechanism through which saturation can modify the internal multiplicity evolution. The resulting framework shows that high-multiplicity forward jets are sensitive both to the quark/gluon mixture generated by the CGC production kernel and to finite-Q_s corrections when an early in-cone splitting is resolved by the target. A baseline numerical implementation validates the factorized structure and illustrates the resulting multiplicity-conditioned nuclear modification.</p>]]></description>
   </item>
 
 </channel>

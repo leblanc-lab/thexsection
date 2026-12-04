@@ -39,6 +39,102 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Friday, December 4, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
+  </div>
+  <h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<p>Today&rsquo;s matches share a heavy-flavour theme. Two papers consume flavour-tagger performance in phenomenology projections (<a href="https://arxiv.org/abs/2612.02907">arXiv:2612.02907</a>, <a href="https://arxiv.org/abs/2612.04825">arXiv:2612.04825</a>). One uses a constituent-level transformer to regress decay kinematics inside b jets (<a href="https://arxiv.org/abs/2612.06087">arXiv:2612.06087</a>). Only the EEC paper (<a href="https://arxiv.org/abs/2612.05846">arXiv:2612.05846</a>) is a substructure study proper.</p>
+<h3 id="arxiv261205846-energy-energy-correlator-as-a-probe-of-the-vacuum-to-medium-transition-and-parton-mass-scales-in-jet-quenching-wen-jing-xing-et-al"><a href="https://arxiv.org/abs/2612.05846">arXiv:2612.05846</a> — Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching (Wen-Jing Xing et al.)</h3>
+<p><strong>What they did.</strong> This is the most central paper today. The authors split jet evolution into three stages:
+- Pythia vacuum shower down to Q_M,
+- LBT transport through CLVisc hydro,
+- resumed Pythia shower from Q_M to Q_h = 0.5 GeV, then Lund hadronization.</p>
+<p><strong>Key result: EEC breaks a degeneracy that jet R_AA cannot.</strong> Both Q_M = 0.5 GeV (α_s = 0.12) and Q_M = 2 GeV (α_s = 0.25) fit ATLAS R=0.4 jet R_AA. The EEC distinguishes them: Q_M = 2 GeV moves the onset of the intermediate-angle suppression to larger θ, as the CMS Pb+Pb data favour. The mechanism is visible in the partonic-stage decomposition (Fig. 5):
+- Truncating the shower at Q_M removes small-angle splittings before the medium stage.
+- Those splittings are regenerated after the partons exit the QGP.
+- The net effect is less EEC at θ~0.1 and more at small and large θ in the self-normalized ratio.</p>
+<p><strong>Data comparisons.</strong>
+- CMS (120–180 GeV) is described well.
+- ALICE R=0.2 charged jets (40–120 GeV) are described well.
+- They predict a clear large-θ enhancement for R=0.4 charged jets out to θ=0.4.
+- In the pp baseline, the EEC peak sits at p_T,jet·θ_peak ≈ 2 GeV for ALICE charged jets and ≈ 3 GeV for CMS full jets.</p>
+<p><strong>Heavy-flavour prediction.</strong> D- and B-tagged jets show both weaker intermediate suppression and weaker large-angle enhancement. The authors attribute this to less heavy-quark energy loss, weaker medium response and dead-cone suppression of induced radiation.</p>
+<p><strong>Caveats.</strong>
+- The abstract attributes the small-angle enhancement to selection bias. The body&rsquo;s Fig. 5 discussion instead credits LBT medium-induced collinear gluons and the second shower stage. Read the attribution with care.
+- Only two Q_M values are compared, and Q_M = 2 GeV is inherited from earlier fits rather than scanned.
+- The model overshoots at large θ for 160–180 GeV jets, which the authors ascribe to the perturbative (non-hydro) treatment of medium response.
+- Bands are statistical only.
+- Code and data are public.</p>
+<h3 id="arxiv261206087-reconstruction-of-b-hadron-semileptonic-decays-analytical-approximation-vs-machine-learning-yevgeny-kats-et-al"><a href="https://arxiv.org/abs/2612.06087">arXiv:2612.06087</a> — Reconstruction of b-Hadron Semileptonic Decays: Analytical Approximation vs. Machine Learning (Yevgeny Kats et al.)</h3>
+<p><strong>What they did.</strong> They regress the neutrino direction in the Λ_b rest frame for exclusive Λ_b → Λ_c⁺(all-charged) μν X inside anti-k_t R=0.5 b jets. The setup is Pythia 14 TeV b b̄ with a parameterized ATLAS/CMS-like detector. Default SV/TV resolution is 60 μm transverse and 100 μm longitudinal, taken from CMS HL-LHC primary-vertex projections. The jet-substructure angle is the transformer: self-attention over the 10 leading constituents, carrying one-hot type and PV/SV/TV flags, in an SV-aligned rotated frame. Adding all constituents gives no further gain.</p>
+<p><strong>Analytical baseline is poor.</strong>
+- b&lt;0 (no real solution) occurs in 19.8% of events without smearing and 48.5% with smearing.
+- MET picks the correct twofold solution about 84% of the time.</p>
+<p><strong>Degradation in N_3σ relative to truth (with smearing):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Observable</th>
+<th>Analytical</th>
+<th>DNN</th>
+<th>Transformer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P_k</td>
+<td>11.7</td>
+<td>2.7</td>
+<td>2.3</td>
+</tr>
+<tr>
+<td>P_r</td>
+<td>9.3</td>
+<td>3.1</td>
+<td>3.4</td>
+</tr>
+<tr>
+<td>C_kk</td>
+<td>41</td>
+<td>5.6</td>
+<td>4.4</td>
+</tr>
+<tr>
+<td>C_kr⁺</td>
+<td>117</td>
+<td>8.6</td>
+<td>8.4</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Where the gains come from.</strong>
+- The k̂-axis angle, which carries the twofold ambiguity, is nearly insensitive to vertex resolution for the networks.
+- The transverse axes are vertex-limited for any method.</p>
+<p><strong>HL-LHC projection.</strong> r_L²·Δc_kk goes from 0.019 (truth) to 0.040 (transformer). That corresponds to roughly 4–16σ on c_kk in QCD b b̄.</p>
+<p><strong>Caveats.</strong>
+- No pileup, which degrades the MET-based disambiguation.
+- No systematics.
+- Background enters only through sample purity.
+- Pythia-only training, so fragmentation and decay modelling dependence is untested.
+- The full text supplied was truncated mid-Appendix D.</p>
+<h3 id="arxiv261202907-hunting-for-quark-flavour-violating-decay-h125-b-s-at-the-fcc-ee-aman-desai-et-al"><a href="https://arxiv.org/abs/2612.02907">arXiv:2612.02907</a> — Hunting for quark flavour violating decay H(125) → b s at the FCC-ee (Aman Desai et al.)</h3>
+<p><strong>Relevance.</strong> Tangential to substructure itself. It is a consumer of ParticleNet b/s tagging plus Durham-k_T clustering scales (√d23, √d34) in Delphes IDEA.</p>
+<p><strong>Method.</strong> The pair score is P(bs) = P_j1(b)P_j2(s) + P_j1(s)P_j2(b), cut at &gt;0.2, followed by channel BDTs fed with all 7 per-jet scores.</p>
+<p><strong>Results</strong> (10.8 ab⁻¹, expected 95% CL):
+- Z(νν)H alone: 1.02 (1.13)×10⁻⁴.
+- Four-channel combination: 5.3 (5.8)×10⁻⁵, for 0% (±10%) normalisation uncertainty.
+- Prior expected limits were 3.1×10⁻⁴ (FCC-ee) and 2.2×10⁻⁴ (CEPC).</p>
+<p><strong>Caveats.</strong>
+- No flavour-tagging shape systematics.
+- LO cross sections.
+- After BDT&gt;0.9 the surviving background counts are tiny in places (e.g. ZZ = 1 event in the ℓℓ channels), so MC statistics matter.
+- The result hinges on simulated s-tag performance.</p>
+<h3 id="arxiv261204825-probing-new-physics-with-muon-and-missing-energy-plus-b-jet-at-the-lhc-tatsuya-banno-et-al"><a href="https://arxiv.org/abs/2612.04825">arXiv:2612.04825</a> — Probing new physics with muon and missing energy plus b-jet at the LHC (Tatsuya Banno et al.)</h3>
+<p><strong>Relevance.</strong> Peripheral. The jet content is a b-tag working point taken from ATLAS GN3: ε_b = 0.60, c-</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Thursday, December 3, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
@@ -3068,7 +3164,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-03 07:51 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-04 07:26 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
