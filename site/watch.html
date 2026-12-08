@@ -39,6 +39,179 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Tuesday, December 8, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
+  </div>
+  <h1 id="daily-deep-track-jets-and-jet-substructure-muon-collider">Daily deep track: jets and jet substructure; muon collider</h1>
+<h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<h3 id="arxiv261138288-differential-probes-of-jet-evolution-with-charged-energy-energy-correlators-at-alice-minyoung-hwang-et-al"><a href="https://arxiv.org/abs/2611.38288">arXiv:2611.38288</a> — Differential probes of jet evolution with charged energy-energy correlators at ALICE (Minyoung Hwang et al.)</h3>
+<p>This is the fuller of today&rsquo;s two ALICE proceedings on charged EECs. The underlying papers are <a href="https://arxiv.org/abs/2606.18093">arXiv:2606.18093</a> (charged EECs) and <a href="https://arxiv.org/abs/2606.18143">arXiv:2606.18143</a> (p–Pb inclusive EEC).</p>
+<p><strong>Setup</strong>
+- Data: Run 2, √s_NN = 5.02 TeV.
+- Jets: anti-kT R = 0.4, charged-particle jets.
+- Pairs: built only from tracks with pT &gt; 1 GeV/c.
+- Correction: bin-by-bin, with no R_L migration because track angular resolution is much finer than the bin widths. The correction was cross-checked against Bayesian unfolding.
+- Observables: Σ^{++}, Σ^{&ndash;}, Σ^{+-}, and the charge-weighted Σ^Q = Σ^{++} + Σ^{&ndash;} − Σ^{+-}.</p>
+<p><strong>What the observables separate in MC</strong>
+- Pythia Monash and Vincia share string hadronization but use different showers. They differ only in the like-sign correlators.
+- Sherpa Lund and AHADIC share a shower but use different hadronization. They differ only in the unlike-sign correlator.
+- So charge selection roughly separates shower effects from hadronization effects. This is the main methodological point.
+- Because unlike-sign pairs dominate the inclusive EEC, the Pythia–Herwig difference in the inclusive EEC is carried by Σ^{+-}.</p>
+<p><strong>New relative to the companion proceeding</strong>
+- The charged-EEC asymmetry Σ^Q/Σ_EEC. For example, −0.4 means unlike-sign pairs carry 70% and like-sign 30%.
+- All generators predict the asymmetry grows in magnitude toward small R_L and then goes flat below the transition angle (the peak).
+- In 20–40 GeV/c jets, the data instead turn back toward zero below the peak. No generator reproduces this even qualitatively.
+- At higher pT, the data lack the statistical precision to test the same behaviour.
+- In p–Pb (20–40 GeV/c only), the large-angle enhancement relative to pp is identical for all charge combinations.</p>
+<p><strong>Caveats</strong>
+- No numerical values or significance for the small-angle turnover are given in the proceedings.
+- The 1 GeV pair threshold probably affects the like/unlike balance, so model comparisons depend on it.
+- p–Pb uses perpendicular-cone UE subtraction and area-based pT correction, and the pp reference is processed the same way.</p>
+<h3 id="arxiv251212440-charged-energy-correlators-in-small-systems-with-alice-minyoung-hwang-for-the-alice-collaboration"><a href="https://arxiv.org/abs/2512.12440">arXiv:2512.12440</a> — Charged energy correlators in small systems with ALICE (Minyoung Hwang (for the ALICE Collaboration))</h3>
+<p>This is an earlier, shorter proceeding of the same measurement, by the same author (Hwang).</p>
+<ul>
+<li>It shows the same pp and p–Pb results and the same five-model comparison.</li>
+<li>It emphasizes that the peak position shifts to smaller R_L with increasing jet pT, consistent with a universal hadronization scale.</li>
+<li>It reports Σ^{++} ≈ Σ^{&ndash;}, as expected for gluon-dominated samples.</li>
+<li>It states more strongly that Σ^Q &ldquo;cleanly separates all five models&rdquo;.</li>
+</ul>
+<p>It does not include the asymmetry ratio or the small-angle turnover, which are the actually new result. Read <a href="https://arxiv.org/abs/2611.38288">arXiv:2611.38288</a> instead; this adds nothing beyond it.</p>
+<p>Both proceedings list the same next steps: Pb–Pb, and γ-tagged (quark-enriched) jets. The latter is the natural test of whether the asymmetry turnover is flavour-dependent.</p>
+<h3 id="arxiv261210010-on-_s-from-hadron-multiplicities-a-v-kotikov-et-al"><a href="https://arxiv.org/abs/2612.10010">arXiv:2612.10010</a> — On α_s from hadron multiplicities (A. V. Kotikov et al.)</h3>
+<p>This is a short proceeding summarizing <a href="https://arxiv.org/abs/2610.25135">arXiv:2610.25135</a>.</p>
+<p><strong>Method</strong>
+- First Mellin moments of q/g fragmentation functions, i.e. average multiplicities, evolved at NNNLO_approx + NNLL.
+- The evolution uses an exact DGLAP solution enabled by the Kniehl–Kotikov relation C⁻¹P_gq − P_gg = C·P_qg − P_qq.
+- n_f = 5 is fixed throughout, because the higher-order r₊ terms are known only for n_f = 5.
+- The quark multiplicity gets a massive-type power correction A_q/(μ + μ_q).
+- Scale choice: μ² = R²Q² + m_eff², with either a fixed m_eff = 1 GeV or a running gluon mass.
+- Data: world e⁺e⁻ charged-hadron ⟨n⟩_q and ⟨n⟩_g, √s = 10–209 GeV.</p>
+<p><strong>Result</strong>
+- For R = 0.4, averaging the two gluon-mass choices: α_s(M_Z) = 0.1177 +0.0027 −0.0025.
+- The two choices give 0.1194 and 0.1159 individually.
+- The ratio r = ⟨n⟩_g/⟨n⟩_q, excluded from the fit, is described reasonably well except at low Q².</p>
+<p><strong>Caveats</strong>
+- The R dependence dominates everything:</p>
+<table>
+<thead>
+<tr>
+<th>R</th>
+<th>α_s(M_Z) range across gluon-mass choices</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.2</td>
+<td>0.105–0.116</td>
+</tr>
+<tr>
+<td>0.6</td>
+<td>0.123–0.125</td>
+</tr>
+</tbody>
+</table>
+<p>This spread is far larger than the quoted uncertainty, and R = 0.4 is chosen because it is &ldquo;typical&rdquo;. The data are e⁺e⁻ multiplicities, not clustered jets, so R acts as a scale-choice parameter rather than a jet-algorithm radius.
+- The power correction is not small. At μ₀ ≈ 20 GeV it shifts D_q from about 20 to 16.3, roughly 17%.
+- The proceeding does not say whether the 0.0035 spread between gluon-mass prescriptions is included in the quoted uncertainty.</p>
+<p>Relevance to substructure: q/g multiplicity evolution is the physics behind constituent-count tagging. Otherwise this is QCD-fit territory.</p>
+<h3 id="arxiv261208142-machine-learning-based-energy-reconstruction-for-hadronic-showers-tianyi-yang-et-al"><a href="https://arxiv.org/abs/2612.08142">arXiv:2612.08142</a> — Machine-learning-based energy reconstruction for hadronic showers (Tianyi Yang et al.)</h3>
+<p>This paper is only tangential to the topic. It covers single isolated hadrons, and the authors explicitly do not propagate the gains to jets or to boson mass resolution (BMR).</p>
+<p><strong>Setup</strong>
+- Detector: the AURORA concept (CEPC-derived), with a SiW ECAL (29 layers, about 23 X₀) and a glass-steel HCAL (48 layers, about 6 λ_I).
+- Model: ParticleNet regression on all calorimeter hits, with features (x, y, z, E, t, ECAL/HCAL flag) and hit times smeared by 100 ps.
+- Training: asymmetric relative Huber loss.
+- Particles: π⁺, K⁰_L and n, each from 0–150 GeV/c, with isotropic gun directions.</p>
+<p><strong>Results</strong></p>
+<table>
+<thead>
+<tr>
+<th>Particle</th>
+<th>Momentum</th>
+<th>ParticleNet resolution</th>
+<th>Energy-sum baseline (ESUM)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>π⁺</td>
+<td>1 GeV/c</td>
+<td>13%</td>
+<td>25%</td>
+</tr>
+<tr>
+<td>π⁺</td>
+<td>20 GeV/c</td>
+<td>5.6%</td>
+<td>~7–8% (mid–high p)</td>
+</tr>
+<tr>
+<td>π⁺</td>
+<td>high momentum</td>
+<td>3–4%</td>
+<td>~7–8%</td>
+</tr>
+<tr>
+<td>n</td>
+<td>1 GeV/c</td>
+<td>6.5% (bias +3%)</td>
+<td>30%</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>A common model trained without species labels matches the species-specific models at 60 GeV/c: 4.3/5.2/4.1% versus 4.2/4.9/4.0% for π/K/n.</li>
+<li>Timing, π⁺ only: 100 ps retains most of the benefit of perfect timing, and timing does not improve linearity. Coarsening the timing to 10 µs degrades resolution from 5.6% to 6.3% at 20 GeV/c and from 3.9% to 4.2% at 120 GeV/c.</li>
+</ul>
+<p><strong>Caveats (largely stated by the authors)</strong>
+- The ESUM baseline is a single global scale factor per species, with no software compensation. CALICE-style compensation alone gives about 20%, so the headline improvements (up to &ldquo;365%&rdquo;, defined as ratio − 1) are inflated.
+- The common model has large low-momentum bias: +12% for π/K at 1 GeV/c, and −25% to −30% for neutrons at 1–2 GeV/c.
+- Both settings show negative bias of about −5% to −8% at the edge of the training range.
+- Training-to-training variance is not quantified.
+- Inference takes 4–47 ms per event on a V100.</p>
+<h3 id="arxiv261208383-exploring-the-structure-of-isotropic-events-in-pp-collisions-using-the-flattenicity-event-shape-variable-leonid-serkin-et-al"><a href="https://arxiv.org/abs/2612.08383">arXiv:2612.08383</a> — Exploring the structure of isotropic events in pp collisions using the flattenicity event shape variable (Leonid Serkin et al.)</h3>
+<p>This is a global event-shape study, not jets, and matched the topic only weakly.</p>
+<p><strong>Setup</strong>
+- Generator-level study with Pythia 8.3 (A14 and CUETP8M1), Herwig 7.2 and EPOS4.
+- Events: N_ch ≥ 10, pT &gt; 0.5 GeV, |η| &lt; 2.5.
+- It uses a pT-weighted flattenicity on 120 η–φ cells. This differs from the multiplicity-based definition ALICE has measured, so results are not directly comparable.</p>
+<p><strong>Results</strong>
+- ρ is dominated by multiplicity: R(ρ, N_ch) = 0.86.
+- They derive the occupancy ceiling ρ_max(N_ch) = 1 − √[(N_cell − N_ch)/(N_cell·N_ch)].
+- After accounting for N_ch, partial correlations remain moderate: 0.38 with S₀ and 0.33 with transverse thrust.
+- Top-10% isotropic selections overlap only weakly. About 16–18% of ρ-selected events also pass the S₀ cut, and 11.2% pass all three cuts.
+- In the N_ch ≥ 80 class, ρ-selected events have higher ⟨N_ch⟩ (102.8 vs 90.2) and lower pT variance (0.45 vs 0.51 GeV²) than S₀-selected events.</p>
+<p><strong>Caveat</strong>
+- R(ρ, N_MPI | N_ch) ≈ −0.02: in a shared acceptance, ρ carries no MPI information beyond multiplicity. This undercuts the usual MPI motivation for flattenicity. The authors note the difference from Ref. [33], which measures ρ and N_ch in separate acceptances.
+- There is no detector-level treatment.</p>
+<h2 id="muon-collider">Muon collider</h2>
+<h3 id="arxiv261208521-catalyst-2026-report-summer-accelerator-physics-traineeship-for-muon-collider-challenges-ruaa-alharthy-et-al"><a href="https://arxiv.org/abs/2612.08521">arXiv:2612.08521</a> — μCATALYST 2026 Report: Summer Accelerator Physics Traineeship for Muon Collider Challenges (Ruaa Alharthy et al.)</h3>
+<p>This is a USMCC traineeship report: student projects of a few months each at five DOE labs. Most are preliminary, single-particle, or status updates. The quantitative items:</p>
+<ul>
+<li><strong>AGS bunch compression</strong> (target 2 ns RMS, starting from 7–8 ns flattop bunches; single-particle longitudinal tracking at 1.35 eV s):</li>
+<li>Unstable-fixed-point bunching: 2.29 ns.</li>
+<li>Resonant 2f_s modulation: 2.32 ns.</li>
+<li>Non-adiabatic voltage jump: 2.75 ns.</li>
+<li>Using the J = 3/2 profile that best fits measured wall-current-monitor traces, the resonant method reaches 1.84 ns.</li>
+<li>No collective effects are included and RF constraints are idealized.</li>
+<li><strong>Co-axial pion capture</strong> (Geant4, 14 GeV protons on a 90 cm graphite target):</li>
+<li>Optimum: 250 kA, 1 cm bore, 113 cm active length.</li>
+<li>Yield: 5.57×10⁻³ π⁺ per proton within 2 mm·rad and 200–330 MeV kinetic energy, with |α| &lt; 0.1.</li>
+<li>Caveats: the optimum sits at the edge of the scanned current range, only 227 of the 557 accepted pions lie within the bore, and the quoted 28× gain over the tungsten/8 GeV design is not a controlled comparison.</li>
+<li><strong>Solenoid capture</strong> (FLUKA, 8 GeV protons, 0–10 T): Inconel yields more pions than graphite, as expected. Two features are unexplained: the field dependence of the yield escaping the target, and a hollow phase-space core at 1–4 T.</li>
+<li><strong>HFOFO charge-agnostic initial 6D cooling</strong> (revived from the Muon Accelerator Program):</li>
+<li>Nominal channel: 30 periods, 132 m, about 9% decay loss at 221.8 MeV/c.</li>
+<li>Variants built: a constant-200 MeV/c periodic lattice (the new optimization baseline), plus vacuum and gaseous-H₂ versions.</li>
+<li>No cooling-performance figures yet.</li>
+<li><strong>ORNL ionization cooling channel</strong> (for a μ-catalyzed-fusion neutron source): the 6D transfer-matrix determinant is 0.77 per period, without stochastic effects.</li>
+<li><strong>Distributed 805 MHz RF powering:</strong> equal fields across three cavities within ±1% was achieved. With lossy walls, the phases are not yet at the π mode, and the mode spacing of about 0.01 MHz makes tuning very sensitive.</li>
+<li><strong>AC-LGAD beam instrumentation</strong> (for 10⁴–10⁶ μ bunches): Hamamatsu sensors reach about 60 ps, Tower CMOS about 120 ps with unexplained noise.</li>
+<li><strong>Beam–beam simulation:</strong> WarpX and GUINEA-PIG were generalized to arbitrary particle mass, which is the most reusable deliverable here. They confirm Υ_μ/Υ_e = (m_e/m_μ)³ ≈ 1.1×10⁻⁷, and the two codes agree on beam–beam kicks.</li>
+<li><strong>5 T S-band breakdown test at the SLAC NLCTA:</strong> infrastructure only. The low-level RF control (RFSoC) and its GUI are ready, but no breakdown data have been taken yet.</li>
+</ul>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Monday, December 7, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
@@ -3207,7 +3380,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-08 07:42 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-08 09:20 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

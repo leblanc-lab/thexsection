@@ -7,7 +7,87 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Many Decisions, One Interface: Evaluating and Adapting Multimodal Decision Models for Industrial Classification</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-08250</link>
+    <guid isPermaLink="false">arxiv:2612.08250</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Zhengxiang Wang et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Yi Chen) — original abstract; no AI summary.</em></p>
+<p>Decision models offer a general-purpose, unified interface for answering natural-language classification schemas, but their industrial quality and cost remain understudied. We present the first systematic evaluation of three open-weight multimodal decision models on 85 private operational tasks across three marketplace surfaces from a game platform. Zero-shot models provide useful coverage, and surface-level adaptation improves at least 80 of 85 tasks for every model. At matched scale, the adapted decision model outperforms the same backbone used as either a frozen probe or a LoRA-trained fixed-head classifier. On one H200, joint inference improves quality and reduces amortized latency by 7-11x relative to sequential per-question calls. However, fixed-head classifiers remain within 1.6 points at lower serving cost when the task set is fixed. These results establish decision models as a flexible, high-quality option while revealing the quality-cost trade-off between schema-conditioned and fixed-head classification.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Intrinsic-Dimension-Dependent Wasserstein Bounds for Denoising Diffusion Probabilistic Models</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-08948</link>
+    <guid isPermaLink="false">arxiv:2612.08948</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kazuma Hiro</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Many convergence bounds for denoising diffusion probabilistic models (DDPMs) depend on the ambient dimension. This dependence can make the bounds pessimistic for data with low intrinsic dimension, such as the image datasets studied by Pope et al. (2021). Huang et al. (2026) obtained Kullback&ndash;Leibler bounds for DDPMs with optimal dependence on the intrinsic dimension up to logarithmic factors. We prove a nonasymptotic bound on the 2-Wasserstein distance between the output of the original DDPM sampler and the forward marginal at an early stopping time δ. We impose a covering-number condition with intrinsic dimension k on the bounded data support and a Lipschitz condition on the learned posterior mean. For suitable time grids and stopping times, the time-discretization term is at most Cexp(R²/e²δ-1)κ√(klogk) for a constant C, where R is the support radius and κ controls the step sizes. The bound also accounts for Gaussian initialization and for score estimation error measured in L² under the forward marginals. The proof combines synchronous coupling with the martingale property of the posterior mean and uses the I&ndash;MMSE identity, which relates mutual information and minimum mean-square error, to control the accumulated discretization error through the metric entropy of the data support.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Sinkhorn Distributionally Robust Optimization via Schrödinger bridge matching</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-09308</link>
+    <guid isPermaLink="false">arxiv:2612.09308</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xiuyuan Cheng et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: sinkhorn) — original abstract; no AI summary.</em></p>
+<p>Entropy-regularized Wasserstein distributionally robust optimization (DRO), also known as Sinkhorn DRO, minimizes the worst-case expected loss over distributions in a transport neighborhood of a reference law. We propose to use Schrödinger bridge matching to learn the drift of a diffusion that generates samples from the least favorable distribution (LFD). For a fixed loss and quadratic transport cost, the LFD is the terminal marginal of a Schrödinger bridge. Because the terminal marginal is free, the optimal coupling has an explicit conditional endpoint density, and its Brownian-bridge lift is already Markov. As a result, a single population regression on bridge states sampled from this lift recovers the optimal drift, the optimal coupling, and the worst-case marginal. This regression is simulation-free and requires no transport plan, Sinkhorn iterations, or iterative Markovian fitting. An exact time-temperature rescaling represents the optimal drifts for all reward and entropy parameters by a single drift field. We learn this field with one neural network and use the resulting diffusion to generate worst-case samples at new parameter pairs without retraining. To train the network, we pool source-endpoint pairs from all temperatures of a replica-exchange MCMC teacher. When the teacher has not reached equilibrium, we propose an iterative scheme in which the learned diffusion generates endpoints to initialize the next round of conditional MCMC. Under suitable conditions, the population iterates converge to the optimal coupling at an explicit geometric rate in Kullback-Leibler (KL) divergence. We also bound the KL error in the generated coupling and terminal marginal in terms of the student&rsquo;s matching error and the teacher&rsquo;s deviation from equilibrium. We illustrate the single-round method on two- and sixteen-dimensional examples and in the latent space of an image autoencoder.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Time-Aware Wasserstein Autoencoders via the Noise Outsourcing Lemma</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-09563</link>
+    <guid isPermaLink="false">arxiv:2612.09563</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Zhizheng Liang</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Wasserstein autoencoders (WAEs) combine reconstruction with aggregate-prior matching to learn latent representations. We propose a time-aware Wasserstein autoencoder (TAWAE) that uses auxiliary noise to parameterize the encoder and reconstructs clean data along a Gaussian perturbation path. The reconstruction combines a branch without explicit time conditioning and a time-conditioned branch; an MMD penalty regularizes the latter&rsquo;s latent code. A multi-step sampler starts from Gaussian noise and repeatedly applies the reconstruction map. We analyze its continuous limit and distributional error, including the bias that can remain when the initial noise is held fixed. The model supports general nonnegative reconstruction costs and conditioning on labels or metadata. A conditional version classifies inputs by comparing label-dependent reconstruction costs. TAWAE achieves FIDs of 3.56 on CIFAR-10, 4.26 on CelebA-64 and 2.94 on MNIST. The classifier improves on the compared generative classifier on all three distribution shift benchmarks.</p>]]></description>
+  </item>
+
+  <item>
+    <title>PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-10394</link>
+    <guid isPermaLink="false">arxiv:2612.10394</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">PhyTS Collaboration et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Philip Harris) — original abstract; no AI summary.</em></p>
+<p>We introduce PhyTS, a benchmark suite of precision physics time series datasets for machine learning, spanning experiments in gravitational-wave detection, dark matter searches, neutrino mass determination, and stellar variability detection. Despite their diverse physics goals, these domains share a common challenge: recovering weak, structured signals and estimating underlying physical parameters from noise-dominated measurements. Unlike standard sequence modeling benchmarks such as audio and speech, these data exhibit non-Gaussian and non-stationary noise, long-range temporal correlations, detector-specific systematics, irregular sampling, and signals that are sparse, weak, or only partially modeled. As a result, they provide a challenging testbed for evaluating whether modern AI methods can support downstream scientific inference. We provide standardized tasks, data splits, and evaluation protocols for denoising, signal recovery, and parameter inference across physics domains, along with baseline results. By unifying diverse weak-signal inference problems under a common framework, this benchmark aims to enable reproducible evaluation and accelerate the development of more robust, interpretable, and physically grounded methods for physics time series analysis.</p>]]></description>
+  </item>
+
+  <item>
+    <title>The Missing Certificate: Sparse Sinkhorn for Semi-Relaxed Optimal Transport</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-10410</link>
+    <guid isPermaLink="false">arxiv:2612.10410</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">XiaXue Ouyang et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport, title: sinkhorn) — original abstract; no AI summary.</em></p>
+<p>Semi-relaxed optimal transport (SROT) enforces one marginal exactly while relaxing the other, making it suitable for comparing measures with unequal reliability. Although Sinkhorn iterations efficiently solve entropic SROT, each iteration requires dense Gibbs kernel actions with quadratic time complexity. Existing importance sparsification rules for OT do not directly extend to SROT: at the one-hard-marginal boundary, their sampling certificates degenerate to a trivial hard-marginal bound and lose the entrywise information required for effective kernel sampling. We introduce SparSROT, an importance-sparsified Sinkhorn method based on a new computable upper bound for the unknown optimal SROT plan. The resulting SROT-specific certificate combines both the distribution prior with local Gibbs geometry. By constructing a sparse kernel with s=O(N) entries, SparSROT reduces the per-iteration cost from O(N²⁾ to the near-linear complexity O(N) with sample size N. Theoretically, we establish a high-probability guarantee showing that the sparse SROT value consistently approximates its dense counterpart. Experiments on synthetic benchmarks, generative modeling, and computer vision applications show that SparSROT achieves accurate approximation and favorable runtime scaling while preserving the task-level gains of dense SROT.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Extracting Parameters from Deep Transformers</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-10685</link>
+    <guid isPermaLink="false">arxiv:2612.10685</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xiaoen Lin et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Yi Chen) — original abstract; no AI summary.</em></p>
+<p>We recover the attention and feed-forward projection matrices of a deep causal Transformer, up to the transformations that leave its function unchanged, from chosen post-embedding inputs and final residual vectors. Previous work recovered one block and shallow stacks, the deepest with six layers. We separate attention heads from short sequences by exploiting the low rank of their value-output maps, and identify SwiGLU neurons from the first- or second-order variation of the leading response. The components are then fitted together, and the layer order follows from head-neuron interactions with one unknown per pair, which permits a matrix-free solve. Several steps are nonlinear searches whose success we verify numerically rather than prove. Under the separation conditions stated in the paper, binary64 forward evaluations recovered every projection in every layer and assigned every head and neuron to its layer, for randomly initialized pre-RMSNorm Transformers with rotary position encoding from 12 to 24 layers at hidden width 32 and from 8 to 12 layers at hidden width 128, the largest with 1.97 million weights. The largest errors were 8.10e-6 in the aligned weights and 1.04e-6 in held-out outputs.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Interpretable Multimodal Data Fusion via Optimal Transport Alignment and Feature Graph Embedding</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-11624</link>
+    <guid isPermaLink="false">arxiv:2612.11624</guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tiantian Yang</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Integrating heterogeneous modalities can improve prediction by combining complementary information, but unequal feature dimensions and complex dependencies complicate the construction of informative and interpretable representations. We propose the Optimal Transport Feature Graph Network (OT-FGNet), an interpretable multimodal data fusion framework for prediction from heterogeneous modalities measured on matched subjects. The framework uses normalized feature-level optimal transport to align non-reference modalities to a common reference, constructs a joint directed weighted feature graph using XGBoost, and learns a graph-embedded feature representation, followed by a residual deep feedforward network for prediction. We establish convex combination and range preservation properties of the alignment and, under uniform feature masses, sample-wise mean preservation and contraction under convex functions, including variance contraction across features. A transport-based attribution procedure maps aligned-feature importance back to the original variables while conserving total importance within each modality. Experiments on three multi-omics cancer classification datasets demonstrate the overall predictive advantages of OT-FGNet over representative existing methods. Ablation studies support the contributions of the framework components, with the complete model achieving the highest mean accuracy among the evaluated ablation variants across all three datasets. Sensitivity analyses further support the use of absolute cosine cost and moderate entropy regularization. OT-FGNet connects mathematically characterized feature alignment, supervised graph learning, deep neural prediction, and interpretation in the original feature spaces.</p>]]></description>
+  </item>
 
   <item>
     <title>ContrAst: Factorized Representation Learning for Multimodal Astronomical Data</title>
@@ -1927,86 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lutz Oettershagen et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: wasserstein, title: Gromov-Wasserstein) — original abstract; no AI summary.</em></p>
 <p>We study unsupervised hypergraph alignment, where the goal is to infer node correspondences between two hypergraphs using only structural information, without node features, labels, seed matches, or side information. Direct higher-order formulations can represent hyperedge interactions faithfully, but they can be computationally demanding and cumbersome for non-uniform hypergraphs. Graph-reduction approaches introduce a different challenge: clique expansions keep the alignment problem on the original node set but collapse all hyperedge evidence into one pairwise graph, whereas bipartite expansions preserve incidence structure but enlarge the problem from nodes to nodes plus hyperedges. We introduce FALCON (Filtration-based hypergrAph aLignment via Cross-scale Optimal traNsport), an unsupervised optimal-transport framework for hypergraph alignment. Instead of representing each hypergraph by a single collapsed clique graph, FALCON constructs a filtration-induced sequence of clique-based co-occurrence dissimilarity matrices and jointly aligns all levels through one shared multi-scale Gromov&ndash;Wasserstein (GW) objective. The shared transport plan enforces a globally consistent node correspondence across filtration levels while avoiding the auxiliary hyperedge nodes introduced by bipartite expansion. Experiments on perturbation benchmarks derived from real-world hypergraphs show that FALCON is robust to structural noise and in almost all cases outperforms strong graph- and hypergraph-alignment baselines.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Reward-guided Fine-Tuning of One-Step Generative Models via Wasserstein Gradient Flow</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-29647</link>
-    <guid isPermaLink="false">arxiv:2608.29647</guid>
-    <pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Hoseong Hwang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>To mitigate the time complexity of generative models, one-step generative models have recently emerged through direct mapping from noise to data in a single forward pass. However, the reward-guided fine-tuning method of one-step generative models remains largely unexplored. To address this, we consider one-step generators from an optimal transport view, investigating Wasserstein Gradient Flow (WGF) for modeling smooth and controlled distributional evolution in probability space. We then propose a novel reward-guided fine-tuning of a one-step generative model via WGF. We derive a practical training method that requires no reward gradients, thereby handling both non-differentiable and differentiable rewards. Moreover, our method provides smooth and stable reward-guided distributional updates while mitigating reward hacking and mode collapse. Experiments on 2D synthetic data, CIFAR-10, and ImageNet 256×256 with diverse rewards, including JPEG (in)compressibility, class probability, Black-and-White and CLIP alignment, show that our method achieves better reward alignment compared to baselines.</p>]]></description>
-  </item>
-
-  <item>
-    <title>A Unified Perspective on Conformal Prediction and Wasserstein Distributionally Robust Optimization for Uncertainty Quantification</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-29789</link>
-    <guid isPermaLink="false">arxiv:2608.29789</guid>
-    <pubDate>Sun, 30 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kehan Long et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>Uncertainty quantification from finite data is central to machine learning, optimization, and automation systems, where decisions must remain reliable under limited samples and test-time distribution shift. Conformal prediction (CP) and distributionally robust optimization (DRO) offer two complementary approaches: CP constructs data-dependent prediction sets with distribution-free finite-sample validity under exchangeability, while DRO optimizes worst-case performance over an ambiguity set around an empirical distribution. We develop a unified probabilistic perspective on CP and DRO by viewing both as ways to turn finite calibration data into a data-dependent quantile estimator that a test score falls below with high probability. From this perspective, CP and DRO correct the empirical quantile along two coordinates of the same family of estimators: CP inflates the quantile level, whereas DRO shifts the quantile value through an ambiguity radius. Both methods provide the same calibration-conditional guarantee for the true distribution, requiring the target coverage to hold with high probability over the calibration sample. Their constructions differ, however: CP uses a closed-form, distribution-free level correction, while DRO uses a value-space correction whose certified radius depends on properties of the unknown distribution and additionally guarantees coverage uniformly over the ambiguity set. This distinction emerges in the tails of the score distribution. Because CP relies on sparse upper-tail order statistics of the calibration samples, its level inflation barely moves the estimator when those samples are dense near the target quantile but overshoots when they are sparse, whereas a well-chosen DRO radius corrects in value space and may avoid this overshoot.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Support Selection Beyond Smooth DAG Exactness: Completion Geometry,Score Margins, and Selective Certificates</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-08103</link>
-    <guid isPermaLink="false">arxiv:2608.08103</guid>
-    <pubDate>Sat, 29 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rui Wu et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (collider) — original abstract; no AI summary.</em></p>
-<p>Smooth acyclicity constraints answer whether a weighted support is a DAG, whereas structure learning asks which support change should be made. Existing analyses establish degeneracy for particular constraint formulas but do not isolate what follows from smooth exactness itself. At a DAG boundary, we show that minimal cycle completions generate a squarefree monomial ideal containing every restricted Taylor jet of an exact representation. If the smallest completion has q edges, the first possible response has order q for a vector residual and 2q for a nonnegative scalar. Exponentially many constant-scale cyclic manifolds exhibit the same lack of ranking away from the boundary for NOTEARS and DAGMA. We derive the exact selection time for an isolated cycle. When Ψ&rsquo;(h)≍h^ν, the feasibility-only time is T_0(ε)=Θ(ε⁻⁽²ν+1)); a score margin changes the leading dynamics at scale T_0⁻¹ for ν&gt;0, while ν=0 has a logarithmic boundary layer requiring γT_0log(1/ε)→0. Experiments verify this law, and a truth-free separation statistic predicts selection time on 320 official NOTEARS/DAGMA trajectories (Spearman -0.52 and -0.66, permutation p&lt;10⁻⁴). For finite samples, a parent-set confidence family and forced-opposite queries certify skeleton and unshielded-collider labels shared by every population optimum of a frozen score. Across 320 runs, every regret bound covers an independent oracle-score audit. None of 3,042 certified skeleton or 2,396 collider labels disagrees with the oracle-score optimum, although 4.4% and 5.5%, respectively, disagree with the generating graph. These results separate DAG feasibility, score-based support selection, and causal identification.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Uniform Statistical Convergence of Empirical Sinkhorn Potentials with Exponential and Polynomial Dependence on the Regularization Parameter</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-29152</link>
-    <guid isPermaLink="false">arxiv:2608.29152</guid>
-    <pubDate>Sat, 29 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Denis Belomestny</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: sinkhorn) — original abstract; no AI summary.</em></p>
-<p>We study the empirical Sinkhorn estimator of the entropic optimal transport potentials under the uniform loss. Since the potentials are only unique up to additive constants, we measure the error using the quotient supremum norm, defined as d_∞([u],[v]) = inf_a∈ℝu-v-a_∞. For a fixed regularization parameter ε&gt;0, we establish a non-asymptotic statistical rate of n⁻¹/2. This is achieved by combining the Birkhoff-Hopf contraction theorem with entropy bounds on normalized kernel sections. However, the constant in this bound grows exponentially with 1/ε. To improve this, we isolate geometric conditions under which the empirical estimator maintains the n⁻¹/2 rate but features polynomial dependence on 1/ε. The key requirement is a polynomial residual-stability estimate for the population Sinkhorn map. We provide sufficient criteria for this, including a polynomial contraction property and a local inverse estimate. Furthermore, we introduce two rigorously verifiable model classes an ε-weak residual-interaction class obtained after separable centering and another based on connected tight-edge graphs for fixed discrete costs where the polynomial rate is guaranteed without relying on abstract resolvent assumptions. Finally, we establish matching minimax lower bounds demonstrating that the εn⁻¹/2 rate cannot be uniformly improved in the bounded-interaction regime.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Test of partial effects for Frechet regression on Bures-Wasserstein manifolds</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2506-23487</link>
-    <guid isPermaLink="false">arxiv:2506.23487</guid>
-    <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Haoshu Xu et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>We propose a novel test for assessing partial effects in Fréchet regression with responses lying on the Bures-Wasserstein manifold. Under the null hypothesis, we show that the statistic admits a degenerate V-statistic approximation whose limiting distribution is a weighted mixture of chi-squared random variables, with weights determined by the eigenvalues of an integral operator associated with a reproducing kernel Hilbert space (RKHS) kernel. We establish the asymptotic validity and consistency of the proposed test. Its finite-sample performance is examined through simulation studies. We apply the proposed test to study the effect of age, while controlling for other covariates, on gene co-expression structure in single-cell data.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Bayesian Experimental Design for Model Discrepancy Calibration: A Rivalry between Kullback--Leibler Divergence and Wasserstein Distance</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2601-16425</link>
-    <guid isPermaLink="false">arxiv:2601.16425</guid>
-    <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Huchen Yang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>Designing experiments that systematically gather data from complex physical systems is central to accelerating scientific discovery. While Bayesian experimental design (BED) provides a principled, information-based framework that integrates experimental planning with probabilistic inference, the selection of utility functions in BED is a long-standing and active topic, where different criteria emphasize different notions of information. Although Kullback&ndash;Leibler (KL) divergence has been one of the most common choices, recent studies have proposed Wasserstein distance as an alternative. In this work, we first employ a toy example to illustrate an issue of Wasserstein distance - the value of Wasserstein distance of a fixed-shape posterior depends on the relative position of its main mass within the support and can exhibit false rewards unrelated to information gain, especially with a non-informative prior (e.g., uniform distribution). We then further provide a systematic comparison between these two criteria through a classical source inversion problem in the BED literature, revealing that the KL divergence tends to lead to faster convergence in the absence of model discrepancy, while Wasserstein metrics provide more robust sequential BED results if model discrepancy is non-negligible. These findings clarify the trade-offs between KL divergence and Wasserstein metrics for the utility function and provide guidelines for selecting suitable criteria in practical BED applications.</p>]]></description>
-  </item>
-
-  <item>
-    <title>SinkSLOT: Sinkhorn via Sparse Lifted Optimal Transport</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-28262</link>
-    <guid isPermaLink="false">arxiv:2608.28262</guid>
-    <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ian Hsieh et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport, title: sinkhorn) — original abstract; no AI summary.</em></p>
-<p>Entropic optimal transport (EOT) has been shown to offer a computationally tractable approximation to exact optimal transport. However, the standard Sinkhorn-Knopp algorithm has two main limitations. First, given discrete measures with N points, each iteration requires O(N²⁾ operations, which restricts its use on large-scale datasets (e.g. N≥10⁴). Second, it uses the independent coupling as a reference measure for regularisation. This assigns mass to high-cost transport edges at moderate regularisation strengths. We propose SinkSLOT, which addresses both limitations by putting forth the expected sliced lifted transport plan as a natural way to sparsify the Gibbs kernel with a non-independent prior coupling. We prove that: 1) SinkSLOT converges; 2) with L slices, each resulting sparse Sinkhorn iteration costs O(LN); and 3) the resulting objective is a divergence requiring no debiasing. Experiments on synthetic benchmarks show that SinkSLOT delivers substantial speedups over state-of-the-art dense and sparse EOT methods. We also demonstrate the applicability of the proposed divergence in a gradient flow experiment. The code is publicly available at https://github.com/cai4cai/SinkSLOT.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Localizing Global Discrepancies: Marginal Contributions and Contextual Anomaly Detection</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2608-28375</link>
-    <guid isPermaLink="false">arxiv:2608.28375</guid>
-    <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tommaso dorigo</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (LHC) — original abstract; no AI summary.</em></p>
-<p>Global goodness-of-fit and discrepancy statistics can establish that a sample departs from a reference distribution without identifying which observations drive the departure. We develop a framework for this localization problem by assigning to each observation its conditional or marginal contribution across random statistical contexts. This connects resampling diagnostics and data valuation to projection theory and event-level anomaly detection. For symmetric statistics, fixed-size replacement is exactly equivalent to centered conditional localization. For U-statistics, the addition score equals the first Hoeffding/Hájek contribution; for smooth distributional functionals it is related at leading order to the influence function; and for unbiased known-background MMD it reduces exactly to the MMD witness. This viewpoint also yields more efficient estimators. Matched-context subtraction removes fluctuations unrelated to the observation, while for pairwise MMD the event-containing terms give a simple localizer. On the LHC Olympics anomaly-detection benchmark, the pair estimator converges to the direct empirical MMD witness with the predicted 1/(Rm^2) scaling, where m is batch size and R the number of batches. At m=1000 and R=5x106 it reaches correlation 0.9993 with essentially identical AUC. We also ask when context contains information beyond an event&rsquo;s own features. In a shared-latent toy model, the full single-event signal and background distributions are identical by construction, forcing isolated-event AUC=0.5. Discriminating information survives only in cross-event dependence induced by the shared latent parameter; the ensemble recovers this information, whereas an independent-latent control does not. This separates two roles of context: efficient localization of a global discrepancy and genuinely additional class information when the alternative contains shared structure.</p>]]></description>
   </item>
 
 </channel>
