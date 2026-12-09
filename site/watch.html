@@ -39,6 +39,44 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Wednesday, December 9, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
+  </div>
+  <h1 id="muon-collider">Muon collider</h1>
+<h3 id="arxiv261211798-feasibility-of-global-neutrino-beam-communication-joseph-lau-et-al"><a href="https://arxiv.org/abs/2612.11798">arXiv:2612.11798</a> — Feasibility of Global Neutrino Beam Communication (Joseph Lau et al.)</h3>
+<p><strong>Relevance.</strong> This paper is tangential to muon-collider physics. The muon collider appears only as the motivation for a cooled-muon storage-ring front end (&ldquo;NB-CM&rdquo;), not as a collider.</p>
+<p><strong>What they did.</strong> The authors build a unified rate framework for through-Earth neutrino communication. They derive two scalings:
+- Stored-muon source: S ∝ N_μ E₀⁴ f_straight A_eff / L². The four powers come from γ² collimation, σ_CC ∝ E, and muon range R_μ ∝ E.
+- Pion-decay beams: S ∝ N_p E_ν² / L². Falling pion yields at high energy cancel the collimation gain.</p>
+<p>They also generalize Huber&rsquo;s pulse-position modulation (PPM) capacity fit (valid only for M = 2¹⁴) to arbitrary frame size: C ≈ S·y(1−e^{−1/y}) log₂(M/Sy).</p>
+<p><strong>Results.</strong>
+- <strong>150 GeV stored-μ benchmark, L = 10⁴ km, A_eff = 10³ m²:</strong> S = 2.2 s⁻¹, C ≈ 11.85 bit/s at about 65 MW wall-plug, or 5.5×10⁶ J/bit.
+- <strong>Pion-decay beams:</strong> MINOS, T2K, NOvA and DUNE sit at C ~ 10⁻⁵–10⁻³ bit/s and 10⁹–10¹⁰ J/bit.
+- <strong>Feasibility threshold:</strong> the stored-μ curve enters the 1–100 bit/s window at E₀ ≈ 60 GeV. At the IDS-NF-like 50 GeV it gives C ≈ 0.5 bit/s.
+- <strong>Muon polarization:</strong> shifts the rate by S/S₀ = 1 − (3/7)P_μ.</p>
+<p><strong>Front-end requirement.</strong> For a muon-collider reader, the useful number is the intensity needed: N_μ f_straight ≈ 8×10¹³ s⁻¹ toward the detector, of order the IDS-NF design.</p>
+<p><strong>Caveats.</strong>
+- The absolute normalization is anchored to Huber&rsquo;s 150 GeV benchmark. It is reproduced from the flux integral only &ldquo;within input uncertainties.&rdquo;
+- 150 GeV is explicitly illustrative, well above the 25–50 GeV baseline.
+- Capacity formulas are mixed across sources. The stored-μ entries use the fit (11.85 bit/s), whereas the generalized formula gives about 21 bit/s.
+- Pion-beam rates are scaled from operating points rather than simulated.
+- A_eff is assumed, not derived from a detector simulation.</p>
+<h3 id="arxiv261213130-helicity-resolved-pdfs-for-lepton-colliders-in-madgraph5_amcnlo-with-parton-shower-capabilities-kirtiman-ghosh-et-al"><a href="https://arxiv.org/abs/2612.13130">arXiv:2612.13130</a> — Helicity-resolved PDFs for Lepton Colliders in MadGraph5_aMC@NLO with Parton Shower Capabilities (Kirtiman Ghosh et al.)</h3>
+<p><strong>What they did.</strong> They implement a native, single-run fold of helicity-resolved LePDF into MG5 (LO mode). Each fixed-initial-helicity term T_I is weighted by f_{i,h₁}f_{j,h₂}, and the spin average is removed via I_eff = I/(n₁n₂). This needs no new matrix elements, and it replaces the earlier approach of running each helicity separately and recombining externally.</p>
+<p><strong>Limitations of the fold.</strong>
+- Only diagonal densities are included. The off-diagonal γ/Z and h/Z_L interference densities are omitted, because they multiply amplitude interferences MG5 does not store.</p>
+<p><strong>Endpoint (x→1) treatment.</strong>
+- The grid is cut at x_safe and the remainder replaced by a top-hat.
+- The weights c_{μL,R} are fixed by separate conservation of right-chiral and left-doublet number. This gives (0.32, 0.39) at Q ≈ 10 TeV, matching a leading-log estimate.
+- The prior erf/ratio prescription gave (0.41, 0.35), with the wrong sign of the chiral asymmetry and a doublet number of 0.59.
+- Cross sections are flat to 1% for 1−x_safe between 10⁻² and 4.4×10⁻⁷; they use x_safe = 0.99.</p>
+<p><strong>Shower interface.</strong> Pythia 8.317 is patched to build minimal beam remnants for a resolved lepton (quarks/gluons attributed to γ→qq̄, W→ν spectators, massive W remnants). ISR and MPI must be off, there is no primordial or splitting k_T, and remnant-sensitive observables are model-dependent.</p>
+<p><strong>Validation at 10 TeV.</strong> Fusion rates compared with MG5&rsquo;s built-in effective vector-boson approximation (EVA):
+- EVA exceeds LePDF by</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Tuesday, December 8, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
@@ -3380,7 +3418,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-08 09:20 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-09 07:27 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
