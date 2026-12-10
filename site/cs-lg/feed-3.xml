@@ -7,7 +7,17 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Well-Posed KL-Regularized Control via Wasserstein and Kalman-Wasserstein KL Divergences</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2602-02250</link>
+    <guid isPermaLink="false">arxiv:2602.02250</guid>
+    <pubDate>Mon, 01 Jun 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Viktor Stein et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Kullback-Leibler (KL) divergence regularization is widely used in reinforcement learning, but it becomes infinite under support mismatch and can degenerate in low-noise regimes. Using a unified information-geometric framework, we introduce KL analogs by replacing the Fisher-Rao geometry in the dynamical formulation of the KL with transport-based geometries, and derive closed-form expressions for common distribution families. Between elliptic distributions, these divergences remain finite for degenerating equal covariances and yield a geometric interpretation of regularization heuristics used in Kalman ensemble methods. We demonstrate the utility of these divergences in KL-regularized optimal control. In the fully tractable setting of linear time-invariant systems with Gaussian process noise, the classical KL reduces to a quadratic control penalty that becomes singular as process noise vanishes. Our variants remove this singularity and yield well-posed problems. In both the double integrator and cart-pole examples, the resulting controls preserve nontrivial feedback and achieve better closed-loop performance.</p>]]></description>
+  </item>
 
   <item>
     <title>DOT-MoE: Differentiable Optimal Transport for MoEfication</title>
@@ -1997,16 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Romain Seailles et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>Single-molecule localization microscopy (SMLM) allows reconstructing biology-relevant structures beyond the diffraction limit by detecting and localizing individual fluorophores &ndash; fluorescent molecules stained onto the observed specimen &ndash; over time to reconstruct super-resolved images. Currently, efficient SMLM requires non-overlapping emitting fluorophores, leading to long acquisition times that hinders live-cell imaging. Recent deep-learning approaches can handle denser emissions, but they rely on variants of non-maximum suppression (NMS) layers, which are unfortunately non-differentiable and may discard true positives with their local fusion strategy. In this presentation, we reformulate the SMLM training objective as a set-matching problem, deriving an optimal-transport loss that eliminates the need for NMS during inference and enables end-to-end training. Additionally, we propose an iterative neural network that integrates knowledge of the microscope&rsquo;s optical system inside our model. Experiments on synthetic benchmarks and real biological data show that both our new loss function and architecture surpass the state of the art at moderate and high emitter densities. Code is available at https://github.com/RSLLES/SHOT.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Quantitative Convergence of Wasserstein Gradient Flows of Kernel Mean Discrepancies</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2603-01977</link>
-    <guid isPermaLink="false">arxiv:2603.01977</guid>
-    <pubDate>Mon, 02 Mar 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lénaïc Chizat et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>We study the quantitative convergence of Wasserstein gradient flows of Kernel Mean Discrepancy (KMD) (also known as Maximum Mean Discrepancy (MMD)) functionals. Our setting covers in particular the training dynamics of shallow neural networks in the infinite-width and continuous time limit, as well as interacting particle systems with pairwise Riesz kernel interaction in the mean-field and overdamped limit. Our main analysis concerns the model case of KMD functionals given by the squared Sobolev distance ℰ^ν_s(μ)= 1/2‖μ-ν‖_Ḣ⁻s² for any s≥1 and ν a fixed probability measure on the d-dimensional torus. First, inspired by Yudovich theory for the 2d-Euler equation, we establish existence and uniqueness in natural weak regularity classes. Next, we show that for s=1 the flow converges globally at an exponential rate under minimal assumptions, while for s&gt;1 we prove local convergence at polynomial rates that depend explicitly on s and on the Sobolev regularity of μ and ν. These rates hold both at the energy level and in higher regularity classes and are tight for ν uniform. We then consider the gradient flow of the population loss for shallow neural networks with ReLU activation, which can be cast as a Wasserstein&ndash;Fisher&ndash;Rao gradient flow on the space of nonnegative measures on the sphere 𝕊^d. Exploiting a correspondence with the Sobolev energy case with s=(d+3)/2, we derive an explicit polynomial local convergence rate for this dynamics. Except for the special case s=1, even non-quantitative convergence was previously open in all these settings. We also include numerical experiments in dimension d=1 using both PDE and particle methods which illustrate our analysis.</p>]]></description>
   </item>
 
 </channel>
