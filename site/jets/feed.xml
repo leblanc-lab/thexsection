@@ -7,7 +7,94 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Jet Charge Classifiers</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-13825</link>
+    <guid isPermaLink="false">arxiv:2612.13825</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Katherine Fraser et al.</dc:creator>
+    <description><![CDATA[<p>The authors benchmark two Lorentz-equivariant GNNs (LorentzNet, PELICAN) and two transformers (ParT, MIParT) on three charge-discrimination tasks: u vs d, W⁺ vs W⁻, and W⁺ vs Z. They vary how charge enters each network (PID embeddings, per-particle qᵢ, per-particle 𝒬ᵢ_κ, jet-level 𝒬_κ, 𝒬_κ,λ, 𝒪_κ, multiplicity).</p>
+<p><strong>u vs d results</strong> (p_T 1000–1200 GeV, R50 / AUC):</p>
+<table>
+<thead>
+<tr>
+<th>Classifier</th>
+<th>Truth (2M jets)</th>
+<th>DELPHES (1M jets)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LorentzNet</td>
+<td>57.9 / 0.931</td>
+<td>≈11.2 / ≈0.83</td>
+</tr>
+<tr>
+<td>ParT</td>
+<td>56.5 / 0.930</td>
+<td>≈11.2 / ≈0.83</td>
+</tr>
+<tr>
+<td>RNN</td>
+<td>23.3 / 0.889</td>
+<td>8.7 / 0.803</td>
+</tr>
+<tr>
+<td>CNN</td>
+<td>21.4 / 0.884</td>
+<td>8.4 / 0.800</td>
+</tr>
+<tr>
+<td>𝒬_κ cut</td>
+<td>11.2 / 0.831</td>
+<td>6.7 / 0.770</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Main findings:</strong>
+- The four modern architectures perform comparably.
+- The gain requires per-particle charge-correlated inputs. Feeding only jet-level 𝒬_κ barely beats a single cut and does not reach the CNN/RNN.
+- Unlike the older CNNs, the modern networks are essentially κ-insensitive. Some PID-encoding dependence remains at 400k jets and for W tasks.
+- A 20 GeV constituent cut degrades truth-level performance to roughly DELPHES level. Much of the information therefore sits in soft constituents that the detector removes.
+- HGB/DNN combinations of 𝒬_κ,λ and 𝒪_κ stay well below the particle-level networks.
+- For W⁺/Z, a kinematics-only network plus jet charge in a BDT reproduces the &ldquo;no per-particle charge&rdquo; curve, so the gains there are partly kinematic.</p>
+<p><strong>Caveats:</strong>
+- The headline gains shrink sharply at detector level. R50 improves only about 1.3× over the RNN, versus 2.5× at truth, and the maximum SIC is about 1.75 versus 6–8.
+- No hyperparameter scan was performed.
+- DELPHES used the CMS card only.
+- W/Z samples come from Georgi–Machacek H₅ decays.
+- The provided text truncates during the W section.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Precision Jet Flavor Tagging with Massive Quarks</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-13866</link>
+    <guid isPermaLink="false">arxiv:2612.13866</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Andrew J. Larkoski et al.</dc:creator>
+    <description><![CDATA[<p>This paper extends the Winner-Take-All (WTA) jet-flavor factorization theorem to massive b quarks, in the regime k⊥ ∼ m_b ≪ p_T R.</p>
+<p><strong>New ingredients:</strong>
+- One-loop mass-dependent low-scale constants c_{b→b} and c_{g→b}, kept as exact functions of m_b/k⊥.
+- A sum-rule trick to extract the one-loop b hard coefficient σ⁽¹⁾_{pp→b}. Mass power corrections prevent the usual k⊥→0 subtraction.
+- A full RG solution for the coupled jet functions with NLL boundary conditions.</p>
+<p><strong>Prescription:</strong> a b b̄ pair inside the hard subjet counts as gluon flavor (mod-2 b flavor). This is justified by LHCb&rsquo;s B±→J/ψK± tagging, with branching ratio about 6×10⁻⁵.</p>
+<p><strong>Predictions</strong> use LHCb kinematics: R=0.5 anti-k_T, 2.5&lt;η&lt;4, k⊥=5 GeV, p_T 10–120 GeV, Sherpa 3 in the 4-flavor scheme, m_b=4.92 GeV.
+- NLO is about 10× LO, far outside LO scale bands. The new channel is collinear g→bb̄ with one b along the WTA axis.
+- LL+LO interpolates between LO at low p_T and NLO at high p_T, confirming that mechanism.
+- NLL+NLO tracks NLO except in the top p_T bins, where resummation lowers the rate slightly, but within scale bands.</p>
+<p><strong>Caveats:</strong> accuracy is only NLL, with no hadronization or nonperturbative discussion and no data comparison yet. Going to NNLL needs three-loop anomalous dimensions and massive 1→3 splittings. Full-mass NNLO is beyond current technology.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Search for low-mass resonances decaying into a quark-antiquark pair produced with an initial-state radiation photon</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-13898</link>
+    <guid isPermaLink="false">arxiv:2612.13898</guid>
+    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMS Collaboration</dc:creator>
+    <description><![CDATA[<p>This is a boosted two-prong search in γ</p>]]></description>
+  </item>
 
   <item>
     <title>Differential probes of jet evolution with charged energy-energy correlators at ALICE</title>
@@ -3813,36 +3900,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Meisam Ghasemi Bostanabad et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (jet charge, quark jet, quark jets) — abstract only, not yet read for a briefing.</em></p>
 <p>The Large Hadron Collider (LHC) produces an enormous volume of data in which the identification and characterization of hadronic jets is a central challenge. Determining the electric charge of the parton initiating a light-quark jet; a task known as jet-charge discrimination; is highly valuable for both precision tests of the Standard Model (SM) and searches for physics beyond it. In this work, we benchmark a range of classical and quantum machine-learning models for the task of distinguishing up-quark from anti-up-quark jets in a controlled QCD environment. Among the approaches tested, a Graph Neural Network achieved the best performance, with an AUC of 0.883. Jet-charge tagging of this kind has broad phenomenological applications, from improving measurements of charge asymmetries to enhancing sensitivity in searches for new particles from beyond the SM where quark versus antiquark discrimination is essential. Our study provides a methodological foundation for deploying modern machine-learning techniques in jet-charge analyses at the LHC experiments.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Mapping jet substructure in heavy-ion collisions with track functions</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-23971</link>
-    <guid isPermaLink="false">arxiv:2606.23971</guid>
-    <pubDate>Mon, 22 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">João Barata et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet substructure, track functions, jet fragmentation) — abstract only, not yet read for a briefing.</em></p>
-<p>We investigate the dynamics of high-energy QCD cascades in heavy-ion collisions, focusing on modifications to jets&rsquo; substructure induced by the presence of a quark-gluon plasma (QGP). To this end, we study the properties and scale evolution of track functions, non-perturbative objects encoding the flow of energy from an initiating parton to all charged hadrons. In contrast to the more standard fragmentation functions, these objects have a non-linear renormalization group (RG) evolution, being sensitive to the entire jet fragmentation process. Using the JEWEL and HYBRID Monte-Carlo models of jet quenching, we find that in both frameworks the higher moments and cumulants of the track functions&rsquo; distributions exhibit sizable deviations from their vacuum baselines, demonstrating that medium-induced energy loss imprints itself in the in-medium jet fragmentation pattern. We find that the quantitative magnitude of these modifications differs significantly between the two models. This identifies track functions as a class of observables capable of discriminating between competing microscopic pictures of jet-medium interactions. We further examined the (in-medium) RG flows for the leading moments, which remain in qualitative agreement with the in-vacuum evolution. This provides an avenue to directly test the RG flows inside a QGP, linking heavy-ion jet measurements to basic QFT understanding of partonic branching. Finally, we comment on the feasibility and challenges associated with extracting track functions from experimental data.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Probing Anomalous tq̅Z Interactions at Muon Colliders</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-22412</link>
-    <guid isPermaLink="false">arxiv:2606.22412</guid>
-    <pubDate>Sun, 21 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Liangliang Shang et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (fat jet) — abstract only, not yet read for a briefing.</em></p>
-<p>In the framework of effective field theory, we study the anomalous tq̅Z interaction through the process μ⁺μ⁻ →tq̅Z at future muon colliders with √(s)= 3, 10, 14 TeV. Based on the top quark decay modes involving W and Z bosons, we first divide the signal into six cases. Then, in order to obtain the limits on the corresponding branching ratios, we perform a detector simulation for both signals and Standard Model backgrounds. To enhance the signal significance, we exploit the polarization of the muon beams and employ the fat jet method to reconstruct signals in hadronic final states. For √(s)= 14 TeV with 20 ab⁻¹, we find that the upper limit on the branching ratio for t→qZ can reach the order of 𝒪(10⁻⁸⁾, which exceeds the limits provided by the CMS and ATLAS collaborations by 2 to 3 orders of magnitude. Our study thus demonstrates that TeV-scale muon colliders can provide an efficient and complementary platform for probing rare top quark interactions.</p>]]></description>
-  </item>
-
-  <item>
-    <title>What Do Lorentz-Equivariant Jet Taggers Learn?</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-21790</link>
-    <guid isPermaLink="false">arxiv:2606.21790</guid>
-    <pubDate>Fri, 19 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jay Agarwal et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet mass, N-subjettiness, jet taggers) — abstract only, not yet read for a briefing.</em></p>
-<p>We study what Lorentz-equivariant jet taggers learn internally, using equivariance tests, linear probes and grade ablations across five models including L-GATr, L-GATr-slim and LLoCa-T. Linear probes show that equivariant models suppress frame-dependent pseudorapidity to zero while encoding jet mass and N-subjettiness strongly. Grade ablations on L-GATr reveal that bivector channels are negligible for top-quark tagging while vector-like channels are dominant but seed variable, consistent with the network exploiting multiple representational pathways. These results characterize which physical features and algebraic grade structures carry discriminative information in equivariant taggers and may inform future development of such models.</p>]]></description>
   </item>
 
 </channel>
