@@ -1,77 +1,81 @@
-# The Cross Section: rolling synthesis, week ending 2026-12-10
+# The Cross Section: rolling synthesis, week ending 2026-12-11
 
-This week (12-04 to 12-10) was mostly about consistency checks, not discoveries. Two independent ²³Na searches agreed on an axion window that does not rely on SN1987A. CMS matched Belle II on sin2β. The week's one dramatic claim, MARVEL's 5σ Migdal observation, lost most of its predicted signal to an atomic-physics error. ATLAS's 4.3σ evidence for H→μμ was the headline collider result. On the theory side, papers kept sizing the FCC-ee programme and naming parameter degeneracies. The gravitational-wave forecast "fragility list" started gaining fixes, and the verifier-gated agent pattern spread from loop calculations to flavor fits.
+Two of the field's most-quoted anomalies lost their headline interpretations this week. MARVEL's 5σ Migdal claim shrank elevenfold once hydrogen ionisation probabilities replaced helium ones. The ~20 GeV Fermi-LAT excess survived as a signal but its morphology tracks the Fermi bubbles, not dark matter. Meanwhile the LZ 248 keV event drew more model-building, including an agent-built fit, while the standard solar-capture cross-check kept going unmentioned. Precision infrastructure for a Higgs factory piled up across the week, and heavy-flavour theory shifted under Run 3 data. The uncertainty self-audit that began in November spread to PDFs, KATRIN, jet tagging and neutrino–nucleus modelling.
 
 ## Running themes
 
-- **Lab-based axion bounds and haloscope statistics (heating).** NEON ([arXiv:2612.04846](https://arxiv.org/abs/2612.04846), [arXiv:2612.04861](https://arxiv.org/abs/2612.04861)) and SALE ([arXiv:2612.07392](https://arxiv.org/abs/2612.07392)) both look for ²³Na resonant absorption.
-  - They exclude ~2.2×10⁻⁶ to ~1.26×10⁻² in the effective coupling, covering the trapping regime where SN1987A bounds are disputed.
-  - Both use the same predicted galactic flux, so the agreement checks the instruments, not the astrophysics.
-  - The inputs behind haloscope projections are also being revised:
-    - Kim et al. ([arXiv:2612.09413](https://arxiv.org/abs/2612.09413)): the required SNR rises to ~90 for a single measurement, and high-Q scan rates are overstated by up to ~10×.
-    - Li et al. ([arXiv:2612.06831](https://arxiv.org/abs/2612.06831)): $C_{a\gamma}^{\rm QCD}$ is 17–19% larger in magnitude.
-    - Bonanno ([arXiv:2612.10674](https://arxiv.org/abs/2612.10674)) reviews the lattice inputs.
-- **Higgs-factory precision and identifiability (heating).**
-  - Greljo et al. ([arXiv:2612.04481](https://arxiv.org/abs/2612.04481)): new physics can be absorbed into fitted $m_t$, $\alpha_s$ and $\alpha_{\rm em}$ at Tera-Z. Dropping the $t\bar t$ threshold run cuts mass reach by up to 3×.
-  - Haisch ([arXiv:2612.08210](https://arxiv.org/abs/2612.08210)): heavy new physics can shift the top width by at most ~6%, which only that threshold scan can test.
-  - Perturbative orders climbed fast: C-parameter went from N³LL ([arXiv:2612.11520](https://arxiv.org/abs/2612.11520)) to N⁴LL ([arXiv:2612.15376](https://arxiv.org/abs/2612.15376)) within two days, and H→bb̄ reached O(αs⁴) ([arXiv:2612.09776](https://arxiv.org/abs/2612.09776)).
-  - The degeneracy audits widened:
-    - Zhang ([arXiv:2612.05979](https://arxiv.org/abs/2612.05979)): refitting masses can hide coupling shifts in a two-heavy-scalar model.
-    - Hilgenberg et al. ([arXiv:2612.05283](https://arxiv.org/abs/2612.05283)): a measured local velocity distribution admits several outer-halo solutions.
-    - Chen et al. ([arXiv:2612.04428](https://arxiv.org/abs/2612.04428)): spin-alignment data alone generally cannot certify entanglement.
-- **Flavor precision (steady, SM-like, with theory strain).** CP-violation measurements are converging. Lifetime theory and SU(3)$_F$ fits are where the tension sits (see below).
-- **GW and phase-transition fragility (shifting from diagnosis to repair).**
+- **Anomalies meet cross-checks (heating).**
+  - Cox et al. dismantled the Migdal prediction behind MARVEL.
+  - Foster et al. and Noether closed the DM and resonant-annihilation readings of the 20 GeV excess.
+  - On LZ's 248 keV event, Chattaraj et al. disfavour elastic couplings and find inelastic scattering at 3.6σ local. IRIS fits a 156 GeV Dirac state with a 170 keV splitting at 2.9σ.
+  - Neither abstract mentions solar capture. Cervenka et al. show gravity cannot fill the needed high-velocity tail.
+  - Li et al. (xenon) argue calibration must cover each signal region.
+
+- **Higgs-factory precision stack (heating).** The pieces landing this week:
+  - Top width: Haisch caps new-physics shifts at ~2–6%, reachable only with an FCC-ee threshold scan.
+  - H→bb̄: Chen et al. reach O(αs⁴), followed by full NNLO EW from Long Chen et al. with two-loop on-shell counterterms.
+  - b-quark weak mixing angle: Pati et al. find singlet terms shift it by O(10⁻³). Chakraborty et al. supply four-loop singlet form factors.
+  - C-parameter: N³LL from Aglietti et al., then N⁴LL from Abreu et al. two days later.
+  - Luminosity: BabaYaga@NLO gains SMEFT NLO EW.
+  - On the LHC side, ATLAS H→μμ reached 4.3σ and remains statistics-limited.
+
+- **Axions: confirmation plus recalibrated reach (steady).**
+  - SALE reproduced NEON's ²³Na exclusion window almost edge for edge with an independent detector. Both rely on the same galactic flux, so the match tests the instruments, not the astrophysics.
+  - Li et al. raised |C_aγ^QCD| by 17–19%.
+  - Kim et al. showed standard estimates overstate high-Q haloscope scan rates by up to ~10×.
+  - Bonanno reviewed the lattice inputs behind these projections.
+
+- **Heavy-flavour theory moving (heating).**
+  - Liu's penguin terms reverse the sign of the NLO dim-7 lifetime shift. Mason et al. and Lang et al. supplied matching pieces, but four-quark matrix elements are still pending.
+  - CMS matched B factories on sin2β (0.711±0.013±0.009).
+  - KPW-constrained charm-baryon SU(3)_F fits remain strained.
+
+- **Uncertainty self-audit and verifier-gated agents (steady).**
+  - Self-audit:
+    - Reader et al. put "error on errors" into MSHT20.
+    - Marginet Ballester showed q/g template fits need composition control samples.
+    - Alvarez et al. refit KATRIN with floating inputs.
+    - Beever et al. and Banerjee et al. widened the ν–nucleus modelling bill.
+  - Agents: the propose-then-check-deterministically pattern spread to SU(3)_F fitting (CRAFTS: 4/4 vs 0/40 unaided) and to model-building (IRIS). The HSF training survey covers the human side.
+
+- **GW-forecast fragility (cooling as fixes arrive).**
   - Fixes and reassurances:
-    - Ou et al. ([arXiv:2612.12486](https://arxiv.org/abs/2612.12486)) show the bubble-wall velocity depends on the gauge parameter and give an expansion that removes the dependence.
-    - Gould et al. ([arXiv:2612.15173](https://arxiv.org/abs/2612.15173)): lattice nucleation agrees with perturbation theory at weak coupling.
-    - Heikinheimo et al. ([arXiv:2612.07970](https://arxiv.org/abs/2612.07970)): the kinetic-energy fraction that sets the GW signal is robust.
-  - New sources of sensitivity:
-    - Gouttenoire et al. ([arXiv:2612.13695](https://arxiv.org/abs/2612.13695), [arXiv:2612.13696](https://arxiv.org/abs/2612.13696)): including wall energy, PBHs overclose for $\beta/H_\star\lesssim5$–8 near the EW scale.
-    - Ning et al. ([arXiv:2612.13329](https://arxiv.org/abs/2612.13329)): full-GR SIGW peaks drop ~50%, biasing inferred PBH abundances.
-- **Energy correlators in QCD matter (heating).**
-  - CMS reported the first Z-tagged PbPb correlator ([arXiv:2612.07686](https://arxiv.org/abs/2612.07686)). Its modification switches off at small overlap, and that turn-off is now the benchmark.
-  - New observables: ν-correlators ([arXiv:2612.11915](https://arxiv.org/abs/2612.11915)) and N<1 correlators ([arXiv:2612.12024](https://arxiv.org/abs/2612.12024)). Model-to-model spreads are as large as the medium effects.
-- **Verifier-gated agents (steady).**
-  - FeynFacet gave NLO results that matched analytic and crossing calculations ([arXiv:2612.05480](https://arxiv.org/abs/2612.05480)).
-  - With CRAFTS, agents passed 4/4 benchmark trials, against 0/40 unaided ([arXiv:2612.12861](https://arxiv.org/abs/2612.12861)).
-  - An HSF training survey ([arXiv:2612.14090](https://arxiv.org/abs/2612.14090)) represents the human side of the same pattern.
+    - Ou et al. remove gauge dependence of the wall velocity.
+    - Gould et al. find perturbative nucleation matches the lattice.
+    - Heikinheimo et al. find the kinetic-energy fraction robust.
+  - New sensitivities: Gouttenoire et al. revive PBH overclosure for β/H⋆≲5–8, and Ning et al.'s full-GR SIGW shifts inferred PBH abundances by orders of magnitude.
 
 ## Turning points
 
-- **The Migdal claim collapsed.** Cox et al. ([arXiv:2612.14006](https://arxiv.org/abs/2612.14006)) find the prediction used helium ionisation probabilities where hydrogen ones were needed. The predicted signal falls to 0.42 events on 0.23 background, against 6 observed. Treat Migdal-extended sub-GeV limits with caution until they are re-examined.
-- **H→μμ at 4.3σ.** ATLAS ([arXiv:2612.11444](https://arxiv.org/abs/2612.11444)) saw 4.3σ against 3.0σ expected, with μ = 1.45 ± 0.33 (stat). The result is still statistics-dominated.
-- **B-lifetime sign flip.** Liu ([arXiv:2612.13055](https://arxiv.org/abs/2612.13055)) adds penguin and eye contributions, which reverse the sign of the NLO dimension-seven shift. τ(B⁺)/τ(B_d) moves by −1.04%. Mason et al. ([arXiv:2612.11892](https://arxiv.org/abs/2612.11892)) supply the N³LO matching.
-- **sin2β at B-factory precision from a general-purpose detector.** CMS ([arXiv:2612.15107](https://arxiv.org/abs/2612.15107)) measures 0.711 ± 0.013 ± 0.009, consistent with Belle II's 0.735 ± 0.023 ± 0.011 ([arXiv:2612.04684](https://arxiv.org/abs/2612.04684)).
-- **Unitarity in place of loop integrals.** Bresciani et al. ([arXiv:2612.06399](https://arxiv.org/abs/2612.06399)) derive three-loop SMEFT anomalous dimensions without evaluating integrals. The paired zeros and selection rules give future multi-loop RGE papers a free consistency check.
+- **MARVEL Migdal ([arXiv:2612.14006](https://arxiv.org/abs/2612.14006)).** The prediction drops to 0.42 signal events on 0.23 background, against 6 observed. Migdal-extended sub-GeV limits now need re-examination.
+- **20 GeV excess ([arXiv:2612.15648](https://arxiv.org/abs/2612.15648), [arXiv:2612.15760](https://arxiv.org/abs/2612.15760)).** The excess is real but bubble-shaped. Resonant models are excluded in 43 of 45 analytic-halo fits; only baryon-free halos largely escape.
+- **B-lifetime sign flip ([arXiv:2612.13055](https://arxiv.org/abs/2612.13055)).** τ(B⁺)/τ(B_d) moves by −1.04%, now 0.8σ below data. τ(B_s)/τ(B_d) sits 1.3σ above. Lifetime fits must update.
+- **²³Na axion window replicated ([arXiv:2612.07392](https://arxiv.org/abs/2612.07392)).**
+- **H→μμ evidence ([arXiv:2612.11444](https://arxiv.org/abs/2612.11444)).** 4.3σ observed against 3.0σ expected.
+- **Loop-free three-loop SMEFT running ([arXiv:2612.06399](https://arxiv.org/abs/2612.06399)).** Paired zeros and selection rules give future multi-loop RGE papers a consistency check that needs no new computation.
 
 ## Open questions
 
-- What explains MARVEL's six events?
-- **LZ 248 keV event.**
-  - Chattaraj et al. ([arXiv:2612.13677](https://arxiv.org/abs/2612.13677)) find inelastic scattering preferred at 3.6σ local, but the abstract does not mention solar capture.
-  - Li et al. ([arXiv:2612.10567](https://arxiv.org/abs/2612.10567)) argue calibration must cover each signal region.
-  - Rouzbehi et al. ([arXiv:2612.04498](https://arxiv.org/abs/2612.04498)) propose a 21-cm follow-up.
-- Will more Run 3 luminosity pull the high H→μμ signal strength back toward the SM?
-- Pati et al. ([arXiv:2612.11294](https://arxiv.org/abs/2612.11294)) find an O(10⁻³) shift in the bottom weak mixing angle, comparable to the LEP $A_{FB}^b$–SLD gap. Did the LEP extractions already include it?
-- **KPW tension.** Cheng et al. ([arXiv:2612.12761](https://arxiv.org/abs/2612.12761)) get χ²=31.6 for 3 dof, with Ξc⁺→Δ⁺⁺K⁻ carrying ~80%. Belle II's new Ξc⁰→Ξ(1530)π observations ([arXiv:2612.15006](https://arxiv.org/abs/2612.15006)) have not yet been tested against the fit.
-- **Lifetime ratios.** After Liu's update, τ(B⁺)/τ(B_d) sits 0.8σ below data and τ(B_s)/τ(B_d) 1.3σ above.
-- **Exotic hadron identities.**
-  - X(2370): an N_f=1 lattice glueball candidate ([arXiv:2612.14556](https://arxiv.org/abs/2612.14556)) against three recent non-glueball arguments.
-  - H-dibaryon: a lattice bound state ([arXiv:2612.06247](https://arxiv.org/abs/2612.06247)) against Nam et al.'s preference for a compact over a molecular state ([arXiv:2612.09759](https://arxiv.org/abs/2612.09759)).
-- **Ultralight-field claims.** Motie's mechanism ([arXiv:2612.05577](https://arxiv.org/abs/2612.05577)) offers LiteBIRD a clean test of the birefringence β hint. Srivastav et al.'s ALP "evidence" ([arXiv:2612.14868](https://arxiv.org/abs/2612.14868)) fixes only g_aγ·B_rms and should be read skeptically.
+- What produced MARVEL's six events?
+- Does any LZ 248 keV interpretation survive solar capture? IRIS predicts a 7× June/December modulation, ~2.5 events/t·yr at 30–55 keV, and no argon signal.
+- Will more Run 3 luminosity pull H→μμ's μ = 1.45 ± 0.33 (stat), now ~1.3σ high, toward 1?
+- Did the LEP extractions already include Pati et al.'s O(10⁻³) singlet shift? This bears on the A_FB^b–SLD gap that the DELPHI open data reopened (11-30).
+- KPW tension:
+  - Ξc⁺→Δ⁺⁺K⁻ carries ~80% of the χ²=31.6 for 3 dof.
+  - Belle II's new Ξc⁰→Ξ(1530)π observations ([arXiv:2612.15006](https://arxiv.org/abs/2612.15006)) have not yet been fed into the fit.
+- X(2370): Liu et al.'s N_f=1 lattice glueball candidate ([arXiv:2612.14556](https://arxiv.org/abs/2612.14556)) stands against recent non-glueball arguments, and the authors call it proof-of-concept.
+- Can medium-recoil models reproduce the centrality turn-off in CMS's Z-tagged PbPb correlator? New ν- and N<1 correlators ([arXiv:2612.11915](https://arxiv.org/abs/2612.11915), [arXiv:2612.12024](https://arxiv.org/abs/2612.12024)) should sharpen the test.
+- MUonE: atomic binding distorts the measurement at 6.4×10⁻⁵, six times its 10 ppm budget ([arXiv:2612.16404](https://arxiv.org/abs/2612.16404)).
 
 ## Recurring references
 
-- [arXiv:2612.04846](https://arxiv.org/abs/2612.04846) / [arXiv:2612.04861](https://arxiv.org/abs/2612.04861): NEON ²³Na axion bound
-- [arXiv:2612.07392](https://arxiv.org/abs/2612.07392): SALE, independent ²³Na confirmation
-- [arXiv:2612.06831](https://arxiv.org/abs/2612.06831): shifted $C_{a\gamma}$
-- [arXiv:2612.09413](https://arxiv.org/abs/2612.09413): stochastic-axion haloscope statistics
-- [arXiv:2612.04481](https://arxiv.org/abs/2612.04481): Tera-Z degeneracies and the case for a threshold scan
-- [arXiv:2612.08210](https://arxiv.org/abs/2612.08210): top-width ceiling
-- [arXiv:2612.04684](https://arxiv.org/abs/2612.04684), [arXiv:2612.15107](https://arxiv.org/abs/2612.15107): sin2β pair
-- [arXiv:2612.12761](https://arxiv.org/abs/2612.12761): KPW-strained decuplet fit
-- [arXiv:2612.13055](https://arxiv.org/abs/2612.13055): B-lifetime sign reversal
-- [arXiv:2612.07686](https://arxiv.org/abs/2612.07686): CMS Z-tagged PbPb correlator
-- [arXiv:2612.11444](https://arxiv.org/abs/2612.11444): ATLAS H→μμ
-- [arXiv:2612.14006](https://arxiv.org/abs/2612.14006): Migdal correction
-- [arXiv:2612.06399](https://arxiv.org/abs/2612.06399): unitarity-paired SMEFT running
+- [arXiv:2612.07686](https://arxiv.org/abs/2612.07686): CMS Z-tagged PbPb energy correlator, the benchmark for medium models.
+- [arXiv:2612.06831](https://arxiv.org/abs/2612.06831): Li et al., the C_aγ shift that axion limits must absorb.
+- [arXiv:2612.09413](https://arxiv.org/abs/2612.09413): Kim et al., stochastic-field haloscope statistics.
+- [arXiv:2612.11294](https://arxiv.org/abs/2612.11294): Pati et al., singlet shift in the b-quark weak mixing angle.
+- [arXiv:2612.16530](https://arxiv.org/abs/2612.16530): Chakraborty et al., four-loop singlet axial form factors.
+- [arXiv:2612.09776](https://arxiv.org/abs/2612.09776) and [arXiv:2612.16594](https://arxiv.org/abs/2612.16594): Chen et al. and Long Chen et al., H→bb̄ precision and reference two-loop EW counterterms.
+- [arXiv:2612.11520](https://arxiv.org/abs/2612.11520) and [arXiv:2612.15376](https://arxiv.org/abs/2612.15376): C-parameter at N³LL and N⁴LL.
+- [arXiv:2612.13055](https://arxiv.org/abs/2612.13055) and [arXiv:2612.17310](https://arxiv.org/abs/2612.17310): dimension-7 b-hadron lifetime corrections.
+- [arXiv:2612.12761](https://arxiv.org/abs/2612.12761): Cheng et al., KPW-strained SU(3)_F fit.
+- [arXiv:2612.16001](https://arxiv.org/abs/2612.16001) and [arXiv:2612.13677](https://arxiv.org/abs/2612.13677): LZ event interpretations, both silent on solar capture.

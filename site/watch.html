@@ -39,6 +39,99 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Friday, December 11, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
+  </div>
+  <h1 id="jets-and-jet-substructure">Jets and jet substructure</h1>
+<p>Three papers matched today, each from a different direction: a BSM emerging-jet phenomenology study, a formal multi-point event-shape paper, and an ML flavour-tagging method. Only the third is a jet-substructure or tagging technique in the operational sense.</p>
+<h2 id="arxiv261215708-semi-visible-emerging-jets-from-natural-quirks-joshua-forsyth-et-al"><a href="https://arxiv.org/abs/2612.15708">arXiv:2612.15708</a> — Semi-visible Emerging Jets from Natural Quirks (Joshua Forsyth et al.)</h2>
+<p><strong>What they did.</strong> The authors study the neutral squirk bound state Ψ₀ = ũ_R ũ_R*. It annihilates to g′g′ more than 99% of the time. The hidden gluons are showered with Pythia&rsquo;s HiddenGlue into glueball jets.</p>
+<ul>
+<li>Only the 0⁺⁺ glueball (m₀ ≈ 6.8Λ′) decays visibly, through Higgs mixing, so it decays mostly to b b̄ (&gt;80% for m₀ ≥ 15 GeV).</li>
+<li>The remaining 49 glueball degrees of freedom are detector-stable. The result is a semi-visible emerging jet (SVEJ) of b-flavoured displaced vertices plus invisible energy.</li>
+<li>At the benchmark (M = 2 TeV, m₀ = 30 GeV, c_g = 1/16, cτ ≈ 8 mm) there are on average 4.9 0⁺⁺ decays per event inside the inner-detector fiducial volume.</li>
+</ul>
+<p><strong>Existing searches.</strong></p>
+<ul>
+<li>CalRatio and the MS 2-DV and 1-DV searches have acceptances of at most about 0.015, 0.06 and 0.08. Once efficiencies are folded in they exclude nothing. The efficiencies rise steeply with LLP velocity, and shower glueballs are slow (median β ≈ 0.85–0.93).</li>
+<li>The ATLAS DV+MET 1FDV region, with a per-vertex efficiency ε_v = 0.31·e^(−r/30 mm) fitted to one SUSY benchmark, plausibly excludes M ≲ 350 GeV. Projected to HL-LHC it reaches 5σ up to about 1 TeV.</li>
+</ul>
+<p><strong>Jet-level points.</strong></p>
+<ul>
+<li><strong>Vertex merging.</strong> B/D cascades split each glueball decay into multiple vertices. Merging track groups within 1 mm raises the SVEJ efficiency from 0.19 to 0.29. Merging within 3 mm gives 0.38, but 5% of vertices then combine tracks from different glueballs.</li>
+<li><strong>Prompt-track misclassification.</strong> Tracks from boosted glueballs point back to the beam line and look prompt. This is why the ATLAS DJ-A trigger keeps only 2% of events; 94% of its &ldquo;prompt&rdquo; tracks originate more than 3 mm from the beam line.</li>
+<li><strong>Window of sensitivity.</strong> The cumulative SVEJ efficiency is about 0.3 for cτ ≈ 10–30 mm, with no single cut dominating the loss.</li>
+</ul>
+<p><strong>Caveats.</strong></p>
+<ul>
+<li>There is no detector simulation; reconstruction efficiencies are extrapolated from single benchmarks.</li>
+<li>The provided text is truncated mid-trigger comparison. The headline HL-LHC reach of 1–1.6 TeV appears only in the abstract.</li>
+<li>The paper is central to emerging/semi-visible jets, not to substructure observables.</li>
+</ul>
+<h2 id="arxiv261215730-multi-detector-event-shapes-from-cft-correlators-carlos-bercini-et-al"><a href="https://arxiv.org/abs/2612.15730">arXiv:2612.15730</a> — Multi-detector event shapes from CFT correlators (Carlos Bercini et al.)</h2>
+<p><strong>What they did.</strong> The off-shell (Belitsky et al.) approach is generalised from two to k scalar detectors.</p>
+<ul>
+<li>The momentum-space k-detector event shape equals the reduced Mellin amplitude of the (k+2)-point correlator integrated against a universal kernel. The kernel is a closed-form multivariable hypergeometric function of the pairwise angular variables z_ij.</li>
+<li>An equivalent formula expresses it as a k-fold discontinuity of the correlator.</li>
+</ul>
+<p><strong>Singularity structure.</strong></p>
+<ul>
+<li>Collinear singularities come from Mellin poles, with exponents set by the light-ray OPE.</li>
+<li>The kernel itself can be singular only at &ldquo;exclusive&rdquo; configurations, where massless quanta along the detector directions can carry the full source momentum:</li>
+<li>k = 2: the back-to-back configuration.</li>
+<li>k = 3: coplanar directions surrounding the source (θ₁₂ + θ₁₃ + θ₂₃ = 2π), the natural three-point analogue of back-to-back.</li>
+<li>k ≥ 4: momentum balance holds in open regions of angle, so it no longer singles out a singular locus.</li>
+</ul>
+<p><strong>N=4 SYM results</strong> (⟨O₃O₂O₂O₂O₃⟩, three scalar detectors):</p>
+<ul>
+<li><strong>Born:</strong> a contact term supported on coplanar configurations.</li>
+<li><strong>One loop:</strong> Clausen functions of the angles and of the spherical-triangle area, cross-checked with form factors and phase-space integration. It vanishes in the collinear limit and diverges at coplanarity.</li>
+<li><strong>Strong coupling:</strong> a quadratic polynomial in z_ij, regular everywhere.</li>
+<li><strong>Non-Gaussianity:</strong> vanishes linearly in the z_ij at weak coupling and quadratically at strong coupling. As the detector triangle grows, the two evolve in opposite directions.</li>
+<li><strong>Beyond three detectors:</strong> recursions give k detectors from k−1 at Born level and one loop. The Born k-detector result is an energy-polytope volume; for four detectors it is proportional to the inverse tetrahedron volume.</li>
+</ul>
+<p><strong>Relevance and caveats.</strong></p>
+<ul>
+<li>This is formal infrastructure relevant to the LHC-measured EEEC and non-Gaussianity programme. The predicted coplanar singularity is the result most likely to matter for three-point substructure.</li>
+<li>These are scalar, not energy, detectors. For k ≥ 3 they are explicitly independent of energy correlators.</li>
+<li>Finiteness requires R-symmetry projections and a source O_p with p ≥ k.</li>
+<li>The only energy-detector result (one energy detector plus two scalar detectors, strong coupling) factorises trivially.</li>
+<li>The text was truncated in §3; the N=4 results above are taken from the introduction.</li>
+</ul>
+<h2 id="arxiv261216455-post-hoc-refinement-of-multi-task-jet-flavour-tagging-with-auxiliary-readouts-yuyang-lou-et-al"><a href="https://arxiv.org/abs/2612.16455">arXiv:2612.16455</a> — Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts (Yuyang Lou et al.)</h2>
+<p><strong>What they did.</strong> The upstream model is a scaled-down GN2-like Transformer (0.12M parameters versus 2.3M for GN2) with jet-flavour, track-origin and track-pair heads, trained on ATLAS JetSet t t̄ jets. It is then frozen, and a small DNN (17–24k parameters) is trained on the pooled jet embedding plus attention-pooled origin and pair-derived features.</p>
+<p><strong>Main result</strong> (3M jets, 75/25 upstream/downstream split), light-jet rejection at ε_b = 85%:</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Rejection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Upstream Transformer, 75/25</td>
+<td>55.6</td>
+</tr>
+<tr>
+<td>Embedding-only refiner</td>
+<td>59.9</td>
+</tr>
+<tr>
+<td>Origin + pair refiner</td>
+<td>60.7</td>
+</tr>
+<tr>
+<td>Full-data Transformer, 100/0</td>
+<td>57.1</td>
+</tr>
+</tbody>
+</table>
+<p>At ε_b = 70% the refiners only</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Thursday, December 10, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
@@ -3492,7 +3585,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-10 07:45 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-11 07:29 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
