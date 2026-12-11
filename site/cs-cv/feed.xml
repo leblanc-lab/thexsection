@@ -7,7 +7,27 @@
   <description>Computer vision and pattern recognition</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>The Right Candidate, the Wrong Decision: Evidence-Calibrated Grounding</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-16255</link>
+    <guid isPermaLink="false">arxiv:2612.16255</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Wentao Yao et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Yi Chen) — original abstract; no AI summary.</em></p>
+<p>Video temporal grounding aims to localize the temporal moment in an untrimmed video that corresponds to a natural-language query. Existing DETR-based methods commonly operate on frozen vision-language features. For highly similar actions, these static features may not retain the object, interaction, and boundary cues required for proposal decoding; thus, even a high-overlap proposal can be suppressed by a semantically similar but poorly localized candidate. We refer to this phenomenon as candidate quality-confidence mismatch. This limitation motivates end-to-end adaptation, yet directly updating encoders changes candidate representations and may destabilize DETR learning. We therefore propose THEMIS, a parameter-efficient end-to-end grounding framework. THEMIS introduces dual-modal evidence adapters alongside frozen backbones to supplement localization cues through anchored residual updates. Query-conditioned FiLM enables the adapted evidence to stably participate in candidate learning, while Query-Aware Boundary-Guided Decision Calibration (QBDC) improves backend ranking-confidence estimation. THEMIS achieves state-of-the-art results on Charades-STA and TACoS, while remaining competitive on QVHighlights.</p>]]></description>
+  </item>
+
+  <item>
+    <title>OT-Steering: Inference-time Scaling and Steering of Diffusion Models Via Optimal Transport</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-16641</link>
+    <guid isPermaLink="false">arxiv:2612.16641</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Qichao Wang et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Particle-based inference-time steering improves diffusion generation by reallocating computation according to intermediate rewards, but typically overlooks inter-particle geometry. Reward-driven replacement can therefore discard promising particles whose potential is not yet reflected in their scores. Our insight is to formulate steering as transport from the current particle distribution to a reward-tilted target distribution. Accordingly, we propose OT-steering, which uses optimal transport to approach the reward-tilted distribution while controlling geometric cost. The resulting transport plan provides particle-specific conditional distributions for two steering mechanisms. Discrete Transport Steering (DTS) realizes transport through resampling or greedy selection based on these conditional distributions, jointly accounting for rewards and geometry. Its constrained variant incorporates capacity and coverage constraints, offering a flexible design space for diversity and stability. To extend the framework to flow matching models with deterministic sampling, Barycentric Transport Steering (BTS) constructs barycenters as conditional expectations under the transport plan, enabling directed exploration while retaining the highest-reward particle. Experiments on SDXL, SD3.5, FLUX.1, and FLUX.2 demonstrate further improvements in generation quality, highlighting the value of particle geometry for inference-time scaling.</p>]]></description>
+  </item>
 
   <item>
     <title>Fisher Information-Assisted Wasserstein Attention Mechanism for Image Segmentation in Multiclass Fundus Lesion</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yang Xiao et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>The design of artificial neural networks (ANNs) is inspired by the structure of the human brain, and in turn, ANNs offer a potential means to interpret and understand brain signals. Existing methods primarily align brain signals with stimulus signals using Mean Squared Error (MSE), which focuses only on local point-wise alignment and ignores global matching, leading to coarse interpretations and inaccuracies in brain signal decoding. In this paper, we address these issues through optimal transport (OT) and theoretically demonstrate why OT provides a more effective alignment strategy than MSE. Specifically, we construct a transport plan between brain voxel embeddings and image embeddings, enabling more precise matching. By controlling the amount of transport, we mitigate the influence of redundant information. We apply our alignment model directly to the Brain Captioning task by feeding brain signals into a large language model (LLM) instead of images. Our approach achieves state-of-the-art performance across ten evaluation metrics, surpassing the previous best method by an average of 6.11\% in single-subject training and 3.81\% in cross-subject training. Additionally, we have uncovered several insightful conclusions that align with existing brain research. We unveil the redundancy and synergy of brain information processing through region masking and data dimensionality reduction visualization experiments. We believe our approach paves the way for a more precise understanding of brain signals in the future. The code is available at https://github.com/NKUShaw/OT-Alignment4brain-to-image.</p>]]></description>
-  </item>
-
-  <item>
-    <title>The Reasoning Boundary Paradox: How Reinforcement Learning Constrains Language Models</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2510-02230</link>
-    <guid isPermaLink="false">arxiv:2510.02230</guid>
-    <pubDate>Thu, 02 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Phuc Minh Nguyen et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (winner-take-all) — original abstract; no AI summary.</em></p>
-<p>Reinforcement Learning with Verifiable Rewards (RLVR) has emerged as a key method for improving Large Language Models&rsquo; reasoning capabilities, yet recent evidence suggests it may paradoxically shrink the reasoning boundary rather than expand it. This paper investigates the shrinkage issue of RLVR by analyzing its learning dynamics and reveals two critical phenomena that explain this failure. First, we expose negative interference in RLVR, where learning to solve certain training problems actively reduces the likelihood of correct solutions for others, leading to the decline of Pass@k performance, or the probability of generating a correct solution within k attempts. Second, we uncover the winner-take-all phenomenon: RLVR disproportionately reinforces problems with high likelihood, correct solutions, under the base model, while suppressing other initially low-likelihood ones. Through extensive theoretical and empirical analysis on multiple mathematical reasoning benchmarks, we show that this effect arises from the inherent on-policy sampling in standard RL objectives, causing the model to converge toward narrow solution strategies. Based on these insights, we propose a simple yet effective data curation algorithm that focuses RLVR learning on low-likelihood problems, achieving notable improvement in Pass@k performance. Our code is available at https://github.com/mail-research/SELF-llm-interference.</p>]]></description>
-  </item>
-
-  <item>
-    <title>ReSWD: ReSTIR'd, not shaken. Combining Reservoir Sampling and Sliced Wasserstein Distance for Variance Reduction</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2510-01061</link>
-    <guid isPermaLink="false">arxiv:2510.01061</guid>
-    <pubDate>Wed, 01 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mark Boss et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>Distribution matching is central to many vision and graphics tasks, where the widely used Wasserstein distance is too costly to compute for high dimensional distributions. The Sliced Wasserstein Distance (SWD) offers a scalable alternative, yet its Monte Carlo estimator suffers from high variance, resulting in noisy gradients and slow convergence. We introduce Reservoir SWD (ReSWD), which integrates Weighted Reservoir Sampling into SWD to adaptively retain informative projection directions in optimization steps, resulting in stable gradients while remaining unbiased. Experiments on synthetic benchmarks and real-world tasks such as color correction and diffusion guidance show that ReSWD consistently outperforms standard SWD and other variance reduction baselines. Project page: https://reservoirswd.github.io/</p>]]></description>
   </item>
 
 </channel>

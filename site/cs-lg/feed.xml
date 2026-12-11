@@ -7,7 +7,27 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Module Map-Assisted Double Metric Learning for Graph Construction in Graph Neural Network-Based Particle Tracking</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-15804</link>
+    <guid isPermaLink="false">arxiv:2612.15804</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Chikara Oe et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Large Hadron Collider, collider) — original abstract; no AI summary.</em></p>
+<p>Graph neural network-based pipelines have emerged as a prominent approach for particle tracking at the High-Luminosity Large Hadron Collider. They typically consist of three stages: graph construction, edge classification, and graph segmentation. Two complementary approaches are used for graph construction. The Module Map approach constructs candidate edges using a lookup table of allowed module-to-module connections, followed by geometric cuts derived from simulation. It is computationally efficient because it relies on fast lookup operations and simple geometric cuts, but its edge selection can be limited by hand-crafted geometric features and criteria. In contrast, the Double Metric Learning (DML) approach uses a neural network trained on simulated data to embed detector hits into a learned latent space in which hits associated with the same particle trajectory are brought closer together. Candidate edges are constructed through nearest-neighbor search in this latent space. This trainable approach can capture the geometry of particle trajectories through learned latent representations of hits, but nearest-neighbor search is computationally expensive. We introduce a new edge-filtering method, the Latent Cut, which exploits the latent geometry learned by the DML model, and develop a Module Map-assisted Double Metric Learning approach that leverages the efficient candidate edge generation of the Module Map and filters these edges with the Latent Cut. Evaluation on tt̅ events from the ColliderML dataset shows that this approach achieves a graph construction efficiency comparable to that of the DML approach, while producing a much smaller graph and running substantially faster.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Post-hoc refinement of multi-task jet flavour tagging with auxiliary readouts</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-16455</link>
+    <guid isPermaLink="false">arxiv:2612.16455</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yuyang Lou et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (flavour tagging, jet flavour) — original abstract; no AI summary.</em></p>
+<p>Domain knowledge can inform auxiliary tasks that guide representation learning and improve main-task performance. In common shared-encoder architectures, auxiliary predictions are not directly used by the main-task head, leaving open whether a separate readout can extract additional value from them. We investigate this possibility through post-hoc refinement of a Transformer-based jet flavour tagger inspired by the ATLAS GN2 design. After freezing the upstream model, we train downstream deep neural networks using pooled jet embeddings, predicted track origins, and track pair compatibilities. Training-data allocation, reuse of upstream training data, and recovery across a grid of auxiliary-loss weights are systematically studied. Refinement yields higher mean light-jet rejection at selected working points, including gains obtained without additional unique labelled training samples. The benefits and background trade-offs depend on the readouts, training strategy, and operating points. Refinement reusing upstream training data can yield higher mean light-jet and c-jet rejection simultaneously at 70\% b-tagging efficiency. These results identify post-hoc refinement as a practical option for recovering performance from existing multitask models.</p>]]></description>
+  </item>
 
   <item>
     <title>Conditional optimal transport with mean-variance constraints</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xinyang Wen</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>Fast entropic optimal transport backends reduce the cost of each Sinkhorn update, but static batches still run at full width until the slowest problem finishes. We introduce DrainSinkhorn, a verifier-gated active-packing layer for batches of independent Sinkhorn problems. It combines candidate-axis packing, a Sinkhorn-specific one-sided screen, verifier-gated retirement under the backend&rsquo;s configured two-sided residual check, and physical compaction of all candidate-indexed state. The EOT objective, per-instance Sinkhorn map, and stopping rule are unchanged; later kernels run only on unfinished problems. We characterize the removable work exactly. If completion depths differ within a packed window, active execution removes the padding between the static batch rectangle and the observed survival curve. A quotient nonlinear Perron-Frobenius analysis gives a local explanation for these finite-tolerance depth differences: convergence depends on the full modal spectrum and proposal alignment, not only on the slowest mode. DrainSinkhorn achieves state-of-the-art execution performance on the tested heterogeneous batched-EOT workloads within matched backend families. The complete Flash-backed OT path is 4.110x faster on MetroPT-3, 3.798x faster on ImageNet-32 feature couplings, and 1.250-1.270x faster across a five-tolerance Packer19 sweep. Independent implementations reach 2.600x on ImageNet-32 with OTT-JAX, 3.174x on A2D2 LiDAR with PyKeOps, and 1.415x on large ImageNet-32 PyKeOps couplings. End-to-end speedups remain 4.074x on MetroPT-3 and 2.786x on ImageNet-32 feature-space OT flow matching, with all reported residual, consumer-output, and training-quality checks passing.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2609-03762</link>
-    <guid isPermaLink="false">arxiv:2609.03762</guid>
-    <pubDate>Thu, 03 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">A. Afham</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>The computation of the Bures-Wasserstein (BW) barycenter of an ensemble of positive definite matrices arises throughout machine learning, optimal transport, and quantum information. Riemannian gradient descent (RGD) at unit step size &ndash; the fixed-point iteration used in practice &ndash; converges rapidly, yet existing analyses present a dichotomy: unit-step guarantees carry worst-case exponential dependence on the dimension, while dimension-independent guarantees require small step sizes that forfeit the empirical speed. We resolve this dichotomy, not by improving the guarantees for unit-step RGD, but by proposing a Projected RGD algorithm that achieves dimension-independent linear convergence at unit step size. The achieved rate, (1 - κ⁻³/2), where κ is the condition number of the ensemble, also polynomially improves on the best small-step guarantee (κ³/2 versus κ⁵/2 iteration complexity). The crux is a novel Projection Lemma: clipping the eigenvalues of a positive matrix to an interval [α, β] is the closed-form, non-expansive (1-Lipschitz) BW-metric projection onto the set {S : αI ≤S ≤βI} &ndash; a statement which, unlike its known one-sided counterpart, does not follow from convexity. The projection is moreover free: it reuses an eigendecomposition the next iteration must perform in any case, so the projected and unprojected iterations cost the same per step. The same analysis covers the invariant matrix projection problem of Brahmachari et al. (2025), whose fixed-point algorithm we identify as unit-step RGD on a totally geodesic submanifold, thereby extending the dimension-independent guarantee to that setting verbatim.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Double-Bounded Nonlinear Optimal Transport for Size Constrained Min Cut Clusterin</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2501-18143</link>
-    <guid isPermaLink="false">arxiv:2501.18143</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Fangyuan Xie et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>Min cut is an important graph partitioning method. However, current solutions to the min cut problem suffer from slow speeds, difficulty in solving, and often converge to simple solutions. To address these issues, we relax the min cut problem into a double-bounded constraint and, for the first time, treat the min cut problem as a double-bounded nonlinear optimal transport problem. Additionally, we develop a method for solving double bounded nonlinear optimal transport based on the Frank-Wolfe method (abbreviated as DNF). We prove that for convex problems satisfying Lipschitz smoothness, the DNF method can achieve a convergence rate of <span class="arithmatex">\(\mathcal{O}(\frac{1}{t})\)</span>. We apply DNF to size-constrained min-cut clustering and evaluate it on eight benchmark datasets. DNF achieves competitive clustering performance and matches or outperforms the compared baselines on several datasets and metrics.</p>]]></description>
   </item>
 
 </channel>

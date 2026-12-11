@@ -7,7 +7,17 @@
   <description>Instrumentation and detectors</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>From experiment-native collider data to tokens: an experiment-agnostic pipeline for event-level tokenization at the LHC</title>
+    <link>https://leblanc-lab.github.io/thexsection/physics-ins-det/2026.html#a2612-16900</link>
+    <guid isPermaLink="false">arxiv:2612.16900</guid>
+    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Merve Nazlim Agaras et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (LHC, Large Hadron Collider, collider, Michael Kagan) — original abstract; no AI summary.</em></p>
+<p>Foundation models built on discrete tokens require collider data in the form of token sequences, yet existing tokenization studies have focused mostly on the constituents of individual jets. A collision event, by contrast, contains several types of objects, each described by its own set of features. We describe an end-to-end, experiment-agnostic pipeline that converts Large Hadron Collider (LHC) data from experiment-native formats into tokenized datasets, built around a two-layer schema that separates quantities defined identically across experiments from experiment-specific ones. Each object is encoded by its type-specific residual vector-quantized variational autoencoder (RVQ-VAE) into four discrete codes, which together occupy one position in the event sequence. We demonstrate the pipeline on ATLAS and CMS Open Data. An event transformer pre-trained on approximately 200~million ATLAS collision events and fine-tuned to separate H →ZZ^* →4ℓ signal from continuum ZZ^* background in simulation reaches an AUC of 0.980, compared with 0.863 when trained from scratch and 0.992 for a continuous-input reference. In CMS simulation, with CMS-specific tokenizers, initializing from the ATLAS encoder raises the AUC from 0.889 to 0.905, compared with 0.915 for a continuous-feature MLP. These results indicate that the tokenized event representation supports pre-training and encoder transfer between experiments, a first step toward cross-experiment foundation models in collider physics.</p>]]></description>
+  </item>
 
   <item>
     <title>Separating model error from measurement error in storage-ring diagnostics before the machine is built</title>
@@ -1990,16 +2000,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jiajin Ge et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (LHC, Large Hadron Collider, collider) — original abstract; no AI summary.</em></p>
 <p>The Large Hadron Collider (LHC) started the Run 3 operation in 2022, and the peak instantaneous luminosity in Run 3 may reach 3 x 10^34 cm-2s-1. The ATLAS Monitored Drift Tube (MDT) chambers are the main component of the precision tracking system in the ATLAS muon spectrometer. It is important to understand any potential issues with the MDT Front-End (FE) readout electronics for an expected level-1 (L1) trigger rate of 100 kHz and a complex deadtime of over 5% for Run 3 operations. We use raw data collected in 2022 to emulate the expected hit rates in MDT chambers and perform a realistic simulation on the ATLAS Muon TDC (Time-to-Digital Converter) (AMT) chip with the current configuration. We study the AMT chip performances by analyzing the trigger/L1/readout buffer occupancies and hit loss fractions under different luminosities with L1 rate of 100 kHz by using the Modelsim software. The hit loss fraction of the hottest MDT chamber (BIL3C05) is lower than 5% due to FE readout, even at a luminosity of 5.01 x 10^34 cm-2s-1 with a deadtime of 5% and a L1 rate of 100 kHz, indicating that AMT can operate under Run 3 conditions without problems. The MDT trigger and readout electronics will be replaced for triggerless readout during High-Luminosity LHC (HL-LHC) runs. We also simulate the AMT behavior in the triggerless mode up to 7.44 x 10^34 cm-2s-1 and propose possible AMT configurations in case some FE electronics could not be replaced during the long shutdown 3 (LS3).</p>]]></description>
-  </item>
-
-  <item>
-    <title>Proton Energy Dependence of Radiation Induced Low Gain Avalanche Detector Degradation</title>
-    <link>https://leblanc-lab.github.io/thexsection/physics-ins-det/2026.html#a2602-01800</link>
-    <guid isPermaLink="false">arxiv:2602.01800</guid>
-    <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Veronika Kraus et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (LHC) — original abstract; no AI summary.</em></p>
-<p>Low Gain Avalanche Detectors (LGADs) are key components for precise timing measurements in high-energy physics experiments, including the High Luminosity upgrades of the current LHC detectors. Their performance is, however, limited by radiation induced degradation of the gain layer, primarily driven by acceptor removal. This study presents a systematic comparison of how the degradation evolves with different incident proton energies, using LGADs from Hamamatsu Photonics (HPK) and The Institute of Microelectronics of Barcelona (IMB-CNM) irradiated with 18 MeV, 24 MeV, 400 MeV and 23 GeV protons and fluences up to 2.5x10^15 p/cm2. Electrical characterization is used to extract the acceptor removal coefficients for different proton energies, whereas IR TCT measurements offer complementary insight into the gain evolution in LGADs after irradiation. Across all devices, lower energy protons induce stronger gain layer degradation, confirming expectations. However, 400 MeV protons consistently appear less damaging than both lower and higher energy protons, an unexpected deviation from a monotonic energy trend. Conversion of proton fluences to 1 MeV neutron-equivalent fluences reduces but does not eliminate these differences, indicating that the standard Non-Ionizing Energy Loss (NIEL) scaling does not fully account for the underlying defect formation mechanisms at different energies and requires revision when considering irradiation fields that contain a broader spectrum of particle types and energies.</p>]]></description>
   </item>
 
 </channel>
