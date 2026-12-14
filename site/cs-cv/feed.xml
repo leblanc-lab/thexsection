@@ -7,7 +7,27 @@
   <description>Computer vision and pattern recognition</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-18458</link>
+    <guid isPermaLink="false">arxiv:2612.18458</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yinghao Li et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>3D world generation aims to create coherent, explorable 3D environments from sparse high-level inputs such as text prompts or spatial layouts, supporting applications including immersive content creation, virtual reality, and autonomous driving simulation. Recent works have scaled pretrained 3D asset generators to worlds by composing local assets or coordinating overlapping windows, reducing reliance on scene-level training data. However, multi-prompt spatial control remains challenging because existing fusion strategies do not explicitly model feature correspondences between prompts: they either assume that matching sequence positions imply semantic correspondence or blend independently computed predictions. Local decoding of overlapping regions can also cause inconsistent Gaussian parameters and boundary artifacts. To address these limitations, we propose AnchorWorld, a training-free framework for spatially controllable 3D world generation from sparse text anchors, integrating three key components: 1) Spatial token transport: We represent contextual tokens as empirical distributions and compute spatially weighted Wasserstein barycenters to establish feature-level correspondences between prompts. 2) Stage-specific world generation: We use transported conditions for sparse-structure generation and prediction blending for structured-latent generation, while overlapping windows update a shared world state. An optional module composes sketch-guided structures between the two stages. 3) Coordinated Gaussian decoding: We align local outputs by world voxel and Gaussian slot, pool raw predictions before nonlinear conversion, and redistribute opacity among overlapping copies. Experiments on diverse multi-anchor scenes demonstrate faithful regional control, coherent semantic transitions, and consistent decoding across overlapping regions.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-18876</link>
+    <guid isPermaLink="false">arxiv:2612.18876</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xin Tian et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Multiple Instance Learning (MIL) is the standard framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, many MIL aggregators compress heterogeneous tissue regions through shared or globally parameterised pathways, limiting their ability to separate distinct diagnostic evidence within a slide. Mixture-of-Experts (MoE) models offer a natural way to specialise across heterogeneous regions, but conventional softmax routing can lead to imbalanced expert use and spatially fragmented assignments. We propose ROAM (Region-graph OptimAl-transport Mixture-of-experts), a spatially aware MoE-MIL aggregator that routes region tokens to attention-pooling experts through capacity-constrained entropic optimal transport. ROAM first compresses dense patch bags into local region tokens, so routing is performed over tissue neighbourhoods rather than isolated patches. It then uses Sinkhorn optimal transport with explicit expert-capacity marginals to assign region mass to experts and reduce reliance on a few dominant ones. Graph regularisation is applied during the Sinkhorn iterations to reduce fragmented assignments among neighbouring regions. Across four WSI benchmarks, 17 baselines, and two frozen pathology foundation-model encoders, ROAM ranks best or tied-best in 7 of 10 encoder-task settings. Interpretability analysis suggests that ROAM experts develop routing preferences for tumour, stroma, and normal tissue without tissue-level supervision. The code is available at https://github.com/xintian-99/ROAM.</p>]]></description>
+  </item>
 
   <item>
     <title>The Right Candidate, the Wrong Decision: Evidence-Calibrated Grounding</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Chengde Lin et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>Image hiding is often referred to as steganography, which aims to hide a secret image in a cover image of the same resolution. Many steganography models are based on genera-tive adversarial networks (GANs) and variational autoencoders (VAEs). However, most existing models suffer from mode collapse. Mode collapse will lead to an information imbalance between the cover and secret images in the stego image and further affect the subsequent extraction. To address these challenges, this paper proposes StegOT, an autoencoder-based steganography model incorporating optimal transport theory. We designed the multiple channel optimal transport (MCOT) module to transform the feature distribution, which exhibits multiple peaks, into a single peak to achieve the trade-off of information. Experiments demonstrate that we not only achieve a trade-off between the cover and secret images but also enhance the quality of both the stego and recovery images. The source code will be released on https://github.com/Rss1124/StegOT.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Dual-granularity Sinkhorn Distillation for Enhanced Learning from Long-tailed Noisy Data</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2510-08179</link>
-    <guid isPermaLink="false">arxiv:2510.08179</guid>
-    <pubDate>Thu, 09 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Feng Hong et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: sinkhorn) — original abstract; no AI summary.</em></p>
-<p>Real-world datasets for deep learning frequently suffer from the co-occurring challenges of class imbalance and label noise, hindering model performance. While methods exist for each issue, effectively combining them is non-trivial, as distinguishing genuine tail samples from noisy data proves difficult, often leading to conflicting optimization strategies. This paper presents a novel perspective: instead of primarily developing new complex techniques from scratch, we explore synergistically leveraging well-established, individually &lsquo;weak&rsquo; auxiliary models - specialized for tackling either class imbalance or label noise but not both. This view is motivated by the insight that class imbalance (a distributional-level concern) and label noise (a sample-level concern) operate at different granularities, suggesting that robustness mechanisms for each can in principle offer complementary strengths without conflict. We propose Dual-granularity Sinkhorn Distillation (D-SINK), a novel framework that enhances dual robustness by distilling and integrating complementary insights from such &lsquo;weak&rsquo;, single-purpose auxiliary models. Specifically, D-SINK uses an optimal transport-optimized surrogate label allocation to align the target model&rsquo;s sample-level predictions with a noise-robust auxiliary and its class distributions with an imbalance-robust one. Extensive experiments on benchmark datasets demonstrate that D-SINK significantly improves robustness and achieves strong empirical performance in learning from long-tailed noisy data.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Optimal Transport for Brain-Image Alignment: Unveiling Redundancy and Synergy in Neural Information Processing</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2503-10663</link>
-    <guid isPermaLink="false">arxiv:2503.10663</guid>
-    <pubDate>Mon, 06 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yang Xiao et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>The design of artificial neural networks (ANNs) is inspired by the structure of the human brain, and in turn, ANNs offer a potential means to interpret and understand brain signals. Existing methods primarily align brain signals with stimulus signals using Mean Squared Error (MSE), which focuses only on local point-wise alignment and ignores global matching, leading to coarse interpretations and inaccuracies in brain signal decoding. In this paper, we address these issues through optimal transport (OT) and theoretically demonstrate why OT provides a more effective alignment strategy than MSE. Specifically, we construct a transport plan between brain voxel embeddings and image embeddings, enabling more precise matching. By controlling the amount of transport, we mitigate the influence of redundant information. We apply our alignment model directly to the Brain Captioning task by feeding brain signals into a large language model (LLM) instead of images. Our approach achieves state-of-the-art performance across ten evaluation metrics, surpassing the previous best method by an average of 6.11\% in single-subject training and 3.81\% in cross-subject training. Additionally, we have uncovered several insightful conclusions that align with existing brain research. We unveil the redundancy and synergy of brain information processing through region masking and data dimensionality reduction visualization experiments. We believe our approach paves the way for a more precise understanding of brain signals in the future. The code is available at https://github.com/NKUShaw/OT-Alignment4brain-to-image.</p>]]></description>
   </item>
 
 </channel>

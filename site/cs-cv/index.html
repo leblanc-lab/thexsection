@@ -36,17 +36,50 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">717 papers</span>
-  <span class="count">618 days</span>
+  <span class="count">719 papers</span>
+  <span class="count">619 days</span>
   <span class="count">since 2010</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 <nav class="years" aria-label="By year">
-  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">162</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
+  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">164</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
 </nav>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    Monday, December 14, 2026
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-18458">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.18458" target="_blank" rel="noopener">arXiv:2612.18458</a>
+      
+      <a class="permalink" href="#a2612-18458" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">AnchorWorld: Spatially Controllable 3D World Generation via Optimal Transport</h3>
+    <p class="byline">Yinghao Li et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>3D world generation aims to create coherent, explorable 3D environments from sparse high-level inputs such as text prompts or spatial layouts, supporting applications including immersive content creation, virtual reality, and autonomous driving simulation. Recent works have scaled pretrained 3D asset generators to worlds by composing local assets or coordinating overlapping windows, reducing reliance on scene-level training data. However, multi-prompt spatial control remains challenging because existing fusion strategies do not explicitly model feature correspondences between prompts: they either assume that matching sequence positions imply semantic correspondence or blend independently computed predictions. Local decoding of overlapping regions can also cause inconsistent Gaussian parameters and boundary artifacts. To address these limitations, we propose AnchorWorld, a training-free framework for spatially controllable 3D world generation from sparse text anchors, integrating three key components: 1) Spatial token transport: We represent contextual tokens as empirical distributions and compute spatially weighted Wasserstein barycenters to establish feature-level correspondences between prompts. 2) Stage-specific world generation: We use transported conditions for sparse-structure generation and prediction blending for structured-latent generation, while overlapping windows update a shared world state. An optional module composes sketch-guided structures between the two stages. 3) Coordinated Gaussian decoding: We align local outputs by world voxel and Gaussian slot, pool raw predictions before nonlinear conversion, and redistribute opacity among overlapping copies. Experiments on diverse multi-anchor scenes demonstrate faithful regional control, coherent semantic transitions, and consistent decoding across overlapping regions.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-18876">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.18876" target="_blank" rel="noopener">arXiv:2612.18876</a>
+      
+      <a class="permalink" href="#a2612-18876" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Region-Graph Optimal Transport Routing for Mixture-of-Experts Whole-Slide Image Classification</h3>
+    <p class="byline">Xin Tian et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Multiple Instance Learning (MIL) is the standard framework for gigapixel whole-slide image (WSI) classification in computational pathology. However, many MIL aggregators compress heterogeneous tissue regions through shared or globally parameterised pathways, limiting their ability to separate distinct diagnostic evidence within a slide. Mixture-of-Experts (MoE) models offer a natural way to specialise across heterogeneous regions, but conventional softmax routing can lead to imbalanced expert use and spatially fragmented assignments. We propose ROAM (Region-graph OptimAl-transport Mixture-of-experts), a spatially aware MoE-MIL aggregator that routes region tokens to attention-pooling experts through capacity-constrained entropic optimal transport. ROAM first compresses dense patch bags into local region tokens, so routing is performed over tissue neighbourhoods rather than isolated patches. It then uses Sinkhorn optimal transport with explicit expert-capacity marginals to assign region mass to experts and reduce reliance on a few dominant ones. Graph regularisation is applied during the Sinkhorn iterations to reduce fragmented assignments among neighbouring regions. Across four WSI benchmarks, 17 baselines, and two frozen pathology foundation-model encoders, ROAM ranks best or tied-best in 7 of 10 encoder-task settings. Interpretability analysis suggests that ROAM experts develop routing preferences for tumour, stroma, and normal tissue without tissue-level supervision. The code is available at https://github.com/xintian-99/ROAM.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -3104,7 +3137,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-14 07:35 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-14 07:51 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
