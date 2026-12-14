@@ -36,13 +36,88 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">333 papers</span>
-  <span class="count">110 days</span>
+  <span class="count">336 papers</span>
+  <span class="count">111 days</span>
   <span class="count">since 2026</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    <a href="../digest/2026-12-14.html">Monday, December 14, 2026</a>
+    
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-18488">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.18488" target="_blank" rel="noopener">arXiv:2612.18488</a>
+      
+      <a class="permalink" href="#a2612-18488" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Global fit analysis of neutrino oscillations in the JUNO era</h3>
+    <p class="byline">M. Beccaria et al.</p>
+    <div class="paper-body"><p>The global fit through December 2026 gives Δχ²_MO = 14.1 for normal ordering, a nominal 3.8σ, up from 2.5σ in the group&rsquo;s previous fit. The build-up answers the digest&rsquo;s question directly:</p>
+<ul>
+<li>SK alone gives 5.3, and SK+DeepCore gives 4.6.</li>
+<li>LBL alone <em>prefers</em> inverted ordering (−2.9), because T2K and NOvA disagree on δ under NO.</li>
+<li>LBL+SBL gives only 1.3.</li>
+<li>Adding atmospheric data raises this to 7.7.</li>
+<li>Adding JUNO gives 14.1.</li>
+</ul>
+<p>So roughly 6.4 units of Δχ² arrive with JUNO, and they come entirely through |Δm²₃₁| consistency. Under IO, the LBL and SBL regions fail to overlap even at 1σ, and JUNO+SBL is in clear tension with LBL+SBL+ATM. Under NO, all three agree.</p>
+<p>JUNO also now dominates the solar sector, with Δm²₂₁ = (7.42 ± 0.07)×10⁻⁵ eV². Relative 1σ errors on Δm²₂₁, sin²θ₁₂, sin²θ₁₃ and |Δm²₃₁| drop to 0.9%, 1%, 1.2% and 0.6% (NO). The solar–reactor Δm²₂₁ tension falls from ~2σ to ~1σ. For NO, δ = 1.08π, with δ = 0 disfavoured at 3.2σ. For IO, δ = 1.54π, and CP conservation is disfavoured at 4.3σ.</p>
+<p>Caveats:
+- <strong>Collaboration inputs:</strong> SK and DeepCore enter as collaboration-supplied χ² tables, not reproduced analyses.
+- <strong>Simplified accelerator modelling:</strong> T2K and NOvA are GLoBES emulations with efficiencies tuned to collaboration spectra, and T2K&rsquo;s CC1π samples are omitted.
+- <strong>JUNO alone is ambiguous:</strong> JUNO by itself has multiple |Δm²₃₁| minima, which are removed only by pairing it with SBL.
+- <strong>Uncertain headline:</strong> the result rests on agreement of a parameter measured via different effective splittings, while the LBL sector still pulls the other way.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-17778">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.17778" target="_blank" rel="noopener">arXiv:2612.17778</a>
+      
+      <a class="permalink" href="#a2612-17778" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">A binned likelihood for stochastic models with imbalanced Monte Carlo samples</h3>
+    <p class="byline">Carlos A. Arg\"uelles et al.</p>
+    <div class="paper-body"><p>Marginalization-based MC-statistics likelihoods (L_Eff, L_Mean, Glüsenkamp&rsquo;s per-component L_G2) carry a per-bin, data-independent Occam factor (1+σ²/μ)^(−1/2) relative to the Barlow–Beeston profile. Along a data-degenerate direction, this factor pushes the fit toward the better-simulated component.</p>
+<p>In the authors&rsquo; own 2019 benchmark with background normalization floated, L_Eff overestimates the signal by 19% at an even MC split and by 103% at a 90/10 split. The bias went unnoticed originally because, with background fixed, the a = 1 pseudo-count happened to offset it (−2.6%). Fitting components separately does not help: L_G2 reaches +47% in the two-component toy.</p>
+<p>The fix, L_MS, uses a joint-model Jeffreys prior. It needs the same per-bin Σw and Σw², costs one extra logarithm, and is proportional to Barlow–Beeston for a single equal-weight sample. Results:
+- <strong>Expected inputs:</strong> within 0.5% of truth for f_s ≤ 0.9, and within 0.4% across the two-component plane.
+- <strong>Coverage with sparse background MC:</strong> L_Eff covers in only 29% of pseudo-experiments at nominal 68.3%, while L_MS and BB are within a few points.</p>
+<p>Caveats:
+- <strong>Residual bias:</strong> in ensembles L_MS retains a 3.2 ± 0.7% bias versus −0.6 ± 0.6% for BB.
+- <strong>Approximations:</strong> the tilt is removed only at leading order on μ = k, and the result is approximate for shape-changing parameters.
+- <strong>Unfixed common bias:</strong> a ~+95% bias common to all likelihoods at N_MC = 10⁴ (sparse templates, free peak) is untouched.</p>
+<p>L_Eff ships in GollumFit and MaCh3 and underlies many IceCube, MicroBooNE and T2K results, so this belongs in the inference-plumbing audit theme.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-18856">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.18856" target="_blank" rel="noopener">arXiv:2612.18856</a>
+      
+      <a class="permalink" href="#a2612-18856" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Toward Closing the Turner Window and the Cosmological Triangle with Reactor Axions</h3>
+    <p class="byline">Haotian Li et al.</p>
+    <div class="paper-body"><p>This is a purely hadronic reactor analysis, with production and detection both through C_ap and C_an. New ¹¹B* de-excitation lines (2.30–8.92 MeV, from ¹⁰B(n,γ)) are computed with BIGSTICK shell-model calculations. These lines sit above the deuteron breakup threshold, so a + d → n + p in Bugey-5&rsquo;s heavy-water single-neutron data constrains them. Reactor axions escape the core at any coupling, which sidesteps the trapping that limits SN and solar probes.</p>
+<p><strong>Bugey-5 result.</strong> For pure proton coupling, Bugey-5 closes the remaining Turner window above SNO and excludes the QCD band up to m_a ≲ 8.9 MeV, assuming no non-hadronic decays.</p>
+<p><strong>Isoscalar limit.</strong> Dissociation scales as |C_ap − C_an|² and vanishes when the couplings are equal. Here a new nonrelativistic inverse-Compton cross section (pole plus contact terms) is applied to NEON and TEXONO with Geant4 simulation. It excludes |C_aN| ≳ 0.07–0.1 GeV⁻¹ for 30 keV ≲ m_a ≲ 4.45 MeV.</p>
+<p><strong>KSVZ/DFSZ recast.</strong> Including in-flight decays, the Bugey-5 bound excludes the full cosmological triangle for KSVZ and nearly all of it for DFSZ, weakening as cos²β → 0. With the QCD mass relation imposed, it excludes 0.025–3.3 MeV (KSVZ) and 0.015–1.02 MeV (DFSZ, cos²β = 1).</p>
+<p>This complements last week&rsquo;s ²³Na results, which approach the window from the low-mass end.</p>
+<p>Caveats:
+- <strong>Coupling assumption:</strong> the headline closure assumes pure proton coupling.
+- <strong>Nuclear-model dependence:</strong> the three Hamiltonians disagree sharply on some ¹¹B branches (κ from −1.06 to −6.67 for 8920→4445). Parameters were selected by matching measured widths.
+- <strong>Old data:</strong> the bound rests on a 1999 rate comparison to the SM prediction.</p>
+<p>The title&rsquo;s &ldquo;Toward&rdquo; is apt.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -6974,7 +7049,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-13 07:43 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-14 07:35 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

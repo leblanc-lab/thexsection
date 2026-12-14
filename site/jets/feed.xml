@@ -7,7 +7,61 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Quarkonium fragmenting energy correlators</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-17840</link>
+    <guid isPermaLink="false">arxiv:2612.17840</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Marston Copeland et al.</dc:creator>
+    <description><![CDATA[<p>The authors give the first SCET+NRQCD treatment of the two-point quarkonium–radiation energy correlator in the collinear limit. In e⁺e⁻ → 𝓗+X at Q ≫ M_𝓗, the cross section factorizes into the usual inclusive hard function convolved with a quarkonium fragmenting energy correlator (FEC). They also make a technical choice: they use mass-independent, λ-homogeneous energy-flow operators (built from n̄·p via stereographic projection), so mass effects appear only in the NRQCD matching.</p>
+<p>They treat two regimes:</p>
+<ul>
+<li><strong>Region (i), Q√ẑ ≫ 2m_Q.</strong> The FEC matches onto the N=2 moments of the collinear quarkonium fragmentation functions.</li>
+<li>They keep separate UV (μ) and IR (μ_Q) scales. This gives distinct evolutions: μ runs with the N=3 timelike anomalous dimension, while μ_Q runs the coefficients and FFs down to 2m_Q, resumming logs of Q²ẑ/4m_Q².</li>
+<li>The coefficients reproduce Ref. [87] when μ=μ_Q.</li>
+<li>The UV renormalization matches what RG consistency with DGLAP requires.</li>
+<li><strong>Region (ii), Q√ẑ ~ 2m_Q.</strong> The angular dependence comes directly from the virtuality-differential Q→𝓗 color-singlet fragmentation function.</li>
+<li>This produces a dead-cone plateau for Q²z ≲ M²_𝓗, with plateau height ∝ ⟨O(³S₁^[1])⟩.</li>
+<li>Above the plateau the FEC falls as 1/ẑ², versus 1/ẑ in region (i). The authors interpret this as a double-parton-fragmentation-like mechanism.</li>
+<li>In the dead-cone limit, evolution becomes multiplicative with an N=5 anomalous dimension.</li>
+</ul>
+<p>The two regions do not match. The authors bridge them with an ad hoc weighted &ldquo;smooth FEC,&rdquo; with C_𝓗 = M_𝓗/√(α_s C_F/2π) ≈ 13 GeV (J/ψ) and ≈ 50 GeV (Υ). In their analysis, the large-Q²z tail is sensitive to ⟨O(³S₁^[8])⟩ through gluon mixing.</p>
+<p>Caveats:
+- The analysis is LL only.
+- LDME uncertainties are excluded.
+- Light-quark fragmentation is dropped (v⁴-suppressed), and region-(ii) gluon fragmentation is a pure contact term that does not contribute.
+- The regime Q√ẑ ≪ 2m_Q (non-perturbative, soft transitions) is deferred.
+- PYTHIA validation (NRQCD shower, J/ψ at M_Z, Υ at 1 TeV) agrees only after forcing identical LDMEs and a hand-chosen α_s scale, and the plateau has poor statistics.</p>
+<p>Despite these limits, this is a genuine new handle on heavy-flavor dead-cone physics in energy correlators.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Boosting Top-to-charm Higgs decays with Manifold Learning</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-18268</link>
+    <guid isPermaLink="false">arxiv:2612.18268</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Amandip De et al.</dc:creator>
+    <description><![CDATA[<p>This is a substructure application, not a methods advance. The paper targets boosted t→cH(bb̄) with R=1.0 jets (p_T&gt;400 GeV, m∈[140,200] GeV) and R=0.3 subjets (b/c tagging at 70%/40% efficiency).</p>
+<p>The feature set has 33 inputs: N-subjettiness, ECFs/C2/R2, b- and c-subjet kinematics, and in-jet displaced-track and secondary-vertex quantities (IP significance, θ_2D, α_max, N_SV, ΣM_SV). It is reduced to 25 by correlation pruning and mutual-information ranking.</p>
+<p>Method and results:
+- The reduced features are embedded in 2D with t-SNE and UMAP.
+- A LightGBM classifier trained on the 2D coordinates alone reaches AUC 0.90 (t-SNE) and 0.94 (UMAP).
+- K-means clustering (K=7, ARI≈0.98) on the embedding motivates three signal regions.
+- The best region, SR-III (b+c subjets plus SV and track requirements), gives 4.18σ at BR=0.05% with δ_B=10% at 3 ab⁻¹. Its 2σ reach is BR≈2.0×10⁻⁴.
+- The embedding geometry is driven mainly by N_b, m_bb, and the SV observables. ECF-type variables play a minor role, which the authors concede.</p>
+<p>Caveats:
+- <strong>Labels leak into the &ldquo;unsupervised&rdquo; pipeline.</strong> Feature selection uses mutual information with the class label.
+- <strong>Headline and body disagree.</strong> The abstract claims ~0.01% exclusion, but the body&rsquo;s best 2σ reach is ~0.02%.
+- <strong>Internal inconsistencies:</strong>
+  - SR-I cuts differ between the text and Table 4.
+  - The text says SR-II and SR-III are δ_B-insensitive, but the table shows SR-II is the sensitive one.
+  - The QCD cross section in Table 1 (4×10⁻⁶ fb) is implausible.
+  - The simulation is at 13 TeV with LO generation and Delphes.
+- QCD multijet is absent from the final background yields.</p>
+<p>The two papers today share only the &ldquo;energy correlation&rdquo; label. Copeland et al. advance energy-correlator theory, whereas here ECFs are just inputs to a tagger.</p>]]></description>
+  </item>
 
   <item>
     <title>Jet Charge Classifiers</title>
@@ -3880,26 +3934,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ivan Vitev</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (energy correlators) — abstract only, not yet read for a briefing.</em></p>
 <p>Recent results from the LHC on oxygen-oxygen (O-O) and neon-neon (Ne-Ne) collisions open a new window for investigating the interplay of cold nuclear matter (CNM) and quark-gluon plasma (QGP) effects in small collision systems. Building upon recent theoretical work on particle production dynamics in heavy-ion reactions, we present an updated study of light and heavy hadron modification relative to the proton-proton baseline in these systems for selected centralities. Our analysis combines perturbative QCD and hydrodynamic simulations to quantify initial-state effect, collisional energy loss, and medium-induced radiative corrections. We give theoretical predictions at both midrapidity and forward rapidity that can be confronted with ALICE, ATLAS, CMS, and LHCb measurements. Through comparison to the available data, we discuss the relative importance of CNM and QGP effects in O-O and Ne-Ne systems and the role of the heavy quark mass. Our analysis aims to clarify the onset of collective and deconfined behavior in small systems and to provide new insights into the transport properties of matter. We further argue that investigation of other observable such as energy correlators and quarkonia can lead to a more complete picture of QGP formation in these collisions.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Disentangling Dark Gauge Symmetries with Deep Learning on the Lund Jet Plane</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-25513</link>
-    <guid isPermaLink="false">arxiv:2606.25513</guid>
-    <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jinmian Li et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (Lund jet plane) — abstract only, not yet read for a briefing.</em></p>
-<p>While dark sectors with new confining gauge symmetries are compelling candidates for resolving the dark matter mystery, discerning the underlying dark gauge group structure remains a significant phenomenological challenge. In this work, we systematically investigate the distinct radiation patterns of dark quarks and gluons by developing a novel Monte Carlo parton shower simulation framework applicable to arbitrary gauge groups. To handle generalized color topologies and the momentum recoil scheme, our algorithm constructs color dipoles using a group-theoretic tagging procedure. Furthermore, our simulation framework employs an exact three-body phase-space parameterization by analytically solving the cubic kinematic equation for each branching. This enables capturing full mass effects for both dark quarks and dark gluons, naturally yielding precise boundaries including mass-induced gaps and dead-cone thresholds. To decode these complex emission topologies, we utilize the Lund Jet Plane representation alongside a dedicated Neural Sorter Mamba Network. We demonstrate that our framework can successfully disentangle the perturbative footprints of different gauge symmetries. Finally, we show that our discrimination power remains robust against the unknown non-perturbative details of dark hadronization by maintaining high classification efficiencies even under stringent infrared k_T cutoffs, and we explicitly quantify the impact of massive dark gauge bosons on the classification sensitivity.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Application of Deep Learning to Jet Charge Discrimination</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2606-24637</link>
-    <guid isPermaLink="false">arxiv:2606.24637</guid>
-    <pubDate>Tue, 23 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Meisam Ghasemi Bostanabad et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet charge, quark jet, quark jets) — abstract only, not yet read for a briefing.</em></p>
-<p>The Large Hadron Collider (LHC) produces an enormous volume of data in which the identification and characterization of hadronic jets is a central challenge. Determining the electric charge of the parton initiating a light-quark jet; a task known as jet-charge discrimination; is highly valuable for both precision tests of the Standard Model (SM) and searches for physics beyond it. In this work, we benchmark a range of classical and quantum machine-learning models for the task of distinguishing up-quark from anti-up-quark jets in a controlled QCD environment. Among the approaches tested, a Graph Neural Network achieved the best performance, with an AUC of 0.883. Jet-charge tagging of this kind has broad phenomenological applications, from improving measurements of charge asymmetries to enhancing sensitivity in searches for new particles from beyond the SM where quark versus antiquark discrimination is essential. Our study provides a methodological foundation for deploying modern machine-learning techniques in jet-charge analyses at the LHC experiments.</p>]]></description>
   </item>
 
 </channel>

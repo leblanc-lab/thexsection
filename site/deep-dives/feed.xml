@@ -7,7 +7,66 @@
   <description>The standout papers, read in full</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Global fit analysis of neutrino oscillations in the JUNO era</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-18488</link>
+    <guid isPermaLink="false">arxiv:2612.18488</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">M. Beccaria et al.</dc:creator>
+    <description><![CDATA[<p>The global fit through December 2026 gives Δχ²_MO = 14.1 for normal ordering, a nominal 3.8σ, up from 2.5σ in the group&rsquo;s previous fit. The build-up answers the digest&rsquo;s question directly:</p>
+<ul>
+<li>SK alone gives 5.3, and SK+DeepCore gives 4.6.</li>
+<li>LBL alone <em>prefers</em> inverted ordering (−2.9), because T2K and NOvA disagree on δ under NO.</li>
+<li>LBL+SBL gives only 1.3.</li>
+<li>Adding atmospheric data raises this to 7.7.</li>
+<li>Adding JUNO gives 14.1.</li>
+</ul>
+<p>So roughly 6.4 units of Δχ² arrive with JUNO, and they come entirely through |Δm²₃₁| consistency. Under IO, the LBL and SBL regions fail to overlap even at 1σ, and JUNO+SBL is in clear tension with LBL+SBL+ATM. Under NO, all three agree.</p>
+<p>JUNO also now dominates the solar sector, with Δm²₂₁ = (7.42 ± 0.07)×10⁻⁵ eV². Relative 1σ errors on Δm²₂₁, sin²θ₁₂, sin²θ₁₃ and |Δm²₃₁| drop to 0.9%, 1%, 1.2% and 0.6% (NO). The solar–reactor Δm²₂₁ tension falls from ~2σ to ~1σ. For NO, δ = 1.08π, with δ = 0 disfavoured at 3.2σ. For IO, δ = 1.54π, and CP conservation is disfavoured at 4.3σ.</p>
+<p>Caveats:
+- <strong>Collaboration inputs:</strong> SK and DeepCore enter as collaboration-supplied χ² tables, not reproduced analyses.
+- <strong>Simplified accelerator modelling:</strong> T2K and NOvA are GLoBES emulations with efficiencies tuned to collaboration spectra, and T2K&rsquo;s CC1π samples are omitted.
+- <strong>JUNO alone is ambiguous:</strong> JUNO by itself has multiple |Δm²₃₁| minima, which are removed only by pairing it with SBL.
+- <strong>Uncertain headline:</strong> the result rests on agreement of a parameter measured via different effective splittings, while the LBL sector still pulls the other way.</p>]]></description>
+  </item>
+
+  <item>
+    <title>A binned likelihood for stochastic models with imbalanced Monte Carlo samples</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-17778</link>
+    <guid isPermaLink="false">arxiv:2612.17778</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Carlos A. Arg\"uelles et al.</dc:creator>
+    <description><![CDATA[<p>Marginalization-based MC-statistics likelihoods (L_Eff, L_Mean, Glüsenkamp&rsquo;s per-component L_G2) carry a per-bin, data-independent Occam factor (1+σ²/μ)^(−1/2) relative to the Barlow–Beeston profile. Along a data-degenerate direction, this factor pushes the fit toward the better-simulated component.</p>
+<p>In the authors&rsquo; own 2019 benchmark with background normalization floated, L_Eff overestimates the signal by 19% at an even MC split and by 103% at a 90/10 split. The bias went unnoticed originally because, with background fixed, the a = 1 pseudo-count happened to offset it (−2.6%). Fitting components separately does not help: L_G2 reaches +47% in the two-component toy.</p>
+<p>The fix, L_MS, uses a joint-model Jeffreys prior. It needs the same per-bin Σw and Σw², costs one extra logarithm, and is proportional to Barlow–Beeston for a single equal-weight sample. Results:
+- <strong>Expected inputs:</strong> within 0.5% of truth for f_s ≤ 0.9, and within 0.4% across the two-component plane.
+- <strong>Coverage with sparse background MC:</strong> L_Eff covers in only 29% of pseudo-experiments at nominal 68.3%, while L_MS and BB are within a few points.</p>
+<p>Caveats:
+- <strong>Residual bias:</strong> in ensembles L_MS retains a 3.2 ± 0.7% bias versus −0.6 ± 0.6% for BB.
+- <strong>Approximations:</strong> the tilt is removed only at leading order on μ = k, and the result is approximate for shape-changing parameters.
+- <strong>Unfixed common bias:</strong> a ~+95% bias common to all likelihoods at N_MC = 10⁴ (sparse templates, free peak) is untouched.</p>
+<p>L_Eff ships in GollumFit and MaCh3 and underlies many IceCube, MicroBooNE and T2K results, so this belongs in the inference-plumbing audit theme.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Toward Closing the Turner Window and the Cosmological Triangle with Reactor Axions</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-18856</link>
+    <guid isPermaLink="false">arxiv:2612.18856</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Haotian Li et al.</dc:creator>
+    <description><![CDATA[<p>This is a purely hadronic reactor analysis, with production and detection both through C_ap and C_an. New ¹¹B* de-excitation lines (2.30–8.92 MeV, from ¹⁰B(n,γ)) are computed with BIGSTICK shell-model calculations. These lines sit above the deuteron breakup threshold, so a + d → n + p in Bugey-5&rsquo;s heavy-water single-neutron data constrains them. Reactor axions escape the core at any coupling, which sidesteps the trapping that limits SN and solar probes.</p>
+<p><strong>Bugey-5 result.</strong> For pure proton coupling, Bugey-5 closes the remaining Turner window above SNO and excludes the QCD band up to m_a ≲ 8.9 MeV, assuming no non-hadronic decays.</p>
+<p><strong>Isoscalar limit.</strong> Dissociation scales as |C_ap − C_an|² and vanishes when the couplings are equal. Here a new nonrelativistic inverse-Compton cross section (pole plus contact terms) is applied to NEON and TEXONO with Geant4 simulation. It excludes |C_aN| ≳ 0.07–0.1 GeV⁻¹ for 30 keV ≲ m_a ≲ 4.45 MeV.</p>
+<p><strong>KSVZ/DFSZ recast.</strong> Including in-flight decays, the Bugey-5 bound excludes the full cosmological triangle for KSVZ and nearly all of it for DFSZ, weakening as cos²β → 0. With the QCD mass relation imposed, it excludes 0.025–3.3 MeV (KSVZ) and 0.015–1.02 MeV (DFSZ, cos²β = 1).</p>
+<p>This complements last week&rsquo;s ²³Na results, which approach the window from the low-mass end.</p>
+<p>Caveats:
+- <strong>Coupling assumption:</strong> the headline closure assumes pure proton coupling.
+- <strong>Nuclear-model dependence:</strong> the three Hamiltonians disagree sharply on some ¹¹B branches (κ from −1.06 to −6.67 for 8920→4445). Parameters were selected by matching measured widths.
+- <strong>Old data:</strong> the bound rests on a 1999 rate comparison to the SM prediction.</p>
+<p>The title&rsquo;s &ldquo;Toward&rdquo; is apt.</p>]]></description>
+  </item>
 
   <item>
     <title>The Fermi 20 GeV Excess Does Not Trace Dark Matter Annihilation</title>
@@ -3767,36 +3826,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">LHCb collaboration et al.</dc:creator>
     <description><![CDATA[<p>LHCb exploits the interference between B_s⁰–B̅<em>s⁰ mixing and flavor-specific B_s⁰→D_s⁻π⁺ decay in the full Run 2 dataset (6 fb⁻¹, 13 TeV, 378,500 signal candidates, ~84% purity) to search for CPT violation. The large ΔΓ_s gives access to ℛe(z) — complementary to B⁰ systems, which are sensitive mainly to ℐm(z) — while the ~20× mean boost of B_s⁰ mesons in the forward acceptance amplifies any sidereal Lorentz-violating modulation. Results: ℛe(z)=0.018±0.016±0.003 and ℐm(z)=0.003±0.004±0.002, both consistent with CPT symmetry and the <strong>most precise in the B_s⁰ system</strong>. Within the SME, the Lorentz-violating four-vector reaches Δa</em>∥=(+0.62±0.71±0.32)×10⁻¹⁴ GeV, with Δa_X,Δa_Y at the same 10⁻¹⁴ GeV level.</p>
 <p>Why it matters: a quiet precision milestone superseding the earlier J/ψϕ (3 fb⁻¹) and D0 constraints, probing quark-content dependence of CPT/Lorentz coefficients through the bs̅ system. A binned sidereal-phase cross-check gives a 1.8σ preference for oscillation over the constant hypothesis — compatible with a statistical fluctuation, so no evidence for Lorentz violation. Systematics (dominated by fixed Γ_s, ΔΓ_s, and decay-time acceptance) are subdominant to the statistical uncertainties throughout.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Constraint on the Higgs boson width in the diphoton final state using signal-background interference in proton-proton collisions at √(s) = 13 TeV</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-01385</link>
-    <guid isPermaLink="false">arxiv:2609.01385</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMS Collaboration</dc:creator>
-    <description><![CDATA[<p>CMS turns the interference between gg→H→γγ and the continuum gg→γγ amplitude into a width measurement, using 138 fb⁻¹ from 2016–2018. The interference distorts the m_γγ lineshape and shifts its peak by an amount that grows with Γ_H, so fitting that shift across categories binned in diphoton p_T and BDT output constrains the width without ever leaving the on-shell region. The result is Γ_H&lt;92 MeV observed (138 expected) at 95% CL, against a SM prediction of 4.1 MeV and a previous best direct limit of 330 MeV.</p>
-<p>Why it matters: the tightest existing number, Γ_H=3.0⁺².0_-1.5 MeV, comes from comparing on-shell and off-shell H→VV rates — which assumes the couplings governing the two regimes are the same, exactly the assumption new physics would break. On-shell rates alone cannot do better on their own, because a width inflated by a factor α through undetectable decays is degenerate with rescaling every Higgs coupling by 1/α¹/4. Interference breaks that flat direction using on-shell data only, so the weaker limit is doing more model-independent work than the raw number suggests. Caveats: sensitivity still sits more than an order of magnitude above the SM value, and the dominant experimental systematics are photon energy scale and resolution — which can mimic the very peak shift being measured.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Higgsino Above the Sea of Fog</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-01504</link>
-    <guid isPermaLink="false">arxiv:2609.01504</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">JiJi Fan et al.</dc:creator>
-    <description><![CDATA[<p>Fan et al. read LZ&rsquo;s single 248±23(stat)±23(sys) keV event as inelastic higgsino scattering. Ordinary spin-independent elastic scattering cannot produce it: an event at 250 keV would have been preceded by thousands at lower recoil energy. Scattering between two nearly degenerate neutral states changes the kinematics, and the required minimum velocity — v_min≈[350√(E_R/250 keV) (m_χ+m_N)/m_χ+ 425√(250 keV/E_R) (δ/350 keV)] km/s — puts the scatterer squarely in the high-speed tail of the local halo. A 1.1 TeV thermal higgsino with δ≈350 keV works: under the Standard Halo Model the recoil spectrum starts near 170 keV, peaks around 200 keV, and integrates to 0.3 events in the 215–270 keV signal window.</p>
-<p>The theoretical payoff is that the splitting is not a free parameter — it is induced by higgsino–gaugino mixing, so δ≈350 keV pushes binos and winos to 10³–10⁴ TeV, and avoiding large logarithmic corrections to the higgsino mass drags the heavy Higgs doublet to the same scale: a heavy but <em>unsplit</em> spectrum, apart from the light higgsino. The caveats are the authors&rsquo; own and substantial. The high-velocity tail is highly uncertain; under an LMC-influenced halo with a fatter tail, δ must instead exceed 350 keV. They also note the annual modulation peaks near June 2 and the event landed on June 16, 2023 — suggestive, but this is one event.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Fermionic Dark Matter Absorption and the High-Energy Event in LUX-ZEPLIN</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-01592</link>
-    <guid isPermaLink="false">arxiv:2609.01592</guid>
-    <pubDate>Wed, 02 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yuanchao Lou et al.</dc:creator>
-    <description><![CDATA[<p>The same event by a different mechanism, and then a self-inflicted null. Lou et al. propose neutral-current absorption of a fermionic dark matter particle on a xenon nucleus: for m_χ≃247 MeV the coherent process deposits a monoenergetic 248 keV nuclear recoil, matching LZ with no appeal to the velocity tail. But the momentum transfer, q≃m_χ∼p_F^Xe≃262 MeV, resolves individual nucleons, so an incoherent single-nucleon knockout channel with a broad 200 keV–100.2 MeV spectrum comes along unavoidably. That correlated coherent–incoherent pair is the model&rsquo;s distinctive signature, and the primary knockouts are argued to fail standard LZ selection cuts, keeping the low-energy spectrum clean. One effective coupling at Λ≃11.5 TeV, σ_χN^NC≃1.07×10⁻⁴⁶ cm², accounts for the single event.</p>
-<p>Then they go looking where the incoherent channel would show. Recasting KamLAND&rsquo;s neutron-emission channel χ+¹²C→ν+n+¹¹C^* at m_χ=247.5 MeV yields 90% CL bounds of Λ_90^V≃80 TeV and Λ_90^S≃73 TeV — both far above the 11.5 TeV the LZ interpretation requires, excluding the benchmark for vector and scalar operators alike. The authors call these bounds preliminary and valid &ldquo;within the present signal and detector response treatment,&rdquo; but the gap is wide. Worth reading precisely because it builds the case and then dismantles it, and because it shows large-volume scintillators now constrain xenon-anomaly interpretations.</p>]]></description>
   </item>
 
 </channel>

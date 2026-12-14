@@ -39,6 +39,54 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Monday, December 14, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
+  </div>
+  <h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<h3 id="arxiv261217840-quarkonium-fragmenting-energy-correlators-marston-copeland-et-al"><a href="https://arxiv.org/abs/2612.17840">arXiv:2612.17840</a> — Quarkonium fragmenting energy correlators (Marston Copeland et al.)</h3>
+<p>The authors give the first SCET+NRQCD treatment of the two-point quarkonium–radiation energy correlator in the collinear limit. In e⁺e⁻ → 𝓗+X at Q ≫ M_𝓗, the cross section factorizes into the usual inclusive hard function convolved with a quarkonium fragmenting energy correlator (FEC). They also make a technical choice: they use mass-independent, λ-homogeneous energy-flow operators (built from n̄·p via stereographic projection), so mass effects appear only in the NRQCD matching.</p>
+<p>They treat two regimes:</p>
+<ul>
+<li><strong>Region (i), Q√ẑ ≫ 2m_Q.</strong> The FEC matches onto the N=2 moments of the collinear quarkonium fragmentation functions.</li>
+<li>They keep separate UV (μ) and IR (μ_Q) scales. This gives distinct evolutions: μ runs with the N=3 timelike anomalous dimension, while μ_Q runs the coefficients and FFs down to 2m_Q, resumming logs of Q²ẑ/4m_Q².</li>
+<li>The coefficients reproduce Ref. [87] when μ=μ_Q.</li>
+<li>The UV renormalization matches what RG consistency with DGLAP requires.</li>
+<li><strong>Region (ii), Q√ẑ ~ 2m_Q.</strong> The angular dependence comes directly from the virtuality-differential Q→𝓗 color-singlet fragmentation function.</li>
+<li>This produces a dead-cone plateau for Q²z ≲ M²_𝓗, with plateau height ∝ ⟨O(³S₁^[1])⟩.</li>
+<li>Above the plateau the FEC falls as 1/ẑ², versus 1/ẑ in region (i). The authors interpret this as a double-parton-fragmentation-like mechanism.</li>
+<li>In the dead-cone limit, evolution becomes multiplicative with an N=5 anomalous dimension.</li>
+</ul>
+<p>The two regions do not match. The authors bridge them with an ad hoc weighted &ldquo;smooth FEC,&rdquo; with C_𝓗 = M_𝓗/√(α_s C_F/2π) ≈ 13 GeV (J/ψ) and ≈ 50 GeV (Υ). In their analysis, the large-Q²z tail is sensitive to ⟨O(³S₁^[8])⟩ through gluon mixing.</p>
+<p>Caveats:
+- The analysis is LL only.
+- LDME uncertainties are excluded.
+- Light-quark fragmentation is dropped (v⁴-suppressed), and region-(ii) gluon fragmentation is a pure contact term that does not contribute.
+- The regime Q√ẑ ≪ 2m_Q (non-perturbative, soft transitions) is deferred.
+- PYTHIA validation (NRQCD shower, J/ψ at M_Z, Υ at 1 TeV) agrees only after forcing identical LDMEs and a hand-chosen α_s scale, and the plateau has poor statistics.</p>
+<p>Despite these limits, this is a genuine new handle on heavy-flavor dead-cone physics in energy correlators.</p>
+<h3 id="arxiv261218268-boosting-top-to-charm-higgs-decays-with-manifold-learning-amandip-de-et-al"><a href="https://arxiv.org/abs/2612.18268">arXiv:2612.18268</a> — Boosting Top-to-charm Higgs decays with Manifold Learning (Amandip De et al.)</h3>
+<p>This is a substructure application, not a methods advance. The paper targets boosted t→cH(bb̄) with R=1.0 jets (p_T&gt;400 GeV, m∈[140,200] GeV) and R=0.3 subjets (b/c tagging at 70%/40% efficiency).</p>
+<p>The feature set has 33 inputs: N-subjettiness, ECFs/C2/R2, b- and c-subjet kinematics, and in-jet displaced-track and secondary-vertex quantities (IP significance, θ_2D, α_max, N_SV, ΣM_SV). It is reduced to 25 by correlation pruning and mutual-information ranking.</p>
+<p>Method and results:
+- The reduced features are embedded in 2D with t-SNE and UMAP.
+- A LightGBM classifier trained on the 2D coordinates alone reaches AUC 0.90 (t-SNE) and 0.94 (UMAP).
+- K-means clustering (K=7, ARI≈0.98) on the embedding motivates three signal regions.
+- The best region, SR-III (b+c subjets plus SV and track requirements), gives 4.18σ at BR=0.05% with δ_B=10% at 3 ab⁻¹. Its 2σ reach is BR≈2.0×10⁻⁴.
+- The embedding geometry is driven mainly by N_b, m_bb, and the SV observables. ECF-type variables play a minor role, which the authors concede.</p>
+<p>Caveats:
+- <strong>Labels leak into the &ldquo;unsupervised&rdquo; pipeline.</strong> Feature selection uses mutual information with the class label.
+- <strong>Headline and body disagree.</strong> The abstract claims ~0.01% exclusion, but the body&rsquo;s best 2σ reach is ~0.02%.
+- <strong>Internal inconsistencies:</strong>
+  - SR-I cuts differ between the text and Table 4.
+  - The text says SR-II and SR-III are δ_B-insensitive, but the table shows SR-II is the sensitive one.
+  - The QCD cross section in Table 1 (4×10⁻⁶ fb) is implausible.
+  - The simulation is at 13 TeV with LO generation and Delphes.
+- QCD multijet is absent from the final background yields.</p>
+<p>The two papers today share only the &ldquo;energy correlation&rdquo; label. Copeland et al. advance energy-correlator theory, whereas here ECFs are just inputs to a tagger.</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Friday, December 11, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
@@ -3585,7 +3633,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-13 07:43 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-14 07:35 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
