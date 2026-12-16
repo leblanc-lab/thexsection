@@ -1,85 +1,70 @@
-# The Cross Section — Weekly synthesis, week ending 2026-12-14
+# The Cross Section — Rolling synthesis, week ending 2026-12-16
 
-Several prominent signal claims weakened this week, while more established measurements gained significance. The MARVEL Migdal "observation" lost roughly two orders of magnitude of predicted signal to an atomic-physics correction. The ~20 GeV Fermi excess held up as real, but its morphology tracks the Fermi bubbles rather than dark matter. In the other direction, H→μμ reached 4.3σ and the global neutrino fit reached a nominal 3.8σ for normal ordering. Alongside this, the field kept two kinds of groundwork moving: FCC-ee precision theory, and audits of inference machinery. The dominant mood was scrutiny of claims and of the tools used to make them.
+The week's main pattern was correction rather than discovery. Three dark-matter claims lost ground because their inputs were fixed, not because new data arrived: an atomic-physics error behind the MARVEL Migdal result, a morphology test against the Fermi 20 GeV excess, and a revised LZ efficiency curve. The neutrino-ordering headline rose to 3.8σ and was shown to be model-conditional two days later. Audits of statistical and ML tooling kept multiplying. Precision QCD/EW work for lepton colliders advanced steadily, and axion parameter space narrowed from the laboratory side.
 
 ## Running themes
 
-- **Higgs-factory precision theory: heating.** Results arrived almost daily:
-  - Top-width ceiling from SMEFT of ~6%/2% ([arXiv:2612.08210](https://arxiv.org/abs/2612.08210)).
-  - O(10⁻³) singlet shift in the b-quark weak mixing angle ([arXiv:2612.11294](https://arxiv.org/abs/2612.11294)), followed by four-loop axial singlet form factors ([arXiv:2612.16530](https://arxiv.org/abs/2612.16530)).
-  - H→bb̄ at O(αs⁴) ([arXiv:2612.09776](https://arxiv.org/abs/2612.09776)), followed by full two-loop EW counterterms and NNLO EW H→bb̄ ([arXiv:2612.16594](https://arxiv.org/abs/2612.16594)).
-  - The C-parameter went from N³LL ([arXiv:2612.11520](https://arxiv.org/abs/2612.11520)) to N⁴LL within two days ([arXiv:2612.15376](https://arxiv.org/abs/2612.15376)).
-- **Uncertainty self-audit (continuing from November): heating, now reaching tooling.**
-  - Error-on-errors in MSHT20 ([arXiv:2612.13628](https://arxiv.org/abs/2612.13628)).
-  - q/g template calibration failures ([arXiv:2612.16797](https://arxiv.org/abs/2612.16797)).
-  - KATRIN refit ([arXiv:2612.15661](https://arxiv.org/abs/2612.15661)).
-  - L_Eff bias ([arXiv:2612.17778](https://arxiv.org/abs/2612.17778)).
-  - Memorization test for jet generators ([arXiv:2612.17524](https://arxiv.org/abs/2612.17524)).
-  - Unstable Taiji Bayesian evidence ([arXiv:2612.18791](https://arxiv.org/abs/2612.18791)).
-- **Verifier-gated AI agents: steady, spreading.** In this pattern an agent proposes and deterministic code checks.
-  - CRAFTS for SU(3)_F: 4/4 trials passed with the tool, 0/40 without ([arXiv:2612.12861](https://arxiv.org/abs/2612.12861)).
-  - IRIS model-building against LZ data ([arXiv:2612.16001](https://arxiv.org/abs/2612.16001)).
-  - The HSF AI-coding training survey ([arXiv:2612.14090](https://arxiv.org/abs/2612.14090)) covers the human side.
-- **GW/phase-transition fragility list: steady, with fixes appearing.**
-  - Gauge dependence of wall velocity, with a consistent expansion that removes it ([arXiv:2612.12486](https://arxiv.org/abs/2612.12486)).
-  - PBH overclosure revived ([arXiv:2612.13695](https://arxiv.org/abs/2612.13695), [arXiv:2612.13696](https://arxiv.org/abs/2612.13696)).
-  - Lattice nucleation agrees with perturbation theory ([arXiv:2612.15173](https://arxiv.org/abs/2612.15173)).
-  - Full-GR SIGW peaks about 50% lower ([arXiv:2612.13329](https://arxiv.org/abs/2612.13329)).
-- **Axions: heating, on both projections and closures.**
-  - The required haloscope SNR rises toward ~90, cutting projected high-Q scan rates by up to ~10× ([arXiv:2612.09413](https://arxiv.org/abs/2612.09413)).
-  - Reactor ¹¹B* data close the remaining Turner window above SNO for proton coupling ([arXiv:2612.18856](https://arxiv.org/abs/2612.18856)).
-  - ICARUS atmospheric-muon ALP limits improve existing ones by more than 10× ([arXiv:2612.18656](https://arxiv.org/abs/2612.18656)).
-- **b-hadron lifetimes and charm-baryon SU(3)_F: heating.**
-  - Liu's penguin terms flip the sign of the NLO dim-7 shift ([arXiv:2612.13055](https://arxiv.org/abs/2612.13055)).
-  - Supporting inputs: N³LO matching ([arXiv:2612.11892](https://arxiv.org/abs/2612.11892)) and two-quark dim-7 matching ([arXiv:2612.17310](https://arxiv.org/abs/2612.17310)).
-  - KPW strain grows ([arXiv:2612.12761](https://arxiv.org/abs/2612.12761)); new Ξc⁰ decuplet modes from Belle II ([arXiv:2612.15006](https://arxiv.org/abs/2612.15006)).
+- **Dark-matter anomalies deflated by inputs (heating).**
+  - **MARVEL.** The 5σ Migdal claim used helium ionisation probabilities in place of hydrogen ones. The corrected prediction is 0.42 signal events against 6 observed, which undercuts the Migdal-extended sub-GeV limits as well.
+  - **Fermi 20 GeV excess.** The excess is robust, but its morphology tracks the Fermi bubbles. Resonant annihilation is excluded in 43 of 45 halo fits.
+  - **LZ230616.** A NEST re-simulation moves the event to 230 keV (68% range 216–258), down from 248 keV. Every recoil-energy interpretation since September inherits this shift. For endothermic inelastic DM, the 95% region now reaches δ≈190 keV, which eases the squeeze toward the kinematic wall.
+  - **IRIS fit.** The agent-built fit (156 GeV Dirac state, 170 keV splitting, 2.9σ) predates the shift and skips the solar-capture cross-check.
+
+- **Neutrino mass ordering (heating, volatile).**
+  - The global fit through December 2026 gives Δχ²=14.1 for normal ordering (3.8σ). That is up from 1.9σ last month, and it beats JUNO's ~3σ standalone ceiling via cross-experiment agreement on |Δm²₃₁|.
+  - In a 3+1 framework, reactors alone lose the ordering. Normal ordering survives below 2σ only with solar priors.
+  - ν–nucleus modelling remains the named dominant systematic for long-baseline experiments. The NUTMEG generator raises DUNE-like 68% coverage from 13% to 72%.
+
+- **Inference self-audit moves into tooling (steady, broadening).** This continues November's uncertainty audit.
+  - The widely used L_Eff likelihood biases signal strength by 19% to 2×; L_MS is a drop-in fix.
+  - q/g template fits miss a 50% quark mixture by 14 points after a generator change; known-composition control samples cut the error to ~1.5 points.
+  - A kink test catches memorisation in GPT-style jet generators.
+  - Bayesian evidence for Taiji phase-transition signals is unstable across sampling runs.
+  - Weighting events by the discriminator beats cut-and-count with calibrated p-values.
+  - Agentic physics now splits into two styles: deterministic verifier gates (IRIS) versus inspectable execution records (Phenomaton).
+
+- **Lepton-collider precision and αs (steady).**
+  - C-parameter predictions reached N⁴LL+O(αs³), two days after N³LL. The shoulder region at NNLL still misses Z-pole data.
+  - Updated SCET thrust and heavy-jet-mass fits confirm the low αs that PDG dropped.
+  - FCC-ee infrastructure accumulated: two-loop EW counterterms with NNLO H→bb̄, four-loop axial form factors, and SMEFT e⁺e⁻→γγ.
+  - In HVP, a unitarity-based multichannel fit favours CMD-3 over KLOE. New SHERPA and radiative-return generators feed the generator-spread comparison.
+
+- **Axions and ultralight fields (steady).**
+  - Reactor ¹¹B* lines close the Turner window above SNO for pure proton coupling, and exclude the cosmological triangle for KSVZ and most DFSZ benchmarks.
+  - Atmospheric-muon ALP production in ICARUS beats existing limits by >10× above the muon mass.
+  - Superradiant-cloud transition lines give a deci-hertz GW background visible to DECIGO/BBO.
 
 ## Turning points
-
-- **Migdal.** With correct hydrogen ionisation probabilities, MARVEL's predicted signal falls to 0.42 events against 6 observed ([arXiv:2612.14006](https://arxiv.org/abs/2612.14006)). Migdal-extended sub-GeV limits now need re-examination.
-- **20 GeV Fermi excess.** It is real, but follows the Fermi bubbles ([arXiv:2612.15648](https://arxiv.org/abs/2612.15648)). The resonant-annihilation escape route is closed except for baryon-free halos ([arXiv:2612.15760](https://arxiv.org/abs/2612.15760)).
-- **Mass ordering.** Δχ² = 14.1 for normal ordering ([arXiv:2612.18488](https://arxiv.org/abs/2612.18488)). This comes from a cross-experiment lever on Δm²₃₁ agreement, which is why it exceeds the ~3σ JUNO-alone ceiling.
-- **H→μμ.** ATLAS reaches 4.3σ, still statistics-dominated ([arXiv:2612.11444](https://arxiv.org/abs/2612.11444)).
-- **Lifetime ratio.** The dim-7 sign flip moves τ(B⁺)/τ(B_d) by −1.04%, three times the experimental error ([arXiv:2612.13055](https://arxiv.org/abs/2612.13055)).
-- **L_Eff likelihood.** It is biased by 19% up to 2× in signal strength. L_MS is a drop-in replacement ([arXiv:2612.17778](https://arxiv.org/abs/2612.17778)).
-- **sin2β at a general-purpose detector.** CMS reaches B-factory precision, S = 0.711 ± 0.013 ± 0.009 ([arXiv:2612.15107](https://arxiv.org/abs/2612.15107)).
+- The Migdal 5σ observation no longer stands as a Migdal signal.
+- The 20 GeV excess stays, but the TeV-DM reading of it is effectively closed.
+- LZ's event energy moved from 248 to 230 keV. Fits built on the published efficiency curve need redoing.
+- Normal ordering hit 3.8σ, then was shown to rest on three-flavour assumptions.
+- L_Eff was shown to be biased, with L_MS proposed as the replacement.
+- The Turner window was closed in the lab for proton coupling.
+- CMS reached B-factory precision on sin2β (0.711 ± 0.013 ± 0.009), consistent with Belle II and SM-like.
 
 ## Open questions
-
-- **H→μμ signal strength.** μ = 1.45 ± 0.33 sits about 1.3σ high. More Run 3 luminosity should test it.
-- **LEP/SLD b-quark gap.** Does Pati et al.'s 10⁻³ shift address the ~1.2×10⁻³ A_FB^b–SLD gap? It is unclear how much of the shift the LEP extractions already included.
-- **MARVEL's six events.** They currently have no explanation.
-- **LZ 248 keV event.**
-  - Inelastic readings reach 3.6σ local ([arXiv:2612.13677](https://arxiv.org/abs/2612.13677)).
-  - IRIS finds a 156 GeV Dirac state with a 170 keV splitting at 2.9σ.
-  - Neither abstract addresses solar capture.
-  - Gravity cannot fill the high-velocity tail ([arXiv:2612.16708](https://arxiv.org/abs/2612.16708)).
-  - Testable IRIS predictions: a 7× seasonal modulation and no argon signal.
-- **KPW.** Ξc⁺→Δ⁺⁺K⁻ carries ~80% of the χ². The open question is whether the new Belle II Ξc⁰ modes help.
-- **B lifetimes.** Four-quark dim-7 matrix elements are still pending, and global lifetime fits need updating.
-- **Ordering robustness.** How much of the 3.8σ rides on the atmospheric-splitting agreement? The θ₂₃ octant preference is only about 1σ. ν–nucleus modelling remains the dominant systematic ([arXiv:2612.18576](https://arxiv.org/abs/2612.18576)).
-- **X(2370).** An N_f=1 lattice study favours a glueball ([arXiv:2612.14556](https://arxiv.org/abs/2612.14556)), against recent non-glueball arguments. The authors call it proof-of-concept.
-- **H dibaryon.** A molecular H is disfavoured ([arXiv:2612.09759](https://arxiv.org/abs/2612.09759)), but a narrow compact state is still allowed.
-- **ALP claim.** The m_a ≈ 3×10⁻¹⁴ eV ALP claim from CMB decrements around filaments ([arXiv:2612.14868](https://arxiv.org/abs/2612.14868)) only fixes g_aγ·B_rms. Watch for independent checks.
-- **JUNO ¹⁴C data.** Will JUNO release a calibrated low-energy spectrum? That would enable a 0.4% weak-magnetism measurement ([arXiv:2612.10633](https://arxiv.org/abs/2612.10633)).
+- What explains MARVEL's six events?
+- Do LZ inelastic, IRIS and halo fits survive a redo at 230 keV with solar capture included?
+- Does the 3.8σ ordering preference hold under sterile and non-standard extensions, and how much depends on the |Δm²₃₁| agreement? The θ₂₃ octant is still at only ~1σ.
+- Does the unitarity argument favouring CMD-3 survive the authors' flagged formalism upgrades? The ππ/HVP tension stays live.
+- Can the C-parameter shoulder miss be reconciled with the low-αs SCET fits?
+- Birefringence (4.8σ CMB hint): radio galaxies give −0.3 ± 1.3°, which is consistent with both zero and the hint.
+- Is X(2370) a glueball? An N_f=1 lattice result says yes, but as proof-of-concept against three recent arguments for a non-glueball reading.
+- Is the narrow-resonance reading of Belle II's K⁺+invisible excess under strain from a nearby Belle limit 7× below the reference rate?
+- The single-paper ALP-from-filaments claim (m_a≈3×10⁻¹⁴ eV) warrants skepticism and follow-up.
 
 ## Recurring references
-
-These were cited across multiple days this week:
-
-- [arXiv:2612.11294](https://arxiv.org/abs/2612.11294) (Pati et al., b-quark weak mixing angle): cited 12-08 and 12-11.
-- [arXiv:2612.09776](https://arxiv.org/abs/2612.09776) (Chen et al., H→bb̄ O(αs⁴)): cited 12-08 and 12-11.
-- [arXiv:2612.11520](https://arxiv.org/abs/2612.11520) (Aglietti et al., C-parameter N³LL): cited 12-08 and 12-10.
-- [arXiv:2612.13055](https://arxiv.org/abs/2612.13055) (Liu, dim-7 penguin sign flip): cited 12-09 and 12-11.
-- [arXiv:2612.12761](https://arxiv.org/abs/2612.12761) (Cheng et al., KPW-strained topological fit): cited 12-09 and 12-10.
-- [arXiv:2612.15107](https://arxiv.org/abs/2612.15107) (CMS, sin2β): cited 12-10 and 12-14.
-
-These are anchors for expected follow-ups:
-
-- [arXiv:2612.11444](https://arxiv.org/abs/2612.11444) (ATLAS H→μμ)
-- [arXiv:2612.14006](https://arxiv.org/abs/2612.14006) (Migdal correction)
-- [arXiv:2612.15648](https://arxiv.org/abs/2612.15648) (20 GeV excess morphology)
-- [arXiv:2612.18488](https://arxiv.org/abs/2612.18488) (global ordering fit)
-- [arXiv:2612.17778](https://arxiv.org/abs/2612.17778) (L_Eff bias)
-- [arXiv:2612.16001](https://arxiv.org/abs/2612.16001) (IRIS)
-- [arXiv:2612.18856](https://arxiv.org/abs/2612.18856) (reactor Turner window)
+- [arXiv:2612.14006](https://arxiv.org/abs/2612.14006): Migdal/MARVEL correction (Cox et al.)
+- [arXiv:2612.15648](https://arxiv.org/abs/2612.15648), [arXiv:2612.15760](https://arxiv.org/abs/2612.15760): 20 GeV excess morphology; resonant-annihilation exclusion
+- [arXiv:2612.25030](https://arxiv.org/abs/2612.25030): LZ efficiency and the 230 keV refit (Newstead et al.)
+- [arXiv:2612.16001](https://arxiv.org/abs/2612.16001): IRIS agent-built LZ model
+- [arXiv:2612.18488](https://arxiv.org/abs/2612.18488): 3.8σ global ordering fit (Beccaria et al.)
+- [arXiv:2612.23152](https://arxiv.org/abs/2612.23152): 3+1 stress test of ordering (Gonzalez-Garcia et al.)
+- [arXiv:2612.24810](https://arxiv.org/abs/2612.24810): NUTMEG ν–nucleus generator
+- [arXiv:2612.17778](https://arxiv.org/abs/2612.17778): L_Eff bias and L_MS (Argüelles et al.)
+- [arXiv:2612.15376](https://arxiv.org/abs/2612.15376), [arXiv:2612.25110](https://arxiv.org/abs/2612.25110), [arXiv:2612.24985](https://arxiv.org/abs/2612.24985): C-parameter N⁴LL; shoulder NNLL; SCET low-αs review
+- [arXiv:2612.16594](https://arxiv.org/abs/2612.16594): two-loop EW counterterms (Chen et al.)
+- [arXiv:2612.23117](https://arxiv.org/abs/2612.23117): multichannel pion form factor favouring CMD-3
+- [arXiv:2612.18856](https://arxiv.org/abs/2612.18856): reactor closure of the Turner window
+- [arXiv:2612.15107](https://arxiv.org/abs/2612.15107): CMS sin2β
