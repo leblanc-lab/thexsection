@@ -7,7 +7,57 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-23778</link>
+    <guid isPermaLink="false">arxiv:2612.23778</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xike Zhang et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Yi Chen) — original abstract; no AI summary.</em></p>
+<p>The aerodynamic design of electric vertical take-off and landing (eVTOL) aircraft is characterized by a high-dimensional design space and costly numerical analysis. Pure reinforcement learning must explore this space from an uninformative initial policy, whereas an offline generative model cannot acquire new aerodynamic information beyond its training data. This work combines the two paradigms by pretraining a flow-matching model on feasible airframe designs and subsequently fine-tuning its design distribution through online reinforcement learning. Online learning treats a complete airframe as a single-step action, with the multiple reference frame quasi-steady vortex lattice method (MRF-VLM) in VSPAERO returning a reward signal. To handle tight black-box evaluation budgets and heavy-tailed reward outliers without fitting a value function, this study proposes a bounded advantage-weighted flow-matching update (Bounded-AWR) that retains deterministic flow-matching sampling while preventing weight collapse onto isolated outliers. Under an equal online evaluation budget, time-accurate unsteady vortex lattice method (UVLM) evaluations show that Bounded-AWR raises the mean unsteady lift-to-drag ratio of generated airframes from 22.76 for the pretrained prior to 65.25, surpassing five competing online update methods. Across a common set of candidate configurations, MRF-VLM and UVLM reach 84.3% pairwise rank agreement with a top-quartile selection-induced performance loss of 1.33, confirming that low-fidelity feedback reliably guides global distribution shift. Within high-performing subsets, however, declining rank agreement and rising selection loss identify the local reliability boundary of low-fidelity training.</p>]]></description>
+  </item>
+
+  <item>
+    <title>On Data-Regularized Entropic Optimal Transport and Exponentially-Tilted Joint Diffusion Models</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-24153</link>
+    <guid isPermaLink="false">arxiv:2612.24153</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Marco Bertolini et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>We show that any exponentially-tilted diffusion model trained on a joint distribution solves an entropy-regularized optimal transport (OT) problem with the data coupling as reference, which we denote ``data-regularized&rsquo;&rsquo; entropic OT problem. We show that our proposed solution is optimal with respect to shifted marginals and we derive its exact relation to the classical entropic OT plan through a mutual information identity. Thanks to the flexibility in choosing data couplings and cost functions, our framework readily applies across diverse domains in chemistry and biology that typically require computationally intensive OT or Schrödinger Bridge algorithms. Crucially, by training a single joint diffusion model with standard score matching, our approach avoids complex iterative training schemes while achieving near state-of-the-art performance on several challenging tasks: molecular detoxification (mapping toxic molecules to inactive counterparts), single-cell perturbation response prediction, and transition path sampling in molecular dynamics.</p>]]></description>
+  </item>
+
+  <item>
+    <title>From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-24351</link>
+    <guid isPermaLink="false">arxiv:2612.24351</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Pengcheng Xu et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Distilling a model that predicts entire cell populations requires a student to reproduce a set of gene expression profiles. A common strategy is to refine the loss, on the premise that it compares the two sets too coarsely. Yet the primary score on our perturbation benchmark measures only the correlation of mean changes in expression. Variation across training runs accounts for an estimated quarter of the gap to perfect correlation. We therefore propose Distill, Then Average, which pools the predictions of students trained with the same moment matching loss and different random seeds. The pool shares its mean with the Wasserstein barycenter of the students&rsquo; predictions, so both receive the same score. At matched cell count, pooling five students improves correlation by 0.0179 over one member, with gains on all 70 evaluation perturbations. Calibrating a shared offset improves the pool further, while none of ten loss changes gives a reliable gain on this cell line. On CIFAR-100, averaging improves accuracy by 2.42 percentage points, and the pool is also a better teacher for a new student than the original network. Code: https://github.com/explcre/wasserstein-ensemble-set-distillation</p>]]></description>
+  </item>
+
+  <item>
+    <title>A Semi-stochastic Sinkhorn Algorithm for Entropic Optimal Transport in the Imbalanced Support-size Regime</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-24791</link>
+    <guid isPermaLink="false">arxiv:2612.24791</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Anzelle Lee et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport, title: sinkhorn) — original abstract; no AI summary.</em></p>
+<p>Over the past decade, entropic optimal transport (EOT) has proven to be a versatile tool in a wide range of machine learning applications. Much of its success can be attributed to the availability of an efficient method for EOT computation: the Sinkhorn algorithm. While Sinkhorn continues to serve as the canonical algorithm for solving discrete EOT problems, its per-iteration cost can be prohibitive in the imbalanced support-size regime, where the support sizes of the source (m) and target (n) marginals are highly unequal. In this paper, we propose and analyze a stochastic variant of Sinkhorn, termed semi-stochastic Sinkhorn (SSS), which is inspired by the Sinkhorn flow framework introduced in Karimi et al. (2024). We establish that SSS achieves O(min(m,n) ·b) per-iteration cost, b being the minibatch size, while benefitting from the same total computational complexity guarantees as Sinkhorn. Moreover, we show that locally around the optimum, SSS can be interpreted as the Gauss-Seidel analogue of Sinkhorn. We validate SSS empirically, demonstrating convergence rates competitive with benchmark vanilla Sinkhorn variants.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-25133</link>
+    <guid isPermaLink="false">arxiv:2612.25133</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Benjamin Huth et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (LHC) — original abstract; no AI summary.</em></p>
+<p>Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open ColliderML dataset, on simulated top-quark pair events at a pileup of 200, with one common evaluation. We first establish which published models scale to this high-luminosity environment out of the box. To improve performance, we then explore 37 configurations at a pileup of 0, across graph-based models, object condensation, binned track parameters, MaskFormers and others. We select three representative MaskFormers and train them at a pileup of 200. With a matching that requires a track-particle overlap of at least 90%, the most performant of the configurations achieves 93.31% efficiency, compared with 92.73% for the GNN pipeline and 82.92% for the CKF tracks. At high transverse momentum, the CKF tracks are still the most efficient. We release the code, the trained models and the evaluation.</p>]]></description>
+  </item>
 
   <item>
     <title>Detecting memorization in jet generative models with neural scaling laws</title>
@@ -1957,56 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Dylan Forde</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: sinkhorn) — original abstract; no AI summary.</em></p>
 <p>Sparse Sinkhorn layers use a fixed support graph to restrict transport between tokens. How does this graph control gradient propagation through the scaling iterations. We develop a fixed-support calculus showing that each row-column cycle induces a row-stochastic operator on column-potential perturbations modulo constants. Its transpose propagates zero-mass reverse-mode cotangents. The finite-cycle operator uses two distinct half-step transport plans; at a balanced fixed point it reduces to a two-step walk determined by a single plan. We derive the accompanying score and marginal source terms and use Dobrushin contraction and minorization to bound homogeneous and source-driven tail cotangents. Our main result characterizes when support and marginals guarantee one-step contraction uniformly over finite scores: every feasible face of the transportation polytope must have pairwise two-hop column overlap. Otherwise, suitable score directions make the contraction coefficient arbitrarily close to one. We extend this analysis to ordered support schedules and derive certificates for partition heat-bath layers, coordinate sweeps, forced shared mass, and register-augmented supports. These results provide mathematical criteria for support design in differentiable transport layers, with guarantees restricted to the fixed-support quotient-gradient component.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Mind the Gap: Navigating Inference with Optimal Transport Maps</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2507-08867</link>
-    <guid isPermaLink="false">arxiv:2507.08867</guid>
-    <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Malte Algren et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet tagging, jet flavor, LHC, Large Hadron Collider, collider, title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>Machine learning (ML) techniques have recently enabled enormous gains in sensitivity to new phenomena across the sciences. In particle physics, much of this progress has relied on excellent simulations of a wide range of physical processes. However, due to the sophistication of modern machine learning algorithms and their reliance on high-quality training samples, discrepancies between simulation and experimental data can significantly limit their effectiveness. In this work, we present a solution to this <code>misspecification'' problem: a model calibration approach based on optimal transport, which we apply to high-dimensional simulations for the first time. We demonstrate the performance of our approach through jet tagging, using a dataset inspired by the CMS experiment at the Large Hadron Collider. A 128-dimensional internal jet representation from a powerful general-purpose classifier is studied; after calibrating this internal</code>latent&rsquo;&rsquo; representation, we find that a wide variety of quantities derived from it for downstream tasks are also properly calibrated: using this calibrated high-dimensional representation, powerful new applications of jet flavor information can be utilized in LHC analyses. This is a key step toward allowing the unbiased use of ``foundation models&rsquo;&rsquo; in particle physics. More broadly, this calibration framework has broad applications for correcting high-dimensional simulations across the sciences.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Second-Order Smooth Planning with Optimal-Transport Bellman Smoothing</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2609-06484</link>
-    <guid isPermaLink="false">arxiv:2609.06484</guid>
-    <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tuan Dam</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal-transport) — original abstract; no AI summary.</em></p>
-<p>Planning with a generative model aims to estimate the value of a state using as few simulator calls as possible. SmoothCruiser achieves problem-independent complexity O(ε⁻⁴⁾ by exploiting the smoothness of the entropy-regularized Bellman backup, but its estimator is only first-order. We show that the sample-complexity exponent of SmoothCruiser-type planners is governed by the order β of the local Taylor remainder, giving oracle complexity O(ε⁻⁽²⁺²/(β-1))): the first-order case β=2 recovers SmoothCruiser, while a second-order/cubic remainder β=3 yields O(ε⁻³⁾. We reach this regime with an optimal-transport-smoothed Bellman backup over action distributions, which has a closed form, a policy gradient, and a Lipschitz Hessian, and whose quadratic correction admits an unbiased cross-product estimator. The resulting SecondOrderSmoothCruiser achieves O(ε⁻³⁾ oracle complexity for fixed OT parameters, and we relate the OT, entropy-regularized, and unregularized objectives through explicit regularization-bias bounds.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Deep Barycentric Regression for Optimal Transport Map Estimation and its Statistical Optimality</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2609-06598</link>
-    <guid isPermaLink="false">arxiv:2609.06598</guid>
-    <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kunwoong Kim et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>The optimal transport (OT) map provides a geometric transformation for aligning probability distributions and has become a useful tool in machine learning. However, existing estimators of the OT map still exhibit a gap between sharp statistical guarantees and practical parametric estimation based on stable training objectives. Theoretical estimators achieve minimax optimal convergence rates, but they are typically nonparametric and can incur demanding implementation design or inference costs. Practical estimators are parametric and scalable, but their statistical guarantees remain underexplored, and their min-max, adversarial-like training objectives can be sensitive to optimization algorithms. We propose BROT (Barycentric Regression for OT), a simple two-step method that first computes the unregularized OT plan and then fits a deep neural network (DNN) to the induced barycentric targets by least-squares regression. Under standard regularity conditions, we prove that the DNN estimator of BROT attains the minimax convergence rate, when the ground-truth OT map is Lipschitz. Numerical studies on synthetic datasets and an image dataset show that BROT provides accurate map estimates, strong target distribution matching, and competitive transport costs, compared to existing estimation methods. Experiments on two downstream tasks, single-cell perturbation prediction and unsupervised domain adaptation, further suggest that the accurate estimation of BROT can translate into stronger task performance.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Likelihood-Based Unsupervised Anomaly Detection in CMS Dijet Events</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2609-06686</link>
-    <guid isPermaLink="false">arxiv:2609.06686</guid>
-    <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Bhavishya Chebrolu et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet substructure, LHC, collider) — original abstract; no AI summary.</em></p>
-<p>We present an unsupervised search for anomalous dijet events in proton&ndash;proton collision data using neural spline flow density estimation. A normalizing flow model is trained on a high-dimensional feature space comprising jet, dijet, and event-level observables to learn the dominant Standard Model background directly from data, without assuming a specific signal hypothesis. Events assigned low likelihood under the learned density are identified as potential anomalous events. Using this approach on a CMS Open Data dijet sample, we investigate extreme events in the tail of the anomaly-score distribution and perform an extensive validation and robustness study. This study includes feature-level statistical comparisons, mass decorrelation tests, permutation-based null tests, and evaluations of training stability. The selected anomalous events exhibit notable departures from the background-only expectation, primarily in jet-substructure observables, while remaining stable under several known sources of bias in unsupervised learning. The identified anomalies are distributed across the kinematic phase space and do not exhibit a narrow structure in the dijet invariant-mass spectrum. Instead, they show correlated deviations across multiple observables, consistent with a multivariate difference in jet substructure and event topology rather than a localized resonance. While no claim of new physics is made, this study demonstrates that neural spline flow-based density estimation can be sensitive to rare, structured deviations in collider data and may provide a model-independent exploratory tool for searches for physics beyond the Standard Model at the LHC.</p>]]></description>
-  </item>
-
-  <item>
-    <title>A dictionary learning framework for graphs via filters and optimal transport</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2609-05919</link>
-    <guid isPermaLink="false">arxiv:2609.05919</guid>
-    <pubDate>Sat, 05 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jinchuan Liao et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>We propose a graph dictionary learning (GDL) framework where each graph is represented as a zero-mean Gaussian distribution derived from its filtered Laplacian. Each observed graph is approximated by a barycenter over learned atom graphs, computed under the filter graph distance (fGOT), a graph comparison metric sensitive to global structural properties. The reconstruction error between the observed graph and its barycenter is measured by the surrogate fGOT (sfGOT) distance, a tractable approximation of fGOT that handles graphs without known node correspondence, and is minimized end-to-end via backpropagation. We further provide a novel interpretation of sfGOT through the lens of the Hilbert-Schmidt Independence Criterion, showing that minimizing the sfGOT distance between two graphs is equivalent to maximizing statistical dependence between the spectral embedding of their nodes. Experiments on benchmark datasets demonstrate competitive performance over existing GDL methods on graph clustering and classification tasks.</p>]]></description>
   </item>
 
 </channel>
