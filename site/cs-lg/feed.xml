@@ -7,7 +7,27 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-26795</link>
+    <guid isPermaLink="false">arxiv:2612.26795</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Muhammad Bilal Akram Dastagir et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Multivariate time-series forecasting remains fragile under phase shifts, recurring regimes, and non-stationary dynamics. Existing approaches commonly encode local history into a single latent state or retrieve one matching pattern, limiting their ability to represent several plausible temporal phases. We propose PhaseOT, a forecasting framework that formulates global temporal reasoning as structural phase-hypothesis alignment. PhaseOT constructs multiple candidate trajectories from a learnable global phase memory and compares them with the current history using a joint cost over value, slope, curvature, and cyclic offset. A differentiable entropic Sinkhorn solver computes a globally normalized transport plan between local temporal states and candidate phases. Barycentric projection produces an aligned phase representation, while the expected transport cost and entropy provide a confidence signal that controls its fusion with local history. A low-rank channel mixer supports scalable multivariate interaction without constructing a dense channel-dependency matrix. Compared with nine baselines on eight benchmarks, PhaseOT consistently ranks consistently among the two strongest methods in average MSE and MAE across all eight datasets, while maintaining controlled memory growth on high-dimensional data. Structural-cost ablations identify value matching as the dominant cue, with smaller gains from the derivative terms, while phase-resolution ablations validate globally coupled transport and the learned phase prior.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Computationally Efficient Minimax Estimation of Sliced Wasserstein Distances (Abel Douzal</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-26989</link>
+    <guid isPermaLink="false">arxiv:2612.26989</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMAP et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Wasserstein distance can be used to measure the dissimilarity between probability measures, a prevalent question in machine learning problems. Due to its computational complexity, alternatives based on Sliced Wasserstein (SW) distance, estimated via projecting the two measures onto several directions, have been proposed. Recent works estimate SW distances via solving a linear regression problem with additional control variate functions. Following such approaches, we propose in this work a variant of the algorithm introduced by R. Leluc et al. We first establish the minimax rate of convergence over the class of Sobolev probability distributions for estimating the Sliced Wasserstein distance. Our result is based on a new regularity transfer by Radon transform and the local inverse theorem for Sobolev functions. We prove theoretically that our proposed estimator reaches the minimax rate of convergence over the class of Sobolev probability distributions. Our analysis makes explicit an asymptotically sufficient scaling of the numbers of projections, control variates and resampling attempts, which have to grow with the sample size to yield the minimax rate. In particular, this result highlights that default settings, where these hyperparameters were fixed independently of the sample size, do not guarantee convergence towards the true target value. We also analyze the time complexity of this algorithm and show that it is the fastest among the standard Sliced Wasserstein estimators reaching minimax rate of convergence. When the distributions are Sobolev H^s, our asymptotic time complexity in the number of samples is arbitrary close to a linear behavior, for s large enough. This proves that our procedure is not only statistically optimal but also computationally significantly better than any standard estimator of the literature.</p>]]></description>
+  </item>
 
   <item>
     <title>Online reinforcement learning of a flow-matching prior for generative aerodynamic design of an eVTOL</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Anton Selitskiy et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>This paper shows that the semi-dual formulation of the optimal transport problem has a degenerate saddle-point structure, and that its numerical solution is equivalent to solving a constrained optimization problem. We derive necessary and sufficient conditions for the convergence of Monge maps without requiring optimality of the dual potential. This analysis helps explain why, in practice, numerical algorithms often require more iterations to update the transport map than the potential.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Block-Wise Differentiable Sinkhorn Attention: Tail-Refinement Gradients with a Gap-Aware Dustbin Bridge</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2605-08123</link>
-    <guid isPermaLink="false">arxiv:2605.08123</guid>
-    <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Dylan Forde</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: sinkhorn) — original abstract; no AI summary.</em></p>
-<p>We study long-context balanced entropic optimal transport (OT) attention on TPU hardware through a stopped-base, fixed-depth tail-refinement surrogate. After a stopped T-step Sinkhorn solve, we unroll a short refinement tail and differentiate that surrogate exactly. For the reported R=2 TPU path, the backward pass contains four staircase plan factors. We prove an exact one-reference-tile schedule: the R=2 score cotangent is a single reference plan tile times an explicit modifier field built from vector cotangents and dual differences. This yields block-wise cost O((T+R)LW), O(Ld) input storage, and O(L) additional HBM usage for fixed head dimension d and band width W on the balanced fixed-support path. We also formalize the current \texttt{dustbin_block} path as the same unit-target surrogate on an augmented support, so the adjoint schedule lifts to the single-active-dustbin path used in our TPU runs; this bridge is algebraic and does not claim a general KL-unbalanced or arbitrary-capacity gap model. We provide a local surrogate-bias bound, an a posteriori bias certificate, and a projective contraction certificate for strictly positive active blocks. On synthetic masked problems, the optimized kernel matches exact autodiff of the same centered surrogate to within 10⁻⁵&ndash;10⁻¹⁰. On TPU v6e-8, a four-configuration Pfam screen completes end-to-end, and a promoted balanced R=2 run sustains roughly 8.5 examples per second through a three-hour budget, reaching step 1437. Held-out Pfam test shards improve reconstruction from 5.57 to 2.05 and sparse CE from 5.53 to 5.30 relative to step 0, with CE logged diagnostically rather than optimized directly; target-barycenter alignment metrics do not materially improve, and a deterministic diagonal reference remains stronger on those metrics.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Support Topology and Gradient Mixing in Sinkhorn Layers</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2609-07954</link>
-    <guid isPermaLink="false">arxiv:2609.07954</guid>
-    <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Dylan Forde</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: sinkhorn) — original abstract; no AI summary.</em></p>
-<p>Sparse Sinkhorn layers use a fixed support graph to restrict transport between tokens. How does this graph control gradient propagation through the scaling iterations. We develop a fixed-support calculus showing that each row-column cycle induces a row-stochastic operator on column-potential perturbations modulo constants. Its transpose propagates zero-mass reverse-mode cotangents. The finite-cycle operator uses two distinct half-step transport plans; at a balanced fixed point it reduces to a two-step walk determined by a single plan. We derive the accompanying score and marginal source terms and use Dobrushin contraction and minorization to bound homogeneous and source-driven tail cotangents. Our main result characterizes when support and marginals guarantee one-step contraction uniformly over finite scores: every feasible face of the transportation polytope must have pairwise two-hop column overlap. Otherwise, suitable score directions make the contraction coefficient arbitrarily close to one. We extend this analysis to ordered support schedules and derive certificates for partition heat-bath layers, coordinate sweeps, forced shared mass, and register-augmented supports. These results provide mathematical criteria for support design in differentiable transport layers, with guarantees restricted to the fixed-support quotient-gradient component.</p>]]></description>
   </item>
 
 </channel>
