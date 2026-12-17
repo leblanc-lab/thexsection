@@ -39,6 +39,54 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Thursday, December 17, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a><a class="chip chip-link" href="optimal-transport/index.html">Optimal transport</a>
+  </div>
+  <h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<h3 id="arxiv261225468-prospects-for-observing-rare-tbartww-production-at-the-lhc-seyed-mohsen-etesami-et-al"><a href="https://arxiv.org/abs/2612.25468">arXiv:2612.25468</a> — Prospects for Observing Rare <span class="arithmatex">\(t\bar{t}W^{+}W^{-}\)</span> Production at the LHC (Seyed Mohsen Etesami et al.)</h3>
+<p><strong>Relevance:</strong> This paper is only tangential to jet substructure. Jets here are resolved anti-<span class="arithmatex">\(k_T\)</span> R=0.4 objects. The jet-physics link is methodological: ParticleNet&rsquo;s EdgeConv is lifted from jet constituents to event-level objects.</p>
+<p><strong>What they did.</strong> The authors compute <span class="arithmatex">\(\sigma_{NLO}(t\bar tW^+W^-)\)</span> in the 4FS: 11.82 fb at 13 TeV, 13.42 fb at 13.6 TeV and 14.56 fb at 14 TeV, with scale uncertainties of +8/−11%. They then run a Delphes-level analysis in SS2L, 3L and 4L channels.</p>
+<p><strong>The classifier.</strong> It is a &ldquo;hierarchical ParticleNet&rdquo; built as follows:
+- Inputs are up to 12 objects (4 leptons, 8 jets) with 8 features each.
+- Two EdgeConv blocks (k=4) carry ParT-style pairwise features: <span class="arithmatex">\(\Delta R\)</span>, <span class="arithmatex">\(m_{ij}\)</span>, the W-mass pull and its square, <span class="arithmatex">\(k_T=\min(p_T)\Delta R\)</span>, and <span class="arithmatex">\(z\)</span>.
+- All <span class="arithmatex">\(\binom{8}{2}=28\)</span> dijet W hypotheses are ranked by <span class="arithmatex">\(\chi^2_W\)</span> (<span class="arithmatex">\(\sigma_W\)</span>=15 GeV), and the best 12 are kept.
+- These are extended to 24 top hypotheses using <span class="arithmatex">\(\chi^2_t\)</span> (<span class="arithmatex">\(\sigma_t\)</span>=25 GeV).
+- Messages pass back top→W→jets, followed by masked mean pooling.</p>
+<p><strong>Results.</strong> Combined Run 2+3 stat-only expected significance is 4.73σ, rising to 13.1σ at HL-LHC with 3 ab⁻¹. The paper claims the network beats BDT and DNN baselines (up to 165–189 engineered features), including under background-normalization nuisances. The comparison tables are cut off in the provided text, so I can&rsquo;t quote the margins. The keep-many-hypotheses-and-message-pass approach to combinatorics could port to boosted or semi-resolved top tagging, but that is not tested here.</p>
+<p><strong>Caveats:</strong>
+- All significances are statistics-only.
+- Delphes fast simulation throughout.
+- Nonprompt-lepton rejection is parametrized from published ROC working points.
+- Charge-misID probabilities come from the Delphes response.
+- Several backgrounds (<span class="arithmatex">\(t\bar tWZ\)</span>, <span class="arithmatex">\(t\bar tZZ\)</span>, <span class="arithmatex">\(tWZ\)</span>) are generated at LO.</p>
+<h2 id="optimal-transport">Optimal transport</h2>
+<h3 id="arxiv261226690-freeflow-reference-free-flow-matching-for-proton-proton-hadronic-event-generation-joint-conformal-uncertainty-and-bayesian-cross-section-inference-yuhao-peng"><a href="https://arxiv.org/abs/2612.26690">arXiv:2612.26690</a> — FreeFlow: Reference-Free Flow Matching for Proton-Proton Hadronic Event Generation, Joint Conformal Uncertainty, and Bayesian Cross-Section Inference (Yuhao Peng)</h3>
+<p><strong>Relevance:</strong> OT here is the &ldquo;OT-CFM&rdquo; label on linear-bridge flow matching. The text never describes a minibatch OT coupling or permutation assignment between noise and particle clouds. This is an application of CFM, not an advance in OT.</p>
+<p><strong>What they did.</strong> FreeFlow is a seven-species AMPT pp point-cloud generator at 7 TeV, conditioned on the parton cross section σ∈[0,3] mb. Its components are:
+- a flow prior over multiplicity in log space;
+- a 32-dim event-latent flow prior, trained against an encoder that is discarded at inference;
+- an ISAB velocity field with species-wise AdaLN output heads.</p>
+<p><strong>A practically useful diagnostic.</strong> Applying one-step <span class="arithmatex">\(\hat x_1\)</span> quantile penalties at intermediate <span class="arithmatex">\(t\)</span> inflates <span class="arithmatex">\(\bar p_T\)</span> by +32.5%. Restricting them to <span class="arithmatex">\(t&gt;0.9\)</span>, with logit-normal <span class="arithmatex">\(t\)</span> sampling, brings this down to +3%.</p>
+<p><strong>Results:</strong>
+- Species <span class="arithmatex">\(\mathrm{KS}_{max}\)</span> failure in 100-event blocks drops from 1.000 (DDIM baseline) to 0.189, against a 0.183 null.
+- At the held-out anchor σ=0.20 mb: multiplicity error −0.95%, <span class="arithmatex">\(\mathrm{KS}_{max}\)</span>=0.0407.
+- Leave-one-anchor-out 32D Mahalanobis conformal coverage is 0.678/0.950 at nominal 68/95%.
+- The posterior over the 12 discrete anchors reaches MedAE 0.109 mb; simulation-based calibration gives KS=0.0183.
+- Sampling takes 7.6 ms/event on a T4 GPU: 502× faster than AMPT and 4.7× faster than DDIM.</p>
+<p><strong>Caveats:</strong>
+- Recoil is poorly modeled: recoil KS failure is 1.000 vs 0.858 null, so aggregate non-inferiority is inconclusive.
+- Intra-event correlations pass only after a frozen, hand-tuned cluster-dipole post-processor.
+- The training set is small (~20k events).
+- Inference is over a discrete parameter grid.
+- The authors note that aggregate evaluation summaries informed architecture choices.</p>
+<h2 id="muon-collider">Muon collider</h2>
+<h3 id="arxiv261227080-discovery-reach-and-spin-identification-of-magnetic-monopoles-at-a-muon-collider-m-tayyab-javaid-et-al"><a href="https://arxiv.org/abs/2612.27080">arXiv:2612.27080</a> — Discovery Reach and Spin Identification of Magnetic Monopoles at a Muon Collider (M. Tayyab Javaid et al.)</h3>
+<p><strong>Setup.</strong> Dirac monopoles of spin 0, ½ and 1 are produced via Drell–Yan (DY) and photon fusion (PF) at √s=3, 7.6 and 10 TeV. Events are propagated through a Geant4 model of MAIA with Ahlen dE/dx; the authors fixed the Geant4 density-effect term from −δ to the correct −δ/2.</p>
+<p><strong>The detector result is the headline.</strong> The standard MAIA timing window ([−3σ_t, +5σ_t], 30–60 ps) needs β≳0.6. Efficiency therefore vanishes 10–20% below the kinematic limit, and the edge position carries a 41% timing systematic. A 25 ns delayed readout keeps <span class="arithmatex">\(\varepsilon_1\)</span>≥0.90</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Wednesday, December 16, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
@@ -3676,7 +3724,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-16 07:41 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-17 07:21 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

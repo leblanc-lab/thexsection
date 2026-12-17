@@ -7,7 +7,30 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Prospects for Observing Rare tt̅W⁺W⁻ Production at the LHC</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-25468</link>
+    <guid isPermaLink="false">arxiv:2612.25468</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Seyed Mohsen Etesami et al.</dc:creator>
+    <description><![CDATA[<p><strong>Relevance:</strong> This paper is only tangential to jet substructure. Jets here are resolved anti-k_T R=0.4 objects. The jet-physics link is methodological: ParticleNet&rsquo;s EdgeConv is lifted from jet constituents to event-level objects.</p>
+<p><strong>What they did.</strong> The authors compute σ_NLO(tt̅W⁺W⁻⁾ in the 4FS: 11.82 fb at 13 TeV, 13.42 fb at 13.6 TeV and 14.56 fb at 14 TeV, with scale uncertainties of +8/−11%. They then run a Delphes-level analysis in SS2L, 3L and 4L channels.</p>
+<p><strong>The classifier.</strong> It is a &ldquo;hierarchical ParticleNet&rdquo; built as follows:
+- Inputs are up to 12 objects (4 leptons, 8 jets) with 8 features each.
+- Two EdgeConv blocks (k=4) carry ParT-style pairwise features: ΔR, m_ij, the W-mass pull and its square, k_T=min(p_T)ΔR, and z.
+- All 82=28 dijet W hypotheses are ranked by χ²_W (σ_W=15 GeV), and the best 12 are kept.
+- These are extended to 24 top hypotheses using χ²_t (σ_t=25 GeV).
+- Messages pass back top→W→jets, followed by masked mean pooling.</p>
+<p><strong>Results.</strong> Combined Run 2+3 stat-only expected significance is 4.73σ, rising to 13.1σ at HL-LHC with 3 ab⁻¹. The paper claims the network beats BDT and DNN baselines (up to 165–189 engineered features), including under background-normalization nuisances. The comparison tables are cut off in the provided text, so I can&rsquo;t quote the margins. The keep-many-hypotheses-and-message-pass approach to combinatorics could port to boosted or semi-resolved top tagging, but that is not tested here.</p>
+<p><strong>Caveats:</strong>
+- All significances are statistics-only.
+- Delphes fast simulation throughout.
+- Nonprompt-lepton rejection is parametrized from published ROC working points.
+- Charge-misID probabilities come from the Delphes response.
+- Several backgrounds (tt̅WZ, tt̅ZZ, tWZ) are generated at LO.</p>]]></description>
+  </item>
 
   <item>
     <title>Measurement of inclusive W⁺W⁻ and tt̄ cross sections with one τ lepton in the final state in pp collisions at √s = 13.6 TeV</title>
@@ -3953,16 +3976,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Lei Wang</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (infrared and collinear safe) — abstract only, not yet read for a briefing.</em></p>
 <p>The elliptic small-x gluon Wigner distribution correlates transverse momentum with impact parameter, but it is usually accessed through exclusive diffractive dijets whose recoil is sensitive to soft radiation. We propose instead an azimuthal energy-flow moment in DIS dijet production. Within leading-power small-x dijet factorization, its normalized cos2φ moment is a linear projection of the elliptic Wigner harmonic after a calculable kinematic subtraction, while the final-state energy weighting is infrared and collinear safe. In conjugate recoil space a rotationally scalar Sudakov factor evolves the isotropic and elliptic channels through a fixed J_0/J_2 Hankel pair without W_0→W_1 leakage. A proof-of-principle calculation gives a per-mille Sudakov-level moment in an unoptimized conservative window, while auxiliary perturbative-window scans reach several per mille. The observable therefore formulates elliptic Wigner tomography as a moment-level energy-flow measurement whose statistical reach can be assessed by simple angular-moment counting.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Putting Jet Substructure on Track(s)</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-00087</link>
-    <guid isPermaLink="false">arxiv:2607.00087</guid>
-    <pubDate>Tue, 30 Jun 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kyle Lee et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet substructure, energy correlators, energy flow) — abstract only, not yet read for a briefing.</em></p>
-<p>One of the main advances in analysis strategies at the Large Hadron Collider (LHC) has been the ability to study the detailed structure of energy flow within high transverse momentum jets, a field referred to as jet substructure. Jet substructure has provided new ways to search for new physics, measure Standard Model parameters, and study the dynamics of the strong nuclear force. To push to the next level of precision, and to make measurements of increasingly subtle correlations, requires exquisite angular resolution achieved through the use of tracking information. In this paper we leverage recent progress in our understanding of factorization theorems and renormalization group techniques to present the first complete calculations of jet substructure observables at the LHC on tracks. We compute projected energy correlators up to four points at next-to-leading collinear logarithmic accuracy, matching the state of the art for jet substructure observables, but extending to tracks. This marks a significant step in enhancing the collider physics program, enabling precise and systematically improvable comparisons between experimental measurements and theoretical calculations, made possible by the exceptional angular resolution of tracking.</p>]]></description>
   </item>
 
 </channel>

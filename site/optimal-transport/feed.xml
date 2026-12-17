@@ -6,7 +6,33 @@
   <description>Moving earth between distributions</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 06 Nov 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>FreeFlow: Reference-Free Flow Matching for Proton-Proton Hadronic Event Generation, Joint Conformal Uncertainty, and Bayesian Cross-Section Inference</title>
+    <link>https://leblanc-lab.github.io/thexsection/optimal-transport/2026.html#a2612-26690</link>
+    <guid isPermaLink="false">arxiv:2612.26690</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yuhao Peng</dc:creator>
+    <description><![CDATA[<p><strong>Relevance:</strong> OT here is the &ldquo;OT-CFM&rdquo; label on linear-bridge flow matching. The text never describes a minibatch OT coupling or permutation assignment between noise and particle clouds. This is an application of CFM, not an advance in OT.</p>
+<p><strong>What they did.</strong> FreeFlow is a seven-species AMPT pp point-cloud generator at 7 TeV, conditioned on the parton cross section σ∈[0,3] mb. Its components are:
+- a flow prior over multiplicity in log space;
+- a 32-dim event-latent flow prior, trained against an encoder that is discarded at inference;
+- an ISAB velocity field with species-wise AdaLN output heads.</p>
+<p><strong>A practically useful diagnostic.</strong> Applying one-step x̂_1 quantile penalties at intermediate t inflates p̅_T by +32.5%. Restricting them to t&gt;0.9, with logit-normal t sampling, brings this down to +3%.</p>
+<p><strong>Results:</strong>
+- Species KS_max failure in 100-event blocks drops from 1.000 (DDIM baseline) to 0.189, against a 0.183 null.
+- At the held-out anchor σ=0.20 mb: multiplicity error −0.95%, KS_max=0.0407.
+- Leave-one-anchor-out 32D Mahalanobis conformal coverage is 0.678/0.950 at nominal 68/95%.
+- The posterior over the 12 discrete anchors reaches MedAE 0.109 mb; simulation-based calibration gives KS=0.0183.
+- Sampling takes 7.6 ms/event on a T4 GPU: 502× faster than AMPT and 4.7× faster than DDIM.</p>
+<p><strong>Caveats:</strong>
+- Recoil is poorly modeled: recoil KS failure is 1.000 vs 0.858 null, so aggregate non-inferiority is inconclusive.
+- Intra-event correlations pass only after a frozen, hand-tuned cluster-dipole post-processor.
+- The training set is small (~20k events).
+- Inference is over a discrete parameter grid.
+- The authors note that aggregate evaluation summaries informed architecture choices.</p>]]></description>
+  </item>
 
   <item>
     <title>: Optimal-Transport Contrastive Learning for Centrality Determination in Heavy-Ion Collisions</title>
