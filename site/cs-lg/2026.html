@@ -36,17 +36,50 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">2706 papers</span>
-  <span class="count">1590 days</span>
+  <span class="count">2708 papers</span>
+  <span class="count">1591 days</span>
   <span class="count">since 2009</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 <nav class="years" aria-label="By year">
-  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">698</span></a><a href="2025.html">2025 <span class="n">456</span></a><a href="2024.html">2024 <span class="n">332</span></a><a href="2023.html">2023 <span class="n">299</span></a><a href="2022.html">2022 <span class="n">262</span></a><a href="2021.html">2021 <span class="n">239</span></a><a href="2020.html">2020 <span class="n">178</span></a><a href="2019.html">2019 <span class="n">133</span></a><a href="2018.html">2018 <span class="n">53</span></a><a href="2017.html">2017 <span class="n">35</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">7</span></a><a href="2014.html">2014 <span class="n">1</span></a><a href="2013.html">2013 <span class="n">1</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">2</span></a><a href="2009.html">2009 <span class="n">1</span></a>
+  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">700</span></a><a href="2025.html">2025 <span class="n">456</span></a><a href="2024.html">2024 <span class="n">332</span></a><a href="2023.html">2023 <span class="n">299</span></a><a href="2022.html">2022 <span class="n">262</span></a><a href="2021.html">2021 <span class="n">239</span></a><a href="2020.html">2020 <span class="n">178</span></a><a href="2019.html">2019 <span class="n">133</span></a><a href="2018.html">2018 <span class="n">53</span></a><a href="2017.html">2017 <span class="n">35</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">7</span></a><a href="2014.html">2014 <span class="n">1</span></a><a href="2013.html">2013 <span class="n">1</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">2</span></a><a href="2009.html">2009 <span class="n">1</span></a>
 </nav>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    Friday, December 18, 2026
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-27910">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.27910" target="_blank" rel="noopener">arXiv:2612.27910</a>
+      
+      <a class="permalink" href="#a2612-27910" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Accelerated-JKO: Discretizing Wasserstein Accelerated-Information Gradient Flow</h3>
+    <p class="byline">Sujong Lee et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Wasserstein gradient flows (WGF), discretized by the Jordan-Kinderlehrer-Otto (JKO) scheme, are widely used in optimization, sampling, and generative modeling. For geodesically strongly convex energies, WGF admit an exponential convergence rate <span class="arithmatex">\(O(e^{-\beta t})\)</span> for <span class="arithmatex">\(\beta\)</span>-convex energy function. Accelerated Information Gradient Flow (AIGF) augments the density with a momentum for improved convergence rate, but existing realizations integrate the accelerated particle ODE explicitly which does not fully leverage the well-posed benefit of the JKO proximal step. We introduce Accelerated JKO (A-JKO), momentum-augmented JKO scheme that discretize the AIGF momentum dynamics while keeping each step a well-posed variational problem, and prove its convergence to the Wasserstein AIGF as step size vanishes. Building on this scheme, we construct a neural sampler that transports a prior to the target through a flow-based velocity field, trained with an off-policy matching loss. On generative modeling task and synthetic sampling benchmarks (DW-4, LJ-13, LJ-55), A-JKO outperforms its JKO-based counterparts and is competitive with recent neural samplers.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-28022">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.28022" target="_blank" rel="noopener">arXiv:2612.28022</a>
+      
+      <a class="permalink" href="#a2612-28022" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Scalable Topological Clustering through the Lens of Persistent Distributions</h3>
+    <p class="byline">Kaifeng Zhang et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (topological clustering) — original abstract; no AI summary.</em></p>
+<p>Topological clustering partitions a point cloud into distinct sets, each corresponding to a topological structure like a loop or high-dimensional void. This requires point representations to encode the multiscale structures found by persistent homology (PH). Existing methods rely on post-PH Hodge Laplacian computations, introducing high time complexity due to massive simplex spaces and high structural complexity of point cloud. To overcome this computational bottleneck, we propose Persistent Cycle Support Representation (PCSR), a simple and scalable framework that reformulates topological clustering through a distributional perspective. Instead of relying on computationally heavy Hodge Laplacian operators in simplex space, PCSR reuses the representative cycles naturally produced during PH reduction and models them as persistent distributions over their supporting vertices. By leveraging a shared distributional kernel, PCSR computes all point-to-structure responses in the input space via a straightforward matrix multiplication and yields expressive point representations. Evaluations show that PCSR achieves comparable clustering performance to existing methods while offering improvements in post-PH runtime and memory usage.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -10778,7 +10811,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-18 07:26 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-18 07:41 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

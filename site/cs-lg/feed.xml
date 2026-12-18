@@ -7,7 +7,27 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Accelerated-JKO: Discretizing Wasserstein Accelerated-Information Gradient Flow</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-27910</link>
+    <guid isPermaLink="false">arxiv:2612.27910</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Sujong Lee et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Wasserstein gradient flows (WGF), discretized by the Jordan-Kinderlehrer-Otto (JKO) scheme, are widely used in optimization, sampling, and generative modeling. For geodesically strongly convex energies, WGF admit an exponential convergence rate O(e⁻βt) for β-convex energy function. Accelerated Information Gradient Flow (AIGF) augments the density with a momentum for improved convergence rate, but existing realizations integrate the accelerated particle ODE explicitly which does not fully leverage the well-posed benefit of the JKO proximal step. We introduce Accelerated JKO (A-JKO), momentum-augmented JKO scheme that discretize the AIGF momentum dynamics while keeping each step a well-posed variational problem, and prove its convergence to the Wasserstein AIGF as step size vanishes. Building on this scheme, we construct a neural sampler that transports a prior to the target through a flow-based velocity field, trained with an off-policy matching loss. On generative modeling task and synthetic sampling benchmarks (DW-4, LJ-13, LJ-55), A-JKO outperforms its JKO-based counterparts and is competitive with recent neural samplers.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Scalable Topological Clustering through the Lens of Persistent Distributions</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2612-28022</link>
+    <guid isPermaLink="false">arxiv:2612.28022</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kaifeng Zhang et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (topological clustering) — original abstract; no AI summary.</em></p>
+<p>Topological clustering partitions a point cloud into distinct sets, each corresponding to a topological structure like a loop or high-dimensional void. This requires point representations to encode the multiscale structures found by persistent homology (PH). Existing methods rely on post-PH Hodge Laplacian computations, introducing high time complexity due to massive simplex spaces and high structural complexity of point cloud. To overcome this computational bottleneck, we propose Persistent Cycle Support Representation (PCSR), a simple and scalable framework that reformulates topological clustering through a distributional perspective. Instead of relying on computationally heavy Hodge Laplacian operators in simplex space, PCSR reuses the representative cycles naturally produced during PH reduction and models them as persistent distributions over their supporting vertices. By leveraging a shared distributional kernel, PCSR computes all point-to-structure responses in the input space via a straightforward matrix multiplication and yields expressive point representations. Evaluations show that PCSR achieves comparable clustering performance to existing methods while offering improvements in post-PH runtime and memory usage.</p>]]></description>
+  </item>
 
   <item>
     <title>PhaseOT: Structural Phase-Hypothesis Optimal Transport for Multivariate Time Series Forecasting</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Marko Stamenkovic et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (flavour tagging, jet flavour, LHC) — original abstract; no AI summary.</em></p>
 <p>Decays of beauty and charm hadrons provide sensitive probes of physics beyond the standard model, including decays with invisible particles, in which part of the final state leaves no reconstructed detector signature. The large heavy-flavour data samples recorded by the LHCb experiment at the CERN LHC, together with its precise tracking, displaced vertex reconstruction, and particle identification, make it particularly well suited to learning a map of reconstructed heavy-hadron decay environments directly from data. We propose to bring recent advances in jet flavour tagging at ATLAS and CMS to significantly improve on the performance of the current LHCb taggers and extend them to the reconstruction of heavy-flavour decays with several invisible particles in the final state. To achieve this, we introduce a self-supervised transformer architecture that learns the decay maps without flavour or exclusive-decay labels by inferring masked particle identification information and completing jets from which constituents have been removed. Across five classification tasks in simulated LHCb Open Data, the self-supervised model outperforms an otherwise identical transformer with random weights, and performs comparably to a fully supervised transformer. We achieve a tagging power of about 10\%. In addition, removing constituents from reconstructed exclusive decays also systematically increases the model anomaly score relative to random removals from the same heavy hadrons. We confirm this behaviour directly in 2017 LHCb proton-proton collision Open Data: the score increases for all eight studied heavy-flavour channels, and the signal region response exceeds that in the adjacent sidebands. These studies provide a proof of principle that mapping heavy-flavour decay environments through jets can transform flavour tagging in LHCb and extend the discovery reach for incomplete or otherwise unusual decays.</p>]]></description>
-  </item>
-
-  <item>
-    <title>CausalBN-Bench: A Comprehensive Benchmark for Causal Learning Capability of LLMs</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2404-06349</link>
-    <guid isPermaLink="false">arxiv:2404.06349</guid>
-    <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yu Zhou et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (collider) — original abstract; no AI summary.</em></p>
-<p>The ability to understand causality significantly impacts the competence of large language models (LLMs) in output explanation and counterfactual reasoning, as causality reveals the underlying data distribution. However, the lack of a comprehensive benchmark currently limits the evaluation of LLMs&rsquo; causal learning capabilities. To fill this gap, this paper develops CausalBN-Bench based on data from the causal research community, enabling comparative evaluations of LLMs against traditional causal learning algorithms. To provide a comprehensive investigation, we offer three tasks of varying difficulties, including correlation, causal skeleton, and causality identification. Evaluations of 19 leading LLMs reveal that, while closed-source LLMs show potential for simple causal relationships, they significantly lag behind traditional algorithms on larger-scale networks (&gt;50 nodes). Specifically, LLMs struggle with collider structures but excel at chain structures, especially at long-chain causality analogous to Chain-of-Thought techniques. This supports the current prompt approaches while suggesting directions to enhance LLMs&rsquo; causal reasoning capability. Furthermore, CausalBN-Bench incorporates background knowledge and training data into prompts to thoroughly unlock LLMs&rsquo; text-comprehension ability during evaluation, whose findings indicate that, LLM understand causality through semantic associations with distinct entities, rather than directly from contextual information or numerical distributions.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Stability of the Monge Map in Semi-Dual Optimal Transport</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2026.html#a2605-05569</link>
-    <guid isPermaLink="false">arxiv:2605.05569</guid>
-    <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Anton Selitskiy et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>This paper shows that the semi-dual formulation of the optimal transport problem has a degenerate saddle-point structure, and that its numerical solution is equivalent to solving a constrained optimization problem. We derive necessary and sufficient conditions for the convergence of Monge maps without requiring optimality of the dual potential. This analysis helps explain why, in practice, numerical algorithms often require more iterations to update the transport map than the potential.</p>]]></description>
   </item>
 
 </channel>

@@ -7,7 +7,17 @@
   <description>Artificial intelligence</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-ai/2026.html#a2612-27272</link>
+    <guid isPermaLink="false">arxiv:2612.27272</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Junjie Li et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (winner-take-all) — original abstract; no AI summary.</em></p>
+<p>Two-level H-JEPA (Zhang et al., 2026) learns a separate latent space per level and pla ns via top-down gradient-based MPC. However, iterative gradient search at both levels is slow (25 s/task on an H200 GPU for Push-T s42, 68% in level-2 search) and can explo it world-model errors. To our knowledge (literature checked Oct 2026), prior hierarchi cal amortization replaces only upper-level subgoal generation on shared-latent models while keeping low-level gradient search, and neither a low-level action decoder nor du al-level amortization has been tested on H-JEPA. We amortize both levels of a frozen t wo-level H-JEPA model with two residual MLPs trained offline on the training split wit hout environment interaction: (1) an upper proposal network (~10.1 M parameters) mappi ng start/goal level-2 latents and horizon to 32 macro-action plans, scored with a shif ted warm-start plan by the planner&rsquo;s exact level-2 cost (0 gradient steps); and (2) a lower action decoder (~9.5 M parameters) mapping level-1/2 latents, subgoal, and macro -action to 16 primitive-action plans scored by the exact level-1 cost. Both are traine d via relaxed winner-take-all on the planner&rsquo;s costs plus imitation in 1.1-2.5 h/model on one H200 GPU including cache build. PRELIMINARY RESULTS (6 of 12 retrained models e valuated in closed loop; preregistered analysis in v2): Over 300 paired official episo des (Push-T, FourRoom, Cube, AntMaze), Proposal+Decoder reaches 73.0% pooled success v s. 52.7% for the released gradient planner (+20.3 pp, 95% CI [+13.6, +26.7]) and 56.7% for Decoder (+16.3 pp [+9.7, +22.7]). On 400 extra Push-T tasks (seeds 42, 43), ours r eaches 54.8% vs. 41.8% (+13.0 pp [+7.0, +18.9]), running 17.7x, 16.3x, 15.1x, and 2.9x faster on Push-T, FourRoom, AntMaze, and Cube.</p>]]></description>
+  </item>
 
   <item>
     <title>From Wasserstein Distances to Wasserstein Barycenters: Prediction-Space Ensembling in Set-Valued Knowledge Distillation</title>
@@ -1997,16 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mattia Ottoborgo et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
 <p>Cooking recipes are complex procedures that require not only a fluent and factual text, but also accurate timing, temperature, and procedural coherence, as well as the correct composition of ingredients. Standard training procedures are primarily based on cross-entropy and focus solely on fluency. Building on RECIPE-NLG, we investigate the use of several composite objectives and present a new topological loss that represents ingredient lists as point clouds in embedding space, minimizing the divergence between predicted and gold ingredients. Using both standard NLG metrics and recipe-specific metrics, we find that our loss significantly improves ingredient- and action-level metrics. Meanwhile, the Dice loss excels in time/temperature precision, and the mixed loss yields competitive trade-offs with synergistic gains in quantity and time. A human preference analysis supports our finding, showing our model is preferred in 62% of the cases.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Amortized Optimal Transport from Sliced Potentials</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-ai/2026.html#a2604-15114</link>
-    <guid isPermaLink="false">arxiv:2604.15114</guid>
-    <pubDate>Thu, 16 Apr 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Minh-Phuc Truong et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>We propose a novel amortized optimization method for predicting optimal transport (OT) plans across multiple pairs of measures by leveraging Kantorovich potentials derived from sliced OT. We introduce two amortization strategies: regression-based amortization (RA-OT) and objective-based amortization (OA-OT). In RA-OT, we formulate a functional regression model that treats Kantorovich potentials from the original OT problem as responses and those obtained from sliced OT as predictors, and estimate these models via least-squares methods. In OA-OT, we estimate the parameters of the functional model by optimizing the Kantorovich dual objective. In both approaches, the predicted OT plan is subsequently recovered from the estimated potentials. As amortized OT methods, both RA-OT and OA-OT enable efficient solutions to repeated OT problems across different measure pairs by reusing information learned from prior instances to rapidly approximate new solutions. Moreover, by exploiting the structure provided by sliced OT, the proposed models are more parsimonious, independent of specific structures of the measures, such as the number of atoms in the discrete case, while achieving high accuracy. We demonstrate the effectiveness of our approaches on tasks including MNIST digit transport, color transfer, supply-demand transportation on spherical data, and mini-batch OT conditional flow matching.</p>]]></description>
   </item>
 
 </channel>
