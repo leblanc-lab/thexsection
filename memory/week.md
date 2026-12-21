@@ -1,80 +1,65 @@
-# The Cross Section: rolling synthesis, week ending 2026-12-18
+# The Cross Section: rolling synthesis, week ending 2026-12-21
 
-This was a week of numbers being checked. The neutrino mass-ordering preference reached a headline 3.8σ ([arXiv:2612.18488](https://arxiv.org/abs/2612.18488)) and then spent four days being qualified: a sterile-neutrino stress test cut it below 2σ, and NuFit 7.0 showed it depends on collaboration-supplied atmospheric χ² tables. Precision theory closed two long-running puzzles. Bound-state QED explained helium's 9σ ionization-energy gap, and an independent analysis concluded MARVEL saw no Migdal events. LZ's lone event was re-fit to a lower recoil energy, which shifts every interpretation built on it. The audit of inference tooling kept producing concrete fixes. Three groups delivered the first new perturbative order for cold quark matter since 1977.
+This week the field kept re-examining its own headline numbers. The 3.8σ normal-ordering claim was taken apart by input source. The lone LZ event's recoil energy was revised downward. Two long-standing precision puzzles, helium's 9σ gap and MARVEL's Migdal claim, moved toward conventional explanations. Infrastructure advanced quickly in parallel: GPU event generation reached the one-loop layer, and cold quark matter gained its first new perturbative order since 1977. The dominant mood is consolidation. Anomalies are being stress-tested rather than multiplied.
 
 ## Running themes
 
-**Neutrino mass ordering: heating, but now heavily caveated.**
-- Beccaria et al. ([arXiv:2612.18488](https://arxiv.org/abs/2612.18488)) quote Δχ² = 14.1 for normal ordering, a nominal 3.8σ. Most of the gain comes from cross-experiment agreement on |Δm²₃₁| under normal ordering, not from JUNO's standalone reach.
-- Gonzalez-Garcia et al. ([arXiv:2612.23152](https://arxiv.org/abs/2612.23152)) add a fourth neutrino. Reactors alone then lose the ordering, and normal ordering survives below 2σ only with solar priors.
-- NuFit 7.0 ([arXiv:2612.27390](https://arxiv.org/abs/2612.27390)) finds:
-  - Δχ² = 2.1 without atmospheric data;
-  - 5.0 with its own IceCube analysis;
-  - 14.2 only when external IceCube, SK and ORCA χ² tables are added.
-- The 3.8σ is therefore conditional on three flavours and on external likelihood tables.
-- A parallel thread treats ν–nucleus interaction modelling as the dominant systematic. Dolan ([arXiv:2612.18576](https://arxiv.org/abs/2612.18576)) names it as such, and NUTMEG ([arXiv:2612.24810](https://arxiv.org/abs/2612.24810)) raises DUNE-like 68% coverage from 13% to 72%.
+**Neutrino mass ordering: the confidence behind 3.8σ is cooling.** Beccaria et al.'s 3.8σ global fit now carries two conditions.
+- Adding a sterile neutrino drops normal ordering below 2σ. Reactors alone lose the ordering, and only solar/MSW priors restore it ([arXiv:2612.23152](https://arxiv.org/abs/2612.23152)).
+- NuFit 7.0 ([arXiv:2612.27390](https://arxiv.org/abs/2612.27390)) gets Δχ² = 2.1 without atmospheric data and 5.0 with its own IceCube analysis. It reaches 14.2 only with collaboration-supplied IceCube, SK and ORCA χ² tables. It also flags >3σ internal tensions: SK reactor data on Δm²₂₁, and ORCA on |Δm²₃ℓ|.
+- On the cosmology side, a varying electron mass lifts Σmν back above the normal-ordering floor once SH0ES is included ([arXiv:2612.25025](https://arxiv.org/abs/2612.25025)).
 
-**Auditing the inference plumbing: steady and productive.** Four results this week:
-- Argüelles et al. ([arXiv:2612.17778](https://arxiv.org/abs/2612.17778)) show the marginalized L_Eff likelihood biases signal strength by 19%, rising to 2× in extreme cases. Their drop-in replacement is L_MS.
-- Kasieczka et al. ([arXiv:2612.17524](https://arxiv.org/abs/2612.17524)) use a scaling-law "kink test" to catch memorization in generative models.
-- Zhang et al. ([arXiv:2612.18791](https://arxiv.org/abs/2612.18791)) find Bayesian evidence for Taiji phase-transition signals unstable and switch to profile likelihoods.
-- Gambhir et al. ([arXiv:2612.23145](https://arxiv.org/abs/2612.23145)) and Elmer et al. ([arXiv:2612.25304](https://arxiv.org/abs/2612.25304)) offer calibrated alternatives to cut-and-count analyses and to surrogate amplitudes.
+Future digests should treat any quoted ordering σ as input-dependent.
 
-The shared direction is moving from self-audit to replacement tools.
+**LZ230616: the ground shifted under interpretations, and this thread is heating up.** NEST simulation shows that the published efficiency curve rolls off too fast at the upper edge. The most likely recoil is 230 keV (68%: 216–258), not 248 ([arXiv:2612.25030](https://arxiv.org/abs/2612.25030)). For 1 TeV endothermic inelastic DM, δ now extends to ≈190 keV. The tungsten-to-xenon yield ratio can swing ~166× with the form-factor model, which undercuts CRESST cross-checks of tuned-interference fits ([arXiv:2612.25333](https://arxiv.org/abs/2612.25333)). New model templates followed:
+- a neutrino-mass-linked inelastic model that survives solar annihilation ([arXiv:2612.27388](https://arxiv.org/abs/2612.27388))
+- ≳100 TeV higgsinos that evade solar capture ([arXiv:2612.28640](https://arxiv.org/abs/2612.28640))
 
-**Bound-state QED precision: heating, with a turning point.**
-- Liu ([arXiv:2612.26383](https://arxiv.org/abs/2612.26383)) completes the three-loop C₅₀ Lamb-shift coefficient. This removes CODATA's theory uncertainties of 0.34 kHz for H and 11 kHz for He⁺.
-- Czarnecki et al. ([arXiv:2612.29281](https://arxiv.org/abs/2612.29281)) close helium's gap (see Turning points).
-- Price ([arXiv:2612.27148](https://arxiv.org/abs/2612.27148)) extends YFS resummation to all-order collinear logs. This bears on November's YFS–KKMC radiative-return spread.
+**HVP and the ππ dispute: steady.** A unitarity-based joint fit of inelastic channels favours CMD-3 and pulls KLOE upward ([arXiv:2612.23117](https://arxiv.org/abs/2612.23117); formalism [arXiv:2612.23140](https://arxiv.org/abs/2612.23140)). The authors flag that the formalism still needs upgrades. Radiative-return generator work accumulated as entries in the generator-spread comparison:
+- SHERPA exclusive hadrons ([arXiv:2612.24786](https://arxiv.org/abs/2612.24786))
+- YFS collinear logs ([arXiv:2612.27148](https://arxiv.org/abs/2612.27148))
+- BabaYaga radiative Bhabha ([arXiv:2612.30784](https://arxiv.org/abs/2612.30784))
 
-**LZ230616 and low-mass dark-matter anomalies: reframed.**
-- Newstead et al. ([arXiv:2612.25030](https://arxiv.org/abs/2612.25030)) find LZ's published efficiency curve mis-modelled at the upper edge of the search window. The best-fit recoil moves from 248 to 230 keV.
-- For 1 TeV endothermic inelastic DM, the allowed region now reaches δ≈190 keV, which eases the squeeze toward the kinematic wall.
-- Kalhor ([arXiv:2612.25333](https://arxiv.org/abs/2612.25333)) shows tungsten/xenon yield ratios near proton–neutron cancellation can swing ~166× with the form-factor model. This weakens CRESST cross-checks of tuned-interference fits.
-- New models keep arriving:
-  - McKeen et al. ([arXiv:2612.27388](https://arxiv.org/abs/2612.27388)) tie the inelastic splitting to neutrino masses and survive the solar-annihilation constraint.
-  - Sheng et al. ([arXiv:2612.28640](https://arxiv.org/abs/2612.28640)) propose ≳100 TeV higgsinos that evade solar capture.
+**GPU-native generation: heating up.** MadGraph7 runs on GPUs and vector CPUs with neural importance sampling, about 100× faster at LO multi-jet ([arXiv:2612.27381](https://arxiv.org/abs/2612.27381)). Three days later, OpenLoops numerators ran in Pepper at 330× end-to-end, with tensor reduction still on the CPU ([arXiv:2612.31171](https://arxiv.org/abs/2612.31171)). MAGI targets Geant4 transport, with speed-ups up to 247× and a 7% deficit for decay chains ([arXiv:2612.30880](https://arxiv.org/abs/2612.30880)).
 
-**Axions and ultralight fields: steady.**
-- Li et al. ([arXiv:2612.18856](https://arxiv.org/abs/2612.18856)) close the remaining Turner window for pure proton coupling using reactor data (see Turning points).
-- Liu et al. ([arXiv:2612.18656](https://arxiv.org/abs/2612.18656)) find ICARUS atmospheric-muon limits more than 10× beyond existing ones above the muon mass.
-- On superradiance:
-  - Benabou ([arXiv:2612.23131](https://arxiv.org/abs/2612.23131)) turns self-gravity depletion of scalar clouds into a deci-hertz signal.
-  - Baryakhtar et al. ([arXiv:2612.27354](https://arxiv.org/abs/2612.27354)) show vector clouds are not depleted, so existing searches already exclude about a decade of mass around 10⁻¹³ eV.
+**First-order phase transitions: steady, with the fragility list both growing and being patched.**
+- Matched one-loop rates underestimate the magnitude of real-time decay ([arXiv:2612.28300](https://arxiv.org/abs/2612.28300)).
+- Landau-gauge calculations can flip LVK exclusions ([arXiv:2612.27343](https://arxiv.org/abs/2612.27343)).
+- Apparent percolation need not mean completion ([arXiv:2612.27476](https://arxiv.org/abs/2612.27476)).
+- On the fix side, an entropy-flux closure gets within a median 2% of WallGo, versus 21% for LTE ([arXiv:2612.31337](https://arxiv.org/abs/2612.31337)).
 
-**Phase-transition theory systematics: steady.**
-- Wang et al. ([arXiv:2612.28300](https://arxiv.org/abs/2612.28300)) find matched one-loop rates substantially underestimate real-time Langevin decay rates.
-- Feng et al. ([arXiv:2612.27343](https://arxiv.org/abs/2612.27343)) show Landau-gauge calculations can flip LVK exclusion verdicts.
-- Chen et al. ([arXiv:2612.27476](https://arxiv.org/abs/2612.27476)) show that apparent percolation need not mean completion.
+**Collider quantum tomography: shifting from demonstration to use.**
+- Unbinned per-event spin-density matrices ([arXiv:2612.27204](https://arxiv.org/abs/2612.27204))
+- τ-pair process tomography with unsuppressed dipoles ([arXiv:2612.28493](https://arxiv.org/abs/2612.28493))
+- Batell et al. ([arXiv:2612.29523](https://arxiv.org/abs/2612.29523)), who turn tt̄ signal–background interference into a CP-odd polarization observable that reaches scalars with no mass peak
 
 ## Turning points
 
-- **Helium 2³S₁ gap closed.** An mα^{15/2} term shifts ⁴He by 0.45(5) MHz against an observed gap of 0.477(53) MHz ([arXiv:2612.29281](https://arxiv.org/abs/2612.29281)). Fifth-force models motivated by that gap lose their basis.
-- **MARVEL Migdal claim refuted independently.** At least four of six events are hydrogen recoils, and the molecular loophole left by Cox et al. (12-10) is now closed ([arXiv:2612.27371](https://arxiv.org/abs/2612.27371)).
-- **LZ recoil energy revised to 230 keV.** The simulated efficiency and event likelihood are public ([arXiv:2612.25030](https://arxiv.org/abs/2612.25030)), and every prior fit needs redoing.
-- **Turner window closed for proton coupling.** Li et al. use ¹¹B* de-excitation lines and Bugey-5 data ([arXiv:2612.18856](https://arxiv.org/abs/2612.18856)). The KSVZ cosmological triangle and nearly all DFSZ benchmarks are excluded without relying on cosmology.
-- **Cold quark matter at N³LO.** A coordinated release ([arXiv:2612.26762](https://arxiv.org/abs/2612.26762), [arXiv:2612.27160](https://arxiv.org/abs/2612.27160), [arXiv:2612.27161](https://arxiv.org/abs/2612.27161)) gives the first new order since 1977. Gorda et al. is the version EOS studies will use.
+- **Helium 2³S₁ 9σ gap closed by QED.** An mα^{15/2} term and its partners shift ⁴He by 0.45(5) MHz, against an observed gap of 0.477(53) MHz ([arXiv:2612.29281](https://arxiv.org/abs/2612.29281)). This is bad news for fifth-force models built on the gap. It follows the three-loop C₅₀ Lamb-shift result, which removes CODATA theory uncertainties ([arXiv:2612.26383](https://arxiv.org/abs/2612.26383)).
+- **MARVEL Migdal claim dismantled.** At least four of the six events are hydrogen recoils, and the molecular loophole is closed ([arXiv:2612.27371](https://arxiv.org/abs/2612.27371)).
+- **N³LO cold quark-matter pressure.** A coordinated three-paper release ([arXiv:2612.26762](https://arxiv.org/abs/2612.26762), [arXiv:2612.27160](https://arxiv.org/abs/2612.27160), [arXiv:2612.27161](https://arxiv.org/abs/2612.27161)) produced the first new order since 1977. Gorda et al. ([arXiv:2612.27161](https://arxiv.org/abs/2612.27161)) is the version with an error estimate that EOS studies will use.
+- **LZ recoil revision** ([arXiv:2612.25030](https://arxiv.org/abs/2612.25030)). Every recoil-energy fit since September inherits the shift.
 
 ## Open questions
 
-- **Ordering robustness.** Watch for resolution of NuFit's two internal tensions above 3σ: SK reactor data on Δm²₂₁, and ORCA on |Δm²₃ℓ|. Watch also for whether collaborations release their atmospheric likelihoods.
-- **LZ refits.** It is unclear whether the McKeen et al. fit uses the revised 230 keV recoil. Expect refits of earlier templates.
-- **ππ / HVP.** Chanturia et al. ([arXiv:2612.23117](https://arxiv.org/abs/2612.23117)) find inelastic channels favour CMD-3 and pull KLOE upward. The authors flag that the formalism still needs upgrades.
-- **C₉: charm loop or Z′.** Both explanations beat the SM by ~7σ in a joint b→s and b→d fit ([arXiv:2612.28213](https://arxiv.org/abs/2612.28213)). R_K at LHCb Upgrade II would separate them at ~6σ.
-- **ATLAS instanton-like 3.5σ excess.** The proposed test is the D⁰→Kπ fraction per thousand signal events: ~23 if charm is always present versus ~3 if it is mass-suppressed ([arXiv:2612.25277](https://arxiv.org/abs/2612.25277)).
-- **Low αs.** C-parameter shoulder resummation at NNLL still misses Z-pole data ([arXiv:2612.25110](https://arxiv.org/abs/2612.25110)). Updated thrust and heavy-jet-mass fits confirm the low value ([arXiv:2612.24985](https://arxiv.org/abs/2612.24985)).
-- **Smaller threads to watch:**
-  - Belle II K⁺+invisible is under strain from a nearby Belle limit ([arXiv:2612.23066](https://arxiv.org/abs/2612.23066)).
-  - The 4.8σ CMB birefringence question remains open after radio-galaxy data came out consistent with both zero and the hint ([arXiv:2612.25071](https://arxiv.org/abs/2612.25071)).
-  - A varying electron mass lifts the cosmological neutrino mass back above the normal-ordering floor once SH0ES is included ([arXiv:2612.25025](https://arxiv.org/abs/2612.25025)).
+- Will LZ interpretations be redone at 230 keV with the public likelihood? It is unclear whether [arXiv:2612.27388](https://arxiv.org/abs/2612.27388) used the revised value.
+- Can the ordering preference survive without external atmospheric χ² tables, and will the ORCA and SK tensions resolve?
+- **C₉: charm loop or Z′?** Both beat the SM by ~7σ in a joint b→s/b→d fit ([arXiv:2612.28213](https://arxiv.org/abs/2612.28213)). B⁺→π⁺μμ mildly disfavours a common charm loop, and R_K at Upgrade II would separate the two at ~6σ.
+- **ATLAS 3.5σ instanton-like excess.** The proposed discriminator is the D⁰→Kπ fraction: ~23 versus ~3 per thousand signal events ([arXiv:2612.25277](https://arxiv.org/abs/2612.25277)). The question is whether ATLAS measures it.
+- **Low αs.** NNLL C-parameter shoulder resummation still misses Z-pole data ([arXiv:2612.25110](https://arxiv.org/abs/2612.25110)), while updated SCET thrust and heavy-jet-mass fits confirm the low value ([arXiv:2612.24985](https://arxiv.org/abs/2612.24985)).
+- **CMB birefringence at 4.8σ.** The radio-galaxy measurement, β = −0.3 ± 1.3° ([arXiv:2612.25071](https://arxiv.org/abs/2612.25071)), cannot discriminate.
+- **Belle II K⁺+invisible.** The narrow-resonance reading is strained by a Belle limit 7× below the reference rate ([arXiv:2612.23066](https://arxiv.org/abs/2612.23066)).
 
 ## Recurring references
 
-- **Mass ordering:** [arXiv:2612.18488](https://arxiv.org/abs/2612.18488), [arXiv:2612.23152](https://arxiv.org/abs/2612.23152), [arXiv:2612.27390](https://arxiv.org/abs/2612.27390)
-- **Inference audit:** [arXiv:2612.17778](https://arxiv.org/abs/2612.17778)
-- **LZ:** [arXiv:2612.25030](https://arxiv.org/abs/2612.25030)
-- **Migdal:** [arXiv:2612.27371](https://arxiv.org/abs/2612.27371)
-- **Helium / QED:** [arXiv:2612.29281](https://arxiv.org/abs/2612.29281), [arXiv:2612.26383](https://arxiv.org/abs/2612.26383)
-- **Dense QCD:** [arXiv:2612.27161](https://arxiv.org/abs/2612.27161)
-- **Axions:** [arXiv:2612.18856](https://arxiv.org/abs/2612.18856)
-- **ν–nucleus modelling:** [arXiv:2612.24810](https://arxiv.org/abs/2612.24810)
+- Ordering: [arXiv:2612.23152](https://arxiv.org/abs/2612.23152), [arXiv:2612.27390](https://arxiv.org/abs/2612.27390), [arXiv:2612.25025](https://arxiv.org/abs/2612.25025)
+- LZ: [arXiv:2612.25030](https://arxiv.org/abs/2612.25030), [arXiv:2612.25333](https://arxiv.org/abs/2612.25333), [arXiv:2612.27388](https://arxiv.org/abs/2612.27388), [arXiv:2612.28640](https://arxiv.org/abs/2612.28640)
+- HVP/ππ: [arXiv:2612.23117](https://arxiv.org/abs/2612.23117), [arXiv:2612.23140](https://arxiv.org/abs/2612.23140), [arXiv:2612.24786](https://arxiv.org/abs/2612.24786), [arXiv:2612.27148](https://arxiv.org/abs/2612.27148), [arXiv:2612.30784](https://arxiv.org/abs/2612.30784)
+- Bound-state QED: [arXiv:2612.29281](https://arxiv.org/abs/2612.29281), [arXiv:2612.26383](https://arxiv.org/abs/2612.26383)
+- GPU generation: [arXiv:2612.27381](https://arxiv.org/abs/2612.27381), [arXiv:2612.31171](https://arxiv.org/abs/2612.31171), [arXiv:2612.30880](https://arxiv.org/abs/2612.30880)
+- Phase transitions: [arXiv:2612.28300](https://arxiv.org/abs/2612.28300), [arXiv:2612.27343](https://arxiv.org/abs/2612.27343), [arXiv:2612.27476](https://arxiv.org/abs/2612.27476), [arXiv:2612.31337](https://arxiv.org/abs/2612.31337)
+- Tomography/interference: [arXiv:2612.29523](https://arxiv.org/abs/2612.29523), [arXiv:2612.27204](https://arxiv.org/abs/2612.27204), [arXiv:2612.28493](https://arxiv.org/abs/2612.28493)
+- Dense matter: [arXiv:2612.27161](https://arxiv.org/abs/2612.27161) (with [arXiv:2612.26762](https://arxiv.org/abs/2612.26762), [arXiv:2612.27160](https://arxiv.org/abs/2612.27160))
+- Migdal: [arXiv:2612.27371](https://arxiv.org/abs/2612.27371)
+- C₉: [arXiv:2612.28213](https://arxiv.org/abs/2612.28213)
+- Ultralight fields, a steady minor thread: [arXiv:2612.23131](https://arxiv.org/abs/2612.23131), [arXiv:2612.27354](https://arxiv.org/abs/2612.27354), [arXiv:2612.31329](https://arxiv.org/abs/2612.31329)

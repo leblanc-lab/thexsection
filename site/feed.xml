@@ -7,7 +7,81 @@
   <description>An AI-powered digest and trend analysis of hep-ex and hep-ph</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Monday, December 21, 2026</title>
+    <link>https://leblanc-lab.github.io/thexsection/digest/2026-12-21.html</link>
+    <guid isPermaLink="true">https://leblanc-lab.github.io/thexsection/digest/2026-12-21.html</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<h2 id="interference-becomes-the-signal">Interference becomes the signal</h2>
+<p>Since November&rsquo;s toponium-plus-pseudoscalar fits, and Djouadi et al.&rsquo;s MSSM follow-up on 12-09, signal–background interference has been treated as something to correct for. Brian Batell et al. <a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a> use it as a search handle instead. For a heavy scalar in tt̅, the integrated interference with gg→tt̅ is always negative, so the resonance can appear as a reduced peak, a pure dip, or nothing at all. The same interference also generates a net top/antitop polarization asymmetry, which is CP-odd and probes CP violation in the gluon coupling even when the Yukawa is CP-conserving. Feeding this into CMS&rsquo;s Run 2 tt̅ tomography, the CP-odd spin observables together with the rate cover most benchmarks at HL-LHC, including scalars that are invisible in m_tt̅. This is collider quantum tomography doing a job rather than demonstrating one. The rest of the day is mostly axions, a GPU port of OpenLoops, and a wall-velocity method that beats LTE.</p>
+<h2 id="themes">Themes</h2>
+<h3 id="axions-collider-to-pulsar">Axions, collider to pulsar</h3>
+<p>Cabo-Almeida et al. <a href="https://arxiv.org/abs/2612.29515">arXiv:2612.29515</a> recast photon+jet data, treating boosted ALP→photons as a single photon. They also project that narrow-jet hadronic searches would beat rare-B limits above 1 GeV. Guo et al. <a href="https://arxiv.org/abs/2612.30804">arXiv:2612.30804</a> and Jiao et al. <a href="https://arxiv.org/abs/2612.30029">arXiv:2612.30029</a> target photophobic couplings at HL-LHC and FCC-ee. Off-collider:
+- Sheng et al. <a href="https://arxiv.org/abs/2612.30704">arXiv:2612.30704</a> reach 0.84 fT/√Hz with a room-temperature levitated ferromagnet.
+- Liu et al. <a href="https://arxiv.org/abs/2612.31329">arXiv:2612.31329</a> run the first PTA cross-correlation search for axion-like dark matter, and it begins to exclude ALDM as all of the local dark matter at low mass.</p>
+<p>This keeps the axion thread steady after last week&rsquo;s reactor closure of the Turner window.</p>
+<h3 id="generators-move-to-gpus">Generators move to GPUs</h3>
+<p>Bothmann et al. <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a> port the OpenLoops numerator into Pepper with Kokkos. The numerator runs up to 420× faster than a single CPU core, and the end-to-end gain is 330×, excluding tensor-integral reduction, which still runs elsewhere. Three days after MadGraph7&rsquo;s GPU write-up, the one-loop layer is following, so the year&rsquo;s GPU-default bet is now reaching NLO. Monastra et al.&rsquo;s MAGI <a href="https://arxiv.org/abs/2612.30880">arXiv:2612.30880</a> goes after Geant4 transport instead, with a cVAE that replays boundary crossings. It gives speed-ups up to 247×, with a 7% deficit for decay chains.</p>
+<h3 id="wall-velocity-without-lte">Wall velocity without LTE</h3>
+<p>Carena et al. <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a> close the hydrodynamics by matching the entropy-flux jump to microscopic entropy production. In the singlet model they land within a median 2% of WallGo, against 21% for LTE, and agree on the solution type for 98.5% of points versus 62.5%. LTE is where Ou et al. found gauge dependence on 12-09, so this is a cheap fix for one entry on the phase-transition fragility list.</p>
+<h2 id="worth-a-look">Worth a look</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a></strong> (Batell et al.): Turns the interference problem into a CP observable, with sensitivity to scalars that leave no mass peak.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a></strong> (Carena et al.): Near-WallGo accuracy from one relaxation time per species, computed once per model.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30387">arXiv:2612.30387</a></strong> (Sperlich): A radiation-plus-cold standby defect in bPOL12V would have killed over 80% of ATLAS ITk Strips. A changed power sequence fixes it. Essential for anyone qualifying rad-hard ASICs.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a></strong> (Fermi-LAT): A 17-year line/box search with no signal, limits improved by up to two orders below 10 GeV, and the first halo box-feature bounds.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a></strong> (Bothmann et al.): The one-loop half of GPU event generation, validated in soft and collinear limits.</li>
+</ul>
+<h2 id="also-noted">Also noted</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.30255">arXiv:2612.30255</a></strong> <em>A Frontier de Sitter model in M theory</em> — G. Bruno De Luca et al. (hep-th). A de Sitter model built with an OpenAI model. Lean verifies only the wall vector-bundle properties; stability rests on stated EFT assumptions, which is the wrong side of the agent work&rsquo;s verifiability line.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30963">arXiv:2612.30963</a></strong> <em>Multi-phase criticality with inert doublet dark matter</em> — Kristjan Kannike et al. (hep-ph). H.E.S.S. forces a cored halo, the same escape the 20 GeV excess needed on 12-11.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.31008">arXiv:2612.31008</a></strong> <em>Calibrating on-site the nuclear recoil energy scale…</em> — T. Pardo et al. (astro-ph.IM). ANAIS-112&rsquo;s in-situ ²⁵²Cf calibration disfavours DAMA&rsquo;s energy-independent quenching factors.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30784">arXiv:2612.30784</a></strong> <em>Radiative Bhabha scattering at NLOPS accuracy…</em> — Carlo M. Carloni Calame et al. (hep-ph). A key radiative-return background enters BabaYaga, relevant to the HVP generator-spread question.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.29617">arXiv:2612.29617</a></strong> <em>Jet tagging with a single qubit</em> — Yvonne Peters et al. (hep-ph). Beats the <em>published</em> numbers of two classical taggers with 10⁴× fewer parameters. Check which taggers before celebrating.</li>
+</ul>
+<h2 id="deep-dives">Deep dives</h2>
+<h3 id="arxiv261229523-enhancing-tt-resonance-searches-with-cp-violation-and-quantum-tomography-brian-batell-et-al"><a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a> — Enhancing tt̅ Resonance Searches with CP Violation and Quantum Tomography (Brian Batell et al.)</h3>
+<p><strong>What they did.</strong> For a heavy scalar with top-loop plus dimension-5 Sgg couplings, the Breit–Wigner-shaped part of the interference is fixed by Im F and Im F̃. Both are positive above 2m_t, so over a mass window the interference is negative for any ξ_t. Interference beats the resonance-squared term whenever BR(S→gg) BR(S→tt̅) falls below a number of order 1%, which is generic. In a bin wider than Γ_S, the two CP-odd density-matrix entries behave differently:
+- C_12⁻ goes as sin2ξ_t, with resonance-squared and interference pieces of opposite sign.
+- B_3⁻ is purely interference and goes roughly as κ_tκ_gsin(ξ_g-ξ_t). It survives for a CP-even Yukawa.</p>
+<p><strong>Results.</strong> Run 2 CMS tomography errors in the 400–600 GeV bin were rescaled by event count to a 490–510 GeV window: ΔB_3⁻⁼⁰.036 now and 0.008 at HL-LHC, versus ΔC_12⁻⁼⁰.067 and 0.014. For m_S=500 GeV:
+- <strong>Benchmark 1:</strong> both asymmetries are about 5%, and B_3⁻ is largest near the &ldquo;nothingness&rdquo; contour. B_3⁻ already excludes regions with Run 2 data, while C_12⁻ cannot at 90% CL.
+- <strong>Benchmark 2:</strong> the rate dominates with Run 2 data, but the CP-odd observables lead at HL-LHC.
+- <strong>Benchmark 3 (κ_g=0):</strong> both asymmetries are numerically small, so the rate and CP-even correlations carry the sensitivity.</p>
+<p><strong>Why it matters.</strong> This turns the interference problem that recent toponium/pseudoscalar fits had to correct for into a discriminant.</p>
+<p><strong>Caveats.</strong> Everything is leading order, with higher orders assumed to act as a K-factor. There is no Higgs mixing, and EDM constraints are not applied. Pure scalars and pure pseudoscalars remain invisible to the CP-odd observables.</p>
+<h3 id="arxiv261231337-determination-of-bubble-wall-velocity-from-entropy-production-marcela-carena-et-al"><a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a> — Determination of Bubble Wall Velocity from Entropy Production (Marcela Carena et al.)</h3>
+<p><strong>What they did.</strong> LTE closes the hydrodynamics with entropy conservation. This paper instead sets the entropy-flux jump equal to the microscopically produced entropy, ΔS_hydro=ΔS_micro, which is equivalent to the scalar EoM. ΔS_micro is built per species from two limits:
+- <strong>Near-LTE:</strong> a Chapman–Enskog term with one relaxation time per species, matched to the full collision operator&rsquo;s out-of-equilibrium pressure.
+- <strong>Ballistic:</strong> a term built from the ballistic pressure.</p>
+<p>A Padé form, ΔS^NLTEΔS^ball/(ΔS^NLTE+ΔS^ball), interpolates between them. For an SM-like plasma with QCD+weak collisions, τ_t_L=19.6, τ_t_R=59.2 and τ_W/Z=128.</p>
+<p><strong>Results.</strong> In the ℤ_2 singlet model:
+- <strong>BP1:</strong> v_w=0.415 against WallGo&rsquo;s 0.421 (LTE gives 0.591).
+- <strong>BP2:</strong> 0.543 against 0.544, where LTE wrongly predicts a runaway.
+- <strong>Scan:</strong> over 2371 points, the median deviation from WallGo is 2% (LTE: 21%), and the two agree on deflagration/hybrid existence 98.5% of the time (LTE: 62.5%).</p>
+<p>The relaxation lengths exceed the wall width (LT_n≃5.4 and 3.1), so these points sit nearer the ballistic end.</p>
+<p><strong>Caveats.</strong>
+- The near-LTE term assumes weak transitions.
+- The ballistic pressure ignores scattering between reflected and incoming particles, estimated at 10–20%.
+- Soft gauge-boson emission is omitted, so results for walls with γ_w≫1 should not be trusted.
+- Taking the smallest root may not match the root real-time dynamics selects.</p>
+<p>Note that the paper does not address the gauge dependence of V_eff that co-author Ou flagged on 12-09.</p>
+<h3 id="arxiv261230387-how-bpol12v-nearly-destroyed-the-itk-strip-detector-dennis-sperlich"><a href="https://arxiv.org/abs/2612.30387">arXiv:2612.30387</a> — How bPOL12V nearly destroyed the ITk Strip detector (Dennis Sperlich)</h3>
+<p><strong>What happened.</strong> In June 2025, fully assembled petals and staves were irradiated with ⁶⁰Co to 50 Mrad and thermally cycled. During dwells the bPOL12V DC-DC converter was disabled while 11 V stayed applied for AMACStar telemetry. On the fourth cold cycle at −35 °C, 80% of module converters had failed. The output sat above 2 V instead of 1.5 V, with spikes to 6 V and 15 A stave current where 1 A was expected. The failure was reproduced on two petals and one stave in two labs.</p>
+<p>The mechanism is high-side/low-side MOSFET cross-conduction. Damage tracks cumulative time spent irradiated, cold, biased and disabled, not the number of cycles.</p>
+<p><strong>Why it was missed.</strong> Earlier campaigns either used extreme fluxes to compress a lifetime into weeks, or split neutron and X-ray damage and left bPOL12V out on the strength of its separate qualification.</p>
+<p><strong>Mitigation.</strong>
+- The enable pin is now hard-wired to the 1.4 V linear-regulator rail, removing the disabled-but-biased state.
+- Faster 48→11 V slew shortens the remaining threshold-crossing exposure per cycle: from 20 ms to 4 ms on End-of-Substructure (EoS) cards and from 9 ms to 0.48 ms on modules.
+- About 1% of units fail after ~1 min of cumulative stress, which leaves thousands of cycles. Unirradiated parts are immune.</p>
+<p><strong>Costs.</strong> Inrush current rises, a startup deadlock had to be fixed by cutting a reset trace, and isolated module resets are lost.</p>
+<p><strong>Status.</strong> A redesigned bPOL12V_FX1 exists, but about two-thirds of module converters are already built. Its adoption is still under evaluation.</p>
+<p><strong>Lesson.</strong> Qualification must stack radiation, cold and operational-state stress together.</p>
+<p><em>(Full texts for the Fermi-LAT line search, <a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a>, and the OpenLoops GPU port, <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a>, were not in today&rsquo;s input, so no entries for them.)</em></p>]]></description>
+  </item>
 
   <item>
     <title>Friday, December 18, 2026</title>
@@ -2444,80 +2518,6 @@
 - The Lamb-shift-like term is set to zero by assumption.
 - No recombination is derived.
 - The proposed HERA/LHC test compares mode numbers inferred from hadron factorial moments with transverse mode counts. The extracted text cuts off before the test is specified.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Wednesday, November 4, 2026</title>
-    <link>https://leblanc-lab.github.io/thexsection/digest/2026-11-04.html</link>
-    <guid isPermaLink="true">https://leblanc-lab.github.io/thexsection/digest/2026-11-04.html</guid>
-    <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[<h2 id="babars-measured-twice">BaBar&rsquo;s ππ, measured twice</h2>
-<p>BaBar <a href="https://arxiv.org/abs/2611.04596">arXiv:2611.04596</a> re-measures e⁺e⁻→π⁺π⁻⁽γ) with the full 460 fb⁻¹ ISR sample. This time it separates pions from muons by their angular distributions rather than by particle ID. The new analysis alone gives a_μ^ππ=525.9±3.5±3.8 (×10⁻¹⁰, 0.3–1.4 GeV). Combined with the 2009 measurement it gives 517.8 ± 2.4 ± 3.3, so the earlier BaBar result must sit well below the new one. How the paper quantifies that compatibility is the section to read. It lands the day after another slice of the τ-route isospin budget for HVP was tightened (11-03). Elsewhere, toponium gets its first NNLO cross section, and FASER closes part of the X17 parameter space.</p>
-<h2 id="themes">Themes</h2>
-<h3 id="nrqcd-at-higher-order">NRQCD at higher order</h3>
-<p>Klein et al. <a href="https://arxiv.org/abs/2611.03782">arXiv:2611.03782</a> compute the NNLO short-distance coefficient for pseudoscalar toponium and get 4.87 pb at 13 TeV. Scale uncertainties shrink roughly fourfold relative to NLO, but the Coulomb-scale dependence of the matrix elements now dominates the error. That makes the remaining uncertainty a bound-state problem, the same treatment Buccioni&rsquo;s genus-two threshold expansions (10-26) still lacked. It is also the piece the NRQCD-vs-CP-odd-Higgs reading of the CMS excess turns on. Smaller NRQCD entries: Li et al. <a href="https://arxiv.org/abs/2611.04910">arXiv:2611.04910</a> find NLO more than doubles the T_4c radiative widths, and Gong et al. <a href="https://arxiv.org/abs/2611.04981">arXiv:2611.04981</a> argue that slow convergence in J/ψ+η_c is intrinsic to the process.</p>
-<h3 id="old-signals-closed-windows">Old signals, closed windows</h3>
-<ul>
-<li><strong>X17.</strong> FASER <a href="https://arxiv.org/abs/2611.03904">arXiv:2611.03904</a> recasts its dark-photon and ALP nulls as a protophobic X17 and excludes 6×10⁻⁵&lt;ϵ_e&lt;1.2×10⁻⁴. A high-coupling window remains, which matters given September&rsquo;s finding that cosmic muons reproduce the Atomki opening-angle peaks.</li>
-<li><strong>DAMA.</strong> Heikinheimo et al. <a href="https://arxiv.org/abs/2611.04890">arXiv:2611.04890</a> add inelastic scattering, quenching variations and halo rescaling to the full NREFT. DAMA still cannot coexist with LZ, PICO-60 and CDMSlite.</li>
-<li><strong>Squarks.</strong> Agashe et al. <a href="https://arxiv.org/abs/2611.03794">arXiv:2611.03794</a> go the other way: the simplified model undercounts production, and the realistic LHC limit is 2.6–3.0 TeV.</li>
-</ul>
-<h3 id="light-ions-ordered-by-density">Light ions, ordered by density</h3>
-<p>Neeraj et al. <a href="https://arxiv.org/abs/2611.04865">arXiv:2611.04865</a> show that the CMS O–O Λ/K⁰_S shape is not set by multiplicity. Matching p–Pb at equal transverse density cuts the mismatch by ~60%, and the tension disappears only with sub-nucleonic structure. Ambrus et al. <a href="https://arxiv.org/abs/2611.05239">arXiv:2611.05239</a> find Ne/O v_2 ratios are robust across hydro and kinetic theory, while v_3 ratios are not. Both extend last week&rsquo;s push past oxygen toward Ne–Ne.</p>
-<h3 id="weak-mixing-at-low-q">Weak mixing at low Q</h3>
-<p>Huang et al. <a href="https://arxiv.org/abs/2611.03751">arXiv:2611.03751</a> propagate PREX-II/CREX to neutron radii below 1% uncertainty and extract sin²θ_W=0.231⁺⁰.016_-0.015 from COHERENT. That sits between CONUS+&rsquo;s 0.225 and the CEνNS+ν–e combination at 0.233. Serao et al. <a href="https://arxiv.org/abs/2611.04600">arXiv:2611.04600</a> warn that Ge and Xe targets leave nearly parallel blind directions for light mediators.</p>
-<h2 id="worth-a-look">Worth a look</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2611.04596">arXiv:2611.04596</a></strong>: A new pion/muon separation and an internal BaBar spread of ~8×10⁻¹⁰. (Also posted as <a href="https://arxiv.org/abs/2611.04621">arXiv:2611.04621</a>.)</li>
-<li><strong><a href="https://arxiv.org/abs/2611.03782">arXiv:2611.03782</a></strong>: The cross section any toponium-vs-scalar fit now needs, with the error budget located in the Coulomb scale.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.03904">arXiv:2611.03904</a></strong>: A collider null that bites into the X17 parameter space directly, rather than a projection.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.04865">arXiv:2611.04865</a></strong>: Uses only published data, and gives a falsifiable Ne–Ne prediction (within 3–5% of O–O).</li>
-<li><strong><a href="https://arxiv.org/abs/2611.03794">arXiv:2611.03794</a></strong>: Moves quoted squark limits by ~1 TeV. HL-LHC and FCC-hh reach estimates inherit the correction.</li>
-</ul>
-<h2 id="also-noted">Also noted</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2611.04531">arXiv:2611.04531</a></strong> <em>A New Bound on Light-by-Light Scattering in the Low-Energy Regime</em> — Aimé Matheron et al. (hep-ex). Colliding an XFEL with a high-intensity laser improves the low-energy bound by ten orders of magnitude.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.03783">arXiv:2611.03783</a></strong> <em>GUT Color-Triplet Around the Corner…</em> — Gia Dvali et al. (hep-ph). Splits Yukawas instead of masses, giving a TeV-scale long-lived triplet. It is the opposite bet to the IR-fixed M_H_c behind Allwicher&rsquo;s SU(5) flip (11-02).</li>
-<li><strong><a href="https://arxiv.org/abs/2611.04267">arXiv:2611.04267</a></strong> <em>Semiparametric Estimation of Physics Parameters and Parton Distribution Functions</em> — Huanbiao Zhu et al. (hep-ph). An influence-function debiasing removes the need for joint PDF+SMEFT refits, extending last week&rsquo;s fit-machinery thread.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.03813">arXiv:2611.03813</a></strong> <em>Presupernovae Strongly Constrain Electrophilic MeV Bosons</em> — Yu Cheng et al. (hep-ph). Progenitor-phase 511 keV injection beats supernova bounds by up to 100× at 1–3 MeV.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.04014">arXiv:2611.04014</a></strong> <em>Branching Fractions and CP-Violating Asymmetries in D =&gt; PP Decays</em> — Franco Buccella et al. (hep-ph). Charged-mode tension persists. The paper gives testable K⁰_SK⁰_S and π⁰π⁰ asymmetry predictions for the still-open charm-CPV question.</li>
-</ul>
-<h2 id="deep-dives">Deep dives</h2>
-<h3 id="arxiv261104596-a-new-precise-measurement-of-the-ee-cross-section-with-the-isr-method-at-babar-babar-collaboration"><a href="https://arxiv.org/abs/2611.04596">arXiv:2611.04596</a> — A New Precise Measurement of the e⁺e⁻→π⁺π⁻⁽γ) Cross Section with the ISR Method at BaBar (BaBar Collaboration)</h3>
-<p>The new analysis drops particle ID and separates ππγ from μμγ with template fits to |cosθ^<em>| in bins of two-track mass. Pions follow sin²θ^</em>; muons go from flat to 1+cos²θ^<em>. This allows a p_T&gt;0.1 GeV track cut instead of the 2009 analysis&rsquo;s 1 GeV/c, which retains the asymmetric topologies at large |cosθ^</em>| where the two shapes differ most. The fit uses 7.6M events from the full 460 fb⁻¹. As a validation, the muon spectrum is compared absolutely to QED and gives R_μμ=0.9920 with 0.69% total precision; the analysis was unblinded only after this check.</p>
-<p>The result is a_μ^ππ(0.3–1.4 GeV)=525.9(3.5)(3.8), against 513.3(2.2)(3.1) for 2009. The gap is 12.6×10⁻¹⁰, and the new cross section sits ~2% higher across the ρ peak. Compatibility is assessed in two ways:
-- <strong>Local scan:</strong> in 50 MeV intervals the differences are mostly &lt;2σ in the central region, and conservative systematic-correlation scenarios move these by ≤0.2σ.
-- <strong>Integrated window:</strong> over 0.6–0.8832 GeV the 2009 result is −1.4σ from 2026.</p>
-<p>The 517.8(2.4)(3.3) combination inflates uncertainties wherever local χ²&gt;1. In the same window, 2026 is +0.9σ from CMD-3, −4.2σ from KLOE and −3.0σ from BESIII. BaBar calls it consistent with τ-based estimates and recent lattice results.</p>
-<p>Caveats:
-- Below 0.5 GeV and above 1 GeV the μμ background overwhelms the signal, and the new result is not competitive with 2009. The 0.3–0.5 GeV piece reads 60.7 vs 57.6.
-- The combination therefore mixes two methods whose relative weight depends on energy.</p>
-<h3 id="arxiv261103782-toponium-hadroproduction-at-next-to-next-to-leading-order-in-nrqcd-sven-yannick-klein-et-al"><a href="https://arxiv.org/abs/2611.03782">arXiv:2611.03782</a> — Toponium hadroproduction at next-to-next-to-leading order in NRQCD (Sven Yannick Klein et al.)</h3>
-<p>The new ingredient is the NNLO QCD short-distance coefficient for gg→η_t. It uses nested soft-collinear subtraction, two-loop amplitudes and a soft-improved matching scheme. The cross section also includes:
-- NLO EW corrections,
-- Θ_t channels,
-- v² and P-wave terms,
-- associated production,
-- NNLO+RG-improved perturbative LDMEs summed over radial states.</p>
-<p>At 13 TeV the result is σ=4.87⁺⁰.63_-0.65 pb. NLO raises LO by 28% and NNLO lowers NLO by 5%. The NLO EW term is a flat −7%, driven by y_t² Higgs exchange. All other pieces are each below about 1%; only qq̅→γ^<em>/Z^</em>→Θ_t reaches ~1% below 10 TeV. The seven-point scale band narrows about fourfold relative to NLO, to ⁺⁰.5%_-3.0%. The paper warns that the small NNLO shift at μ=m_t is unrepresentative, since the correction grows above 2m_t.</p>
-<p>The error budget is now dominated by non-hard sources:
-- <strong>Coulomb scale</strong> of the LDMEs: ±12%, nearly independent of order and √(s).
-- <strong>α_s(m_Z)</strong>: ±5%, also mainly through the LDMEs.
-- <strong>m_t</strong>: ±0.8%.</p>
-<p>The authors point to N³LO S-wave LDMEs as the remedy; these already exist for the spin-triplet state.</p>
-<p>Caveat: this is a zero-width result, counting only M_tt̅&lt;2m_t. It is not yet the threshold spectrum ATLAS/CMS measure; that comparison awaits the promised finite-width Green&rsquo;s-function extension.</p>
-<h3 id="arxiv261103904-constraints-on-a-long-lived-x17-vector-boson-with-faser-faser-collaboration-et-al"><a href="https://arxiv.org/abs/2611.03904">arXiv:2611.03904</a> — Constraints on a Long-Lived X17 Vector Boson with FASER (FASER Collaboration et al.)</h3>
-<p>FASER statistically combines two existing searches:
-- <strong>Dark-photon search:</strong> 27 fb⁻¹, 0 events observed on a background of 2.3×10⁻³.
-- <strong>ALP search:</strong> 57.7 fb⁻¹, 1 event on 0.44±0.39. It uses the timing scintillator as a veto, so it covers decays after the decay volume and is orthogonal to the dark-photon search.</p>
-<p>Together they use the full magnetized region as decay volume. The reinterpretation is for a strictly protophobic vector with ϵ_n=10⁻².</p>
-<p>Production is dominated by proton bremsstrahlung, which is not suppressed despite ϵ_p=0. The form factors are evaluated at t=m_X², where both F_1 and F_2 are nonzero even though F_1(0)=0. η→Xγ and neutron bremsstrahlung at the TAN are subleading.</p>
-<p>At 17 MeV the 90% CL CLs exclusion is 2×10⁻⁸&lt;ϵ_e&lt;3×10⁻⁴. That fully covers the low-coupling window 6×10⁻⁵–1.2×10⁻⁴, which had only recently reopened after an E141 re-analysis. The high-coupling window (6×10⁻⁴–1.5×10⁻³) survives because the X decays before reaching FASER. Under an alternative model with ϵ_n=ϵ_e, the excluded range is 2×10⁻⁵&lt;ϵ&lt;1.5×10⁻⁴.</p>
-<p>Caveats:
-- The bremsstrahlung off-shell damping factor alone carries ~40% signal uncertainty.
-- The model is simplified: the small proton and axial couplings required by pion and kaon decay bounds are neglected.
-- Results are stated to be insensitive to ϵ_n within the Be-favoured range.</p>
-<p><em>(Full texts for <a href="https://arxiv.org/abs/2611.04865">arXiv:2611.04865</a> and <a href="https://arxiv.org/abs/2611.03794">arXiv:2611.03794</a> were not supplied, so no deep dive is given for them here.)</em></p>]]></description>
   </item>
 
 </channel>

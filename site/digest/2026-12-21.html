@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monday, December 21, 2026 — The Cross Section</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true},{left:'$$',right:'$$',display:true}],throwOnError:false});"></script>
+<link rel="stylesheet" href="../static/style.css">
+<link rel="alternate" type="application/rss+xml" title="The Cross Section" href="../feed.xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='none' stroke='%23ffb454' stroke-width='9'/><circle cx='50' cy='12' r='9' fill='%23ff5e78'/></svg>">
+</head>
+<body>
+<header class="masthead">
+  <div class="beamline" aria-hidden="true"></div>
+  <a class="wordmark" href="../index.html">The Cross&nbsp;<em>Section</em></a>
+  <p class="tagline">An AI-powered digest and trend analysis of hep-ex and hep-ph</p>
+  <nav>
+    <a href="../index.html">Today</a>
+    <a href="../archive.html">Back issues</a>
+    <a href="../radar.html">Radar</a>
+    <a href="../deep-dives/index.html">Deep dives</a>
+    <a href="../memory.html">Long view</a>
+    <a class="subscribe" href="https://thexsection.substack.com" target="_blank" rel="noopener">Subscribe</a>
+  </nav>
+</header>
+<main>
+
+<article class="issue">
+  <p class="kicker">Issue of</p>
+  <h1 class="issue-date">Monday, December 21, 2026</h1>
+  <div class="meta">
+    <span class="count">63 papers read</span>
+    <span class="chip">tt̄ interference as CP probe</span><span class="chip">Axions across scales</span><span class="chip">GPU one-loop generation</span><span class="chip">Wall velocity beyond LTE</span>
+  </div>
+  <h2 id="interference-becomes-the-signal">Interference becomes the signal</h2>
+<p>Since November&rsquo;s toponium-plus-pseudoscalar fits, and Djouadi et al.&rsquo;s MSSM follow-up on 12-09, signal–background interference has been treated as something to correct for. Brian Batell et al. <a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a> use it as a search handle instead. For a heavy scalar in <span class="arithmatex">\(t\bar t\)</span>, the integrated interference with <span class="arithmatex">\(gg\to t\bar t\)</span> is always negative, so the resonance can appear as a reduced peak, a pure dip, or nothing at all. The same interference also generates a net top/antitop polarization asymmetry, which is CP-odd and probes CP violation in the gluon coupling even when the Yukawa is CP-conserving. Feeding this into CMS&rsquo;s Run 2 <span class="arithmatex">\(t\bar t\)</span> tomography, the CP-odd spin observables together with the rate cover most benchmarks at HL-LHC, including scalars that are invisible in <span class="arithmatex">\(m_{t\bar t}\)</span>. This is collider quantum tomography doing a job rather than demonstrating one. The rest of the day is mostly axions, a GPU port of OpenLoops, and a wall-velocity method that beats LTE.</p>
+<h2 id="themes">Themes</h2>
+<h3 id="axions-collider-to-pulsar">Axions, collider to pulsar</h3>
+<p>Cabo-Almeida et al. <a href="https://arxiv.org/abs/2612.29515">arXiv:2612.29515</a> recast photon+jet data, treating boosted ALP→photons as a single photon. They also project that narrow-jet hadronic searches would beat rare-B limits above 1 GeV. Guo et al. <a href="https://arxiv.org/abs/2612.30804">arXiv:2612.30804</a> and Jiao et al. <a href="https://arxiv.org/abs/2612.30029">arXiv:2612.30029</a> target photophobic couplings at HL-LHC and FCC-ee. Off-collider:
+- Sheng et al. <a href="https://arxiv.org/abs/2612.30704">arXiv:2612.30704</a> reach 0.84 fT/√Hz with a room-temperature levitated ferromagnet.
+- Liu et al. <a href="https://arxiv.org/abs/2612.31329">arXiv:2612.31329</a> run the first PTA cross-correlation search for axion-like dark matter, and it begins to exclude ALDM as all of the local dark matter at low mass.</p>
+<p>This keeps the axion thread steady after last week&rsquo;s reactor closure of the Turner window.</p>
+<h3 id="generators-move-to-gpus">Generators move to GPUs</h3>
+<p>Bothmann et al. <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a> port the OpenLoops numerator into Pepper with Kokkos. The numerator runs up to 420× faster than a single CPU core, and the end-to-end gain is 330×, excluding tensor-integral reduction, which still runs elsewhere. Three days after MadGraph7&rsquo;s GPU write-up, the one-loop layer is following, so the year&rsquo;s GPU-default bet is now reaching NLO. Monastra et al.&rsquo;s MAGI <a href="https://arxiv.org/abs/2612.30880">arXiv:2612.30880</a> goes after Geant4 transport instead, with a cVAE that replays boundary crossings. It gives speed-ups up to 247×, with a 7% deficit for decay chains.</p>
+<h3 id="wall-velocity-without-lte">Wall velocity without LTE</h3>
+<p>Carena et al. <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a> close the hydrodynamics by matching the entropy-flux jump to microscopic entropy production. In the singlet model they land within a median 2% of WallGo, against 21% for LTE, and agree on the solution type for 98.5% of points versus 62.5%. LTE is where Ou et al. found gauge dependence on 12-09, so this is a cheap fix for one entry on the phase-transition fragility list.</p>
+<h2 id="worth-a-look">Worth a look</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a></strong> (Batell et al.): Turns the interference problem into a CP observable, with sensitivity to scalars that leave no mass peak.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a></strong> (Carena et al.): Near-WallGo accuracy from one relaxation time per species, computed once per model.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30387">arXiv:2612.30387</a></strong> (Sperlich): A radiation-plus-cold standby defect in bPOL12V would have killed over 80% of ATLAS ITk Strips. A changed power sequence fixes it. Essential for anyone qualifying rad-hard ASICs.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a></strong> (Fermi-LAT): A 17-year line/box search with no signal, limits improved by up to two orders below 10 GeV, and the first halo box-feature bounds.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a></strong> (Bothmann et al.): The one-loop half of GPU event generation, validated in soft and collinear limits.</li>
+</ul>
+<h2 id="also-noted">Also noted</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.30255">arXiv:2612.30255</a></strong> <em>A Frontier de Sitter model in M theory</em> — G. Bruno De Luca et al. (hep-th). A de Sitter model built with an OpenAI model. Lean verifies only the wall vector-bundle properties; stability rests on stated EFT assumptions, which is the wrong side of the agent work&rsquo;s verifiability line.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30963">arXiv:2612.30963</a></strong> <em>Multi-phase criticality with inert doublet dark matter</em> — Kristjan Kannike et al. (hep-ph). H.E.S.S. forces a cored halo, the same escape the 20 GeV excess needed on 12-11.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.31008">arXiv:2612.31008</a></strong> <em>Calibrating on-site the nuclear recoil energy scale…</em> — T. Pardo et al. (astro-ph.IM). ANAIS-112&rsquo;s in-situ ²⁵²Cf calibration disfavours DAMA&rsquo;s energy-independent quenching factors.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.30784">arXiv:2612.30784</a></strong> <em>Radiative Bhabha scattering at NLOPS accuracy…</em> — Carlo M. Carloni Calame et al. (hep-ph). A key radiative-return background enters BabaYaga, relevant to the HVP generator-spread question.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.29617">arXiv:2612.29617</a></strong> <em>Jet tagging with a single qubit</em> — Yvonne Peters et al. (hep-ph). Beats the <em>published</em> numbers of two classical taggers with 10⁴× fewer parameters. Check which taggers before celebrating.</li>
+</ul>
+<h2 id="deep-dives">Deep dives</h2>
+<h3 id="arxiv261229523-enhancing-tbar-t-resonance-searches-with-cp-violation-and-quantum-tomography-brian-batell-et-al"><a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a> — Enhancing <span class="arithmatex">\(t\bar t\)</span> Resonance Searches with CP Violation and Quantum Tomography (Brian Batell et al.)</h3>
+<p><strong>What they did.</strong> For a heavy scalar with top-loop plus dimension-5 <span class="arithmatex">\(Sgg\)</span> couplings, the Breit–Wigner-shaped part of the interference is fixed by <span class="arithmatex">\(\mathrm{Im}\,F\)</span> and <span class="arithmatex">\(\mathrm{Im}\,\tilde F\)</span>. Both are positive above <span class="arithmatex">\(2m_t\)</span>, so over a mass window the interference is negative for any <span class="arithmatex">\(\xi_t\)</span>. Interference beats the resonance-squared term whenever <span class="arithmatex">\(\mathrm{BR}(S\to gg)\,\mathrm{BR}(S\to t\bar t)\)</span> falls below a number of order 1%, which is generic. In a bin wider than <span class="arithmatex">\(\Gamma_S\)</span>, the two CP-odd density-matrix entries behave differently:
+- <span class="arithmatex">\(C_{12}^-\)</span> goes as <span class="arithmatex">\(\sin 2\xi_t\)</span>, with resonance-squared and interference pieces of opposite sign.
+- <span class="arithmatex">\(B_3^-\)</span> is purely interference and goes roughly as <span class="arithmatex">\(\kappa_t\kappa_g\sin(\xi_g-\xi_t)\)</span>. It survives for a CP-even Yukawa.</p>
+<p><strong>Results.</strong> Run 2 CMS tomography errors in the 400–600 GeV bin were rescaled by event count to a 490–510 GeV window: <span class="arithmatex">\(\Delta B_3^-=0.036\)</span> now and 0.008 at HL-LHC, versus <span class="arithmatex">\(\Delta C_{12}^-=0.067\)</span> and 0.014. For <span class="arithmatex">\(m_S=500\)</span> GeV:
+- <strong>Benchmark 1:</strong> both asymmetries are about 5%, and <span class="arithmatex">\(B_3^-\)</span> is largest near the &ldquo;nothingness&rdquo; contour. <span class="arithmatex">\(B_3^-\)</span> already excludes regions with Run 2 data, while <span class="arithmatex">\(C_{12}^-\)</span> cannot at 90% CL.
+- <strong>Benchmark 2:</strong> the rate dominates with Run 2 data, but the CP-odd observables lead at HL-LHC.
+- <strong>Benchmark 3 (<span class="arithmatex">\(\kappa_g=0\)</span>):</strong> both asymmetries are numerically small, so the rate and CP-even correlations carry the sensitivity.</p>
+<p><strong>Why it matters.</strong> This turns the interference problem that recent toponium/pseudoscalar fits had to correct for into a discriminant.</p>
+<p><strong>Caveats.</strong> Everything is leading order, with higher orders assumed to act as a K-factor. There is no Higgs mixing, and EDM constraints are not applied. Pure scalars and pure pseudoscalars remain invisible to the CP-odd observables.</p>
+<h3 id="arxiv261231337-determination-of-bubble-wall-velocity-from-entropy-production-marcela-carena-et-al"><a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a> — Determination of Bubble Wall Velocity from Entropy Production (Marcela Carena et al.)</h3>
+<p><strong>What they did.</strong> LTE closes the hydrodynamics with entropy conservation. This paper instead sets the entropy-flux jump equal to the microscopically produced entropy, <span class="arithmatex">\(\Delta S_{\rm hydro}=\Delta S_{\rm micro}\)</span>, which is equivalent to the scalar EoM. <span class="arithmatex">\(\Delta S_{\rm micro}\)</span> is built per species from two limits:
+- <strong>Near-LTE:</strong> a Chapman–Enskog term with one relaxation time per species, matched to the full collision operator&rsquo;s out-of-equilibrium pressure.
+- <strong>Ballistic:</strong> a term built from the ballistic pressure.</p>
+<p>A Padé form, <span class="arithmatex">\(\Delta S^{\rm NLTE}\Delta S^{\rm ball}/(\Delta S^{\rm NLTE}+\Delta S^{\rm ball})\)</span>, interpolates between them. For an SM-like plasma with QCD+weak collisions, <span class="arithmatex">\(\tau_{t_L}=19.6\)</span>, <span class="arithmatex">\(\tau_{t_R}=59.2\)</span> and <span class="arithmatex">\(\tau_{W/Z}=128\)</span>.</p>
+<p><strong>Results.</strong> In the <span class="arithmatex">\(\mathbb{Z}_2\)</span> singlet model:
+- <strong>BP1:</strong> <span class="arithmatex">\(v_w=0.415\)</span> against WallGo&rsquo;s 0.421 (LTE gives 0.591).
+- <strong>BP2:</strong> 0.543 against 0.544, where LTE wrongly predicts a runaway.
+- <strong>Scan:</strong> over 2371 points, the median deviation from WallGo is 2% (LTE: 21%), and the two agree on deflagration/hybrid existence 98.5% of the time (LTE: 62.5%).</p>
+<p>The relaxation lengths exceed the wall width (<span class="arithmatex">\(LT_n\simeq5.4\)</span> and 3.1), so these points sit nearer the ballistic end.</p>
+<p><strong>Caveats.</strong>
+- The near-LTE term assumes weak transitions.
+- The ballistic pressure ignores scattering between reflected and incoming particles, estimated at 10–20%.
+- Soft gauge-boson emission is omitted, so results for walls with <span class="arithmatex">\(\gamma_w\gg1\)</span> should not be trusted.
+- Taking the smallest root may not match the root real-time dynamics selects.</p>
+<p>Note that the paper does not address the gauge dependence of <span class="arithmatex">\(V_{\rm eff}\)</span> that co-author Ou flagged on 12-09.</p>
+<h3 id="arxiv261230387-how-bpol12v-nearly-destroyed-the-itk-strip-detector-dennis-sperlich"><a href="https://arxiv.org/abs/2612.30387">arXiv:2612.30387</a> — How bPOL12V nearly destroyed the ITk Strip detector (Dennis Sperlich)</h3>
+<p><strong>What happened.</strong> In June 2025, fully assembled petals and staves were irradiated with <span class="arithmatex">\(^{60}\)</span>Co to 50 Mrad and thermally cycled. During dwells the bPOL12V DC-DC converter was disabled while 11 V stayed applied for AMACStar telemetry. On the fourth cold cycle at −35 °C, 80% of module converters had failed. The output sat above 2 V instead of 1.5 V, with spikes to 6 V and 15 A stave current where 1 A was expected. The failure was reproduced on two petals and one stave in two labs.</p>
+<p>The mechanism is high-side/low-side MOSFET cross-conduction. Damage tracks cumulative time spent irradiated, cold, biased and disabled, not the number of cycles.</p>
+<p><strong>Why it was missed.</strong> Earlier campaigns either used extreme fluxes to compress a lifetime into weeks, or split neutron and X-ray damage and left bPOL12V out on the strength of its separate qualification.</p>
+<p><strong>Mitigation.</strong>
+- The enable pin is now hard-wired to the 1.4 V linear-regulator rail, removing the disabled-but-biased state.
+- Faster 48→11 V slew shortens the remaining threshold-crossing exposure per cycle: from 20 ms to 4 ms on End-of-Substructure (EoS) cards and from 9 ms to 0.48 ms on modules.
+- About 1% of units fail after ~1 min of cumulative stress, which leaves thousands of cycles. Unirradiated parts are immune.</p>
+<p><strong>Costs.</strong> Inrush current rises, a startup deadlock had to be fixed by cutting a reset trace, and isolated module resets are lost.</p>
+<p><strong>Status.</strong> A redesigned bPOL12V_FX1 exists, but about two-thirds of module converters are already built. Its adoption is still under evaluation.</p>
+<p><strong>Lesson.</strong> Qualification must stack radiation, cold and operational-state stress together.</p>
+<p><em>(Full texts for the Fermi-LAT line search, <a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a>, and the OpenLoops GPU port, <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a>, were not in today&rsquo;s input, so no entries for them.)</em></p>
+</article>
+<nav class="pager">
+  <a class="prev" href="2026-12-18.html">&larr; Friday, December 18, 2026</a>
+  
+</nav>
+
+</main>
+<footer>
+  <div class="beamline" aria-hidden="true"></div>
+  <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-21 07:24 ·
+     an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+</footer>
+<script data-goatcounter="https://thexsection.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

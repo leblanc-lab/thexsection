@@ -7,7 +7,26 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Jet tagging with a single qubit</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-29617</link>
+    <guid isPermaLink="false">arxiv:2612.29617</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yvonne Peters et al.</dc:creator>
+    <description><![CDATA[<p>The authors build a data re-uploading single-qubit circuit. Each constituent is boosted to the jet rest frame and expressed in the eigenbasis of the momentum tensor Θ = Σ eᵢ nᵢnᵢᵀ, with eigenvector signs fixed by the third energy-flow moment. It then acts as an SU(2) rotation with angle ∝ eᵢ = Eᵢ/m_J about an axis g(ñ) that is quadratic in direction and trainable (27 parameters per layer). Constituents are ordered by azimuth about ê₃. This ordering places collinear particles adjacent, so their rotations commute and merge, which makes each layer IRC safe. Soft particles drop out because their rotation reduces to the identity, and energy ordering would break collinear safety.</p>
+<p>On the ATLAS open boosted-top dataset (R=1.0, Soft-Drop, with pile-up):
+- The nominal L=3 model (107 parameters) reaches AUC 0.914 and Rej₅₀ 37.8, compared with the published EFN (0.894, 23.8, about 959k parameters) and ResNet50 (0.872).
+- The IRC-safe L=1 model (8 parameters) reaches AUC 0.843.</p>
+<p>On the EnergyFlow quark–gluon dataset, the nominal model reaches 0.868, against 0.882 for EFN and 0.891 for PFN. Both configurations beat the reimplemented QTTN, QGNN and 1P1Q baselines.</p>
+<p>Caveats:
+- <strong>Training-set size.</strong> The classical numbers are published values from training on roughly 10⁶–10⁷ jets, while the circuit used 10⁵. Stronger classical taggers on the ATLAS set remain 0.023–0.047 ahead.
+- <strong>IRC safety.</strong> The nominal model is not IRC safe because the J gate encodes multiplicity N.
+- <strong>No quantum advantage, by the authors&rsquo; own statement.</strong> The model is classically simulable at linear cost.
+- <strong>Hardware robustness is largely trivial.</strong> In the noise study, the &ldquo;merged&rdquo; execution compiles the whole circuit to two √X gates. The unmerged execution (about 352 √X gates per jet) loses only 0.0011 in AUC, but this is from a noise model, not real hardware.</p>
+<p>For substructure, the most transferable piece is arguably the representation rather than the quantum framing: an extremely compact, per-layer IRC-safe, non-commutative energy-weighted product over an azimuthally ordered rest-frame point cloud.</p>]]></description>
+  </item>
 
   <item>
     <title>Semi-visible Emerging Jets from Natural Quirks</title>
@@ -3995,16 +4014,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">The ATLAS Collaboration</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (flavour tagging, jet flavour, jet identification) — abstract only, not yet read for a briefing.</em></p>
 <p>This paper presents the performance of the identification of jets containing b-hadrons (b-jets) for the GN2 algorithm, a transformer-based model for jet flavour tagging, using data collected by the ATLAS detector at the LHC. The analysis uses proton-proton collision data recorded in 2022 and 2023 at a centre-of-mass energy of √(s) = 13.6 TeV, corresponding to an integrated luminosity of 56 fb⁻¹. The b-jet identification efficiency and jet flavour composition are extracted simultaneously from a sample enriched in top-quark pair events (tt̅). This efficiency is measured as a function of the jet transverse momentum in the range of 20-400 GeV and across six intervals of cumulative efficiency as derived in simulated tt̅ events: [100%, 90%], [90%, 85%], [85%, 77%], [77%, 70%], [70%, 65%], and [65%, 0%]. The GN2 algorithm demonstrates significant performance improvements over its predecessor DL1d, achieving up to a factor of two (three) higher rejection of light-flavour (charm-flavour) jets at the same b-jet efficiency. The measured efficiencies in data are compared with simulation to derive correction factors ranging from 0.9 to 1.3. The total uncertainty is around 1% for jets with transverse momentum larger than 60 GeV in the [65%, 0%] interval of cumulative efficiency.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Event-axis TMD measurements in e⁺e⁻ and SIDIS</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-02438</link>
-    <guid isPermaLink="false">arxiv:2607.02438</guid>
-    <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Daniel Diaz Fernandez et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (thrust axis) — abstract only, not yet read for a briefing.</em></p>
-<p>Transverse-momentum-dependent (TMD) fragmentation in e⁺e⁻ collisions can be studied by measuring hadrons with respect to the thrust axis, and has been measured at Belle. This provides a complementary way to extract TMD fragmentation functions, avoiding the need to disentangle the two TMD fragmentation functions that enter conventional back-to-back hadron-pair measurements. Starting from the established factorization theorems for this observable, we complete the operator-level formulation of the soft ingredients and perform one-loop checks using the δ-regulator. We also extend existing results for 1-jettiness factorization in semi-inclusive deep-inelastic scattering (SIDIS), where analogous measurements give access to the TMD parton distribution functions of the incoming hadron. For phenomenology, we discuss the nonperturbative effects and propose a model that captures both the event-shape dependence and correlations between the event-shape and transverse-momentum measurements. We resum the transverse-momentum and thrust logarithms, explore several schemes for treating the latter, and implement it in artemide. As a first validation, we compare to simulated e⁺e⁻ data from Pythia8.3. We find that the proposed nonperturbative model is flexible enough to describe the simulated data, with fitted parameters of the expected size in powers of Λ_QCD/Q. In this test, the resummation of the logarithms of q_T/(τQ) appears to have little impact on the fit quality, but changes the fit parameters.</p>]]></description>
   </item>
 
 </channel>
