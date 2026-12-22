@@ -7,7 +7,27 @@
   <description>Computer vision and pattern recognition</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Embodied Drone Tracking in the Wild: Benchmark and Baseline</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-31889</link>
+    <guid isPermaLink="false">arxiv:2612.31889</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jingyu Zhang et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Jingyu Zhang) — original abstract; no AI summary.</em></p>
+<p>Embodied drone tracking requires a drone agent to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer broad views and flexible altitude adjustment, yet target motion and interrupted visibility make this perception-control coupling challenging. Existing benchmarks provide limited coverage of substantial target elevation changes and complex occlusions. We introduce the Embodied Drone Tracking Benchmark (EDT-Bench), built on UnrealZoo to address this gap. It supports language, point, bounding box, mask, and template initialization across diverse environments. Across 96 scenes, EDT-Bench contains 4,496 expert&ndash;perturbed pairs and 1,024 test reference flights, totaling 10,016 trajectories and 2,078,438 frames. We further propose EDT, a baseline built on frozen SAM2 representations. Its action head uses spatial features and compressed memory to predict waypoints, supervised by relative pose and velocity. A unified closed-loop protocol tests robustness at varying difficulty, including long occlusions, and generalization across scenes and target categories. In the matched box-prompt comparison, EDT outperforms the baselines on all four metrics, reaching 67.68% success. Together, EDT-Bench and EDT offer training and evaluation resources alongside a reference baseline for multi-prompt embodied drone tracking under diverse targets and complex scenarios.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2026.html#a2612-33411</link>
+    <guid isPermaLink="false">arxiv:2612.33411</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maoqi Liu et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Test-time transformations can expose discriminative content, but they may also remove the target object or emphasize spurious regions. Existing VLM test-time adaptation methods commonly use confidence both to select views and to supervise adaptation through their aggregate prediction. Confidence can rank observations for evidence construction, but it does not specify how their potentially conflicting class support should guide adaptation; aggregation further removes this observation-level structure. We therefore introduce Selective Evidence-Guided Low-Rank Optimal Transport (SELOT), which constructs evidence before using it to adapt the classifier. SELOT first selects views by predictive entropy and fixes reference-view-anchored candidate support, then uses a view-to-candidate transport plan to steer normalized text prototypes through a shared low-dimensional spectral code. Both pretrained encoders remain frozen. Under a matched five-dataset control, structured transport improves over marginal-entropy steering by 1.30 accuracy points, with lower calibration error and fewer harmful changes to initially correct predictions. SELOT is evaluated on ImageNet distribution shifts and ten fine-grained datasets; on ImageNet-A with ViT-B/16, it reduces peak memory by 88.4% and latency by 29.1% relative to TPT. Code will be released at https://github.com/Estrellajer/SELOT.</p>]]></description>
+  </item>
 
   <item>
     <title>SampleVGGT: Breaking the Eviction Bias for Accurate and Efficient Long-Horizon Visual Geometry Streaming</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Debojyoti Ghosh et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (topological clustering) — original abstract; no AI summary.</em></p>
 <p>Accurate waste classification is vital for achieving sustainable waste management and reducing the environmental footprint of urbanization. Misclassification of recyclable materials contributes to landfill accumulation, inefficient recycling, and increased greenhouse gas emissions. To address these issues, this study introduces HybridSOMSpikeNet, a hybrid deep learning framework that integrates convolutional feature extraction, differentiable self-organization, and spiking-inspired temporal processing to enable intelligent and energy-efficient waste classification. The proposed model employs a pre-trained ResNet-152 backbone to extract deep spatial representations, followed by a Differentiable Soft Self-Organizing Map (Soft-SOM) that enhances topological clustering and interpretability. A spiking neural head accumulates temporal activations over discrete time steps, improving robustness and generalization. Trained on a ten-class waste dataset, HybridSOMSpikeNet achieved a test accuracy of 97.39%, outperforming several state-of-the-art architectures while maintaining a lightweight computational profile suitable for real-world deployment. Beyond its technical innovations, the framework provides tangible environmental benefits. By enabling precise and automated waste segregation, it supports higher recycling efficiency, reduces contamination in recyclable streams, and minimizes the ecological and operational costs of waste processing. The approach aligns with global sustainability priorities, particularly the United Nations Sustainable Development Goals (SDG 11 and SDG 12), by contributing to cleaner cities, circular economy initiatives, and intelligent environmental management systems.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Split-Fuse-Transport: Annotation-Free Saliency via Dual Clustering and Optimal Transport Alignment</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2510-17484</link>
-    <guid isPermaLink="false">arxiv:2510.17484</guid>
-    <pubDate>Mon, 20 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Muhammad Umer Ramzan et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>Salient object detection (SOD) aims to segment visually prominent regions in images and serves as a foundational task for various computer vision applications. We posit that SOD can now reach near-supervised accuracy without a single pixel-level label, but only when reliable pseudo-masks are available. We revisit the prototype-based line of work and make two key observations. First, boundary pixels and interior pixels obey markedly different geometry; second, the global consistency enforced by optimal transport (OT) is underutilized if prototype quality is weak. To address this, we introduce POTNet, an adaptation of Prototypical Optimal Transport that replaces POT&rsquo;s single k-means step with an entropy-guided dual-clustering head: high-entropy pixels are organized by spectral clustering, low-entropy pixels by k-means, and the two prototype sets are subsequently aligned by OT. This split-fuse-transport design yields sharper, part-aware pseudo-masks in a single forward pass, without handcrafted priors. Those masks supervise a standard MaskFormer-style encoder-decoder, giving rise to AutoSOD, an end-to-end unsupervised SOD pipeline that eliminates SelfMask&rsquo;s offline voting yet improves both accuracy and training efficiency. Extensive experiments on five benchmarks show that AutoSOD outperforms unsupervised methods by up to 26% and weakly supervised methods by up to 36% in F-measure, further narrowing the gap to fully supervised models.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Moto: Latent Motion Token as the Bridging Language for Learning Robot Manipulation from Videos</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-cv/2025.html#a2412-04445</link>
-    <guid isPermaLink="false">arxiv:2412.04445</guid>
-    <pubDate>Thu, 16 Oct 2025 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yi Chen et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (Yi Chen) — original abstract; no AI summary.</em></p>
-<p>Recent developments in Large Language Models pre-trained on extensive corpora have shown significant success in various natural language processing tasks with minimal fine-tuning. This success offers new promise for robotics, which has long been constrained by the high cost of action-labeled data. We ask: given the abundant video data containing interaction-related knowledge available as a rich &ldquo;corpus&rdquo;, can a similar generative pre-training approach be effectively applied to enhance robot learning? The key challenge is to identify an effective representation for autoregressive pre-training that benefits robot manipulation tasks. Inspired by the way humans learn new skills through observing dynamic environments, we propose that effective robotic learning should emphasize motion-related knowledge, which is closely tied to low-level actions and is hardware-agnostic, facilitating the transfer of learned motions to actual robot actions. To this end, we introduce Moto, which converts video content into latent Motion Token sequences by a Latent Motion Tokenizer, learning a bridging &ldquo;language&rdquo; of motion from videos in an unsupervised manner. We pre-train Moto-GPT through motion token autoregression, enabling it to capture diverse visual motion knowledge. After pre-training, Moto-GPT demonstrates the promising ability to produce semantically interpretable motion tokens, predict plausible motion trajectories, and assess trajectory rationality through output likelihood. To transfer learned motion priors to real robot actions, we implement a co-fine-tuning strategy that seamlessly bridges latent motion token prediction and real robot control. Extensive experiments show that the fine-tuned Moto-GPT exhibits superior robustness and efficiency on robot manipulation benchmarks, underscoring its effectiveness in transferring knowledge from video data to downstream visual manipulation tasks.</p>]]></description>
   </item>
 
 </channel>

@@ -36,17 +36,50 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">720 papers</span>
-  <span class="count">620 days</span>
+  <span class="count">722 papers</span>
+  <span class="count">621 days</span>
   <span class="count">since 2010</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 <nav class="years" aria-label="By year">
-  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">165</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
+  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">167</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
 </nav>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    Tuesday, December 22, 2026
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-31889">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.31889" target="_blank" rel="noopener">arXiv:2612.31889</a>
+      
+      <a class="permalink" href="#a2612-31889" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Embodied Drone Tracking in the Wild: Benchmark and Baseline</h3>
+    <p class="byline">Jingyu Zhang et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (Jingyu Zhang) — original abstract; no AI summary.</em></p>
+<p>Embodied drone tracking requires a drone agent to follow a moving target while actively controlling its viewpoint and avoiding obstacles. Drones offer broad views and flexible altitude adjustment, yet target motion and interrupted visibility make this perception-control coupling challenging. Existing benchmarks provide limited coverage of substantial target elevation changes and complex occlusions. We introduce the Embodied Drone Tracking Benchmark (EDT-Bench), built on UnrealZoo to address this gap. It supports language, point, bounding box, mask, and template initialization across diverse environments. Across 96 scenes, EDT-Bench contains 4,496 expert&ndash;perturbed pairs and 1,024 test reference flights, totaling 10,016 trajectories and 2,078,438 frames. We further propose EDT, a baseline built on frozen SAM2 representations. Its action head uses spatial features and compressed memory to predict waypoints, supervised by relative pose and velocity. A unified closed-loop protocol tests robustness at varying difficulty, including long occlusions, and generalization across scenes and target categories. In the matched box-prompt comparison, EDT outperforms the baselines on all four metrics, reaching 67.68% success. Together, EDT-Bench and EDT offer training and evaluation resources alongside a reference baseline for multi-prompt embodied drone tracking under diverse targets and complex scenarios.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-33411">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.33411" target="_blank" rel="noopener">arXiv:2612.33411</a>
+      
+      <a class="permalink" href="#a2612-33411" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Evidence First, Adapt Second: Selective Evidence-Guided Low-Rank Optimal Transport for Test-Time Adaptation of Vision-Language Models</h3>
+    <p class="byline">Maoqi Liu et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Test-time transformations can expose discriminative content, but they may also remove the target object or emphasize spurious regions. Existing VLM test-time adaptation methods commonly use confidence both to select views and to supervise adaptation through their aggregate prediction. Confidence can rank observations for evidence construction, but it does not specify how their potentially conflicting class support should guide adaptation; aggregation further removes this observation-level structure. We therefore introduce Selective Evidence-Guided Low-Rank Optimal Transport (SELOT), which constructs evidence before using it to adapt the classifier. SELOT first selects views by predictive entropy and fixes reference-view-anchored candidate support, then uses a view-to-candidate transport plan to steer normalized text prototypes through a shared low-dimensional spectral code. Both pretrained encoders remain frozen. Under a matched five-dataset control, structured transport improves over marginal-entropy steering by 1.30 accuracy points, with lower calibration error and fewer harmful changes to initially correct predictions. SELOT is evaluated on ImageNet distribution shifts and ten fine-grained datasets; on ImageNet-A with ViT-B/16, it reduces peak memory by 88.4% and latency by 29.1% relative to TPT. Code will be released at https://github.com/Estrellajer/SELOT.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -3158,7 +3191,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-22 07:41 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-22 09:09 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

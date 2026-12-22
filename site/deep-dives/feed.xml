@@ -7,7 +7,67 @@
   <description>The standout papers, read in full</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>The weak charge of the proton at two loops</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-35074</link>
+    <guid isPermaLink="false">arxiv:2612.35074</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Andrzej Czarnecki et al.</dc:creator>
+    <description><![CDATA[<p><em>Abstract only.</em> Two-loop matching onto the low-energy EFT gives <strong>Q_W^p = 0.0712 ± 0.0005 ± 0.0006</strong>. The calculation then runs to 2 GeV at NLL with QCD and takes hadronic matrix elements from lattice QCD and dispersion relations. Relative to the one-loop formula P2 uses, the two-loop terms raise Q_W^p by <strong>1.2×10⁻³</strong>. That shift is six times the uncertainty quoted for the formula and about the size of P2&rsquo;s 1.8% goal. It raises the extracted sin²θ_W by <strong>3×10⁻⁴</strong>, against a stated target precision of 0.14%.</p>
+<p>Why it matters: the SM reference point for P2 moves by roughly one experimental error before any data exist. Any low-Q² sin²θ_W comparison built on the one-loop expression is now stale. Caveat: the error budget is hadronic. The first uncertainty is dominated by the γZ box and the second comes from the parity-violating γγ box. Combined in quadrature they give about 8×10⁻⁴, which is itself a large fraction of the shift. Without the full text, the inputs and scheme choices cannot be checked.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Global analysis of neutrino oscillations and mass ordering in the light of JUNO</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-34662</link>
+    <guid isPermaLink="false">arxiv:2612.34662</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Francesco Capozzi et al.</dc:creator>
+    <description><![CDATA[<p>The fit finds normal ordering (NO) preferred over inverted ordering (IO) at 3.9σ (Δχ² = 15.3). Most of that is synergy rather than additive evidence:
+- ALL−JUNO alone gives Δχ² = 7.4.
+- JUNO standalone gives 0.4, with best-fit continuous α = +0.35.
+- The two together roughly double the sum, because their |Δm²| values align in NO and separate in IO.</p>
+<p>The permuted fit sequences show the following:
+- SolRea+Atmos already reaches 3.0σ, and adding JUNO takes it to 3.7σ.
+- SolRea+JUNO alone mildly prefers IO (−0.7σ).
+- Adding accelerator appearance data never helps and sometimes hurts, which reflects the T2K–NOvA tension.</p>
+<p>Per experiment, IceCube and NOvA align with JUNO in NO, while T2K and, to a lesser degree, SK-atm align better in IO. The authors therefore warn against reading the ordering off JUNO plus any single experiment.</p>
+<p>Other results:
+- |Δm²| is measured to 0.6% and δm² to 1.0%.
+- sin δ &lt; 0 at 1.4σ.
+- JUNO alone sees θ₁₃ &gt; 0 at 3.1σ.</p>
+<p>Caveats the authors flag:
+- A δm² tension above 2σ, both between solar and long-baseline reactor data (SNO+ and SK-reactor pull high) and between SolRea and JUNO. They call it a &ldquo;sobering reminder&rdquo; that fluctuations of that size occur.
+- Possible percent-level energy-reconstruction biases in water-based detectors, which would shift |Δm²|.
+- The fit is three-flavour only.
+- Preliminary IceCube, SK-atm and KM3NeT updates and the MINOS reanalysis are excluded.</p>
+<p>The results agree with NuFit 7.0 and Beccaria et al. to a fraction of σ, except that the θ₂₃ octant differs from the latter at about 1σ.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Full-colour parton showers on a quantum computer</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-35013</link>
+    <guid isPermaLink="false">arxiv:2612.35013</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jack Y. Araz et al.</dc:creator>
+    <description><![CDATA[<p>A single unitary, built from the colour register, an empty candidate-gluon register and a flag qubit, generates both soft-gluon emission and full-colour Sudakov evolution. Each mid-circuit flag measurement yields a unit-weight shower history, as a quantum trajectory of the Lindblad equation. By Schur&rsquo;s lemma, each radiating colour line reduces to one rotation with angle √Δt·w_ℓ·√C_F, and that angle carries all the kinematic dependence. Resources:
+- The register needs 4N+5 qubits.
+- An attempt with n gluons present costs 120n+3 two-qubit gates, so a full shower&rsquo;s gate count grows <strong>quadratically</strong> with N, against exponential growth of the colour space.</p>
+<p>On IBM Phoenix, with circuits of 434–1,032 two-qubit gates:
+- <strong>Two-gluon probability:</strong> 0.568 ± 0.012, against 0.569 noiseless.
+- <strong>String effect:</strong> the q–q̄ share opposite g₁ is 0.275 ± 0.008, against 0.275 in full colour. Leading colour is disfavoured at 2.6σ, and the raw share already sits 6.7σ below the no-signal value.
+- <strong>Colour-state dependence:</strong> two colour states of the same four partons give third-emission probabilities of 0.573 versus 0.200.
+- <strong>Colour mixing without emission:</strong> outer correlators of the initially factorised singlet-pair state grow from 0 to about 0.14 after one no-emission attempt and about 0.32 after two. At leading colour they stay exactly zero.</p>
+<p>Caveats:
+- The setup is soft-only, with no recoil.
+- At Δt = 0.1 the finite-step error exceeds the data errors, so comparisons are to the circuit rather than the continuum (P(3) = 0.133 versus 0.208).
+- Post-selection leaves about 14–17% of shots, falling to 0.4–0.9% by the third attempt.
+- Mitigation depends on classically simulable references. Assigning those references their leading-colour values flips the multiplicity test to disfavour full colour at 4.6σ, though the angular shares are robust to this.
+- Twenty gluons would need 85 qubits and about 2.4×10⁴ gates, which likely means error correction.</p>
+<p><em>(Full text for the GRAVITY+ and Mroczek picks was not supplied, so they are omitted here.)</em></p>]]></description>
+  </item>
 
   <item>
     <title>Enhancing tt̅ Resonance Searches with CP Violation and Quantum Tomography</title>
@@ -3024,7 +3084,7 @@
 - <strong>Molecular content not quantified.</strong> The paper does not report a B_s⁰π⁰ width. That is today&rsquo;s discriminating number against Albaladejo et al. and Sánchez-Illana et al. It also gives no explicit compositeness, despite promising to quantify the admixture.
 - <strong>Radiative widths may be mislabeled.</strong> The quoted 58/55 keV values come from the Table 4 rows for B&rsquo;_s1(1P). The B_s1(1P) rows, which correspond to the state assigned to 5747 in Table 3, give 50.9/34.6 keV.
 - <strong>Bare-state wavefunctions.</strong> All radiative widths use quark-model wavefunctions, not the dressed ones.
-- <em><em>B_s2^</em> width is a fit, not a test.</em>* The ³P_0 strength γ_0 was fitted to the B_s2^*(5840) width, so reproducing its 1.5 MeV is not an independent check.
+- <em><em>B_s2^</em> width is a fit, not a test.</em><strong>The ³P_0 strengt</strong>γ_0 was fitted to the B_s2^*(5840) width, so reproducing its 1.5 MeV is not an independent check.
 - <strong>Residual offset.</strong> The 0⁺ still misses by ~30 MeV.</p>]]></description>
   </item>
 
@@ -3966,36 +4026,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ahmed Bellagroudi et al.</dc:creator>
     <description><![CDATA[<p>Bellagroudi and Fassi ask a post-discovery question: given a t t̄ resonance, can dilepton spin correlations separate a CP-odd 2HDM pseudoscalar A (0⁻, spin-singlet ¹S₀, iγ₅ vertex) from a leptophobic topcolor Z′ (1⁻, chiral vector)? Using MadGraph+Pythia+Delphes with matrix-element spin-preserving decays and neutrino-weighting reconstruction, they find a parton-level helicity-correlation gap Δc_hel≃0.43 (A: +0.33, Z′: −0.08), nearly mass-independent, surviving reconstruction with dilution ≈0.66. Normalizing A to CMS HIG-22-013 coupling limits and rate-matching Z′ so the test probes spin structure, the LO t t̄-only baseline gives 2.27σ (400 GeV) and 2.74σ (800 GeV) at 3000 fb⁻¹, using a 4×4 (c_hel, c_han) template likelihood. Reverse non-nested direction agrees; equal-yield tests give 1.86 and 2.70σ (confirming 800 GeV is shape-driven); profiling a Gaussian-constrained SM c_hel nuisance yields 2.07/2.63σ (optimistic) down to 1.67/2.26σ. A g⁴-mapped scan places 5σ at couplings ~22%/16% above reference.</p>
 <p>Why it matters: this makes the toponium-vs-scalar interpretation debate quantitative, showing spin correlations can in principle assign resonance spin/parity where a rate excess cannot. The 800 GeV point is the cleanest demonstration; 400 GeV is intrinsically fragile because the near-threshold SM continuum is itself spin-singlet/pseudoscalar-like (the same physics driving threshold entanglement enhancement), and 1500 GeV is unreachable (~12 events). Honest caveats abound: LO normalization, fixed on-shell widths, no non-t t̄ backgrounds, and — critically — omitted signal–continuum interference, plus a single-mode &ldquo;bracket&rdquo; nuisance rather than a proper mass-dependent sideband fit.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Heavy Higgsino Interpretation of the LZ Event</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-09385</link>
-    <guid isPermaLink="false">arxiv:2609.09385</guid>
-    <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Kevin Langhoff</dc:creator>
-    <description><![CDATA[<p>Langhoff performs a 2D likelihood fit of pure-higgsino inelastic scattering to the LZ 248 keV recoil plus the empty high-energy sideband (350–675 keV), then folds in recomputed IceCube solar-capture bounds. The data alone prefer a light branch, m_χ≈(240,450) GeV, but that region is excluded by solar capture (which sets a floor on the splitting δ via neutrinos from captured-higgsino annihilation). The thermal higgsino at 1.1 TeV overfills the sideband (N_SB≳2, Δχ² up to 11). The only corner consistent with the event, the empty sideband <em>and</em> solar capture is m_χ≈(10⁵,10⁶⁾ GeV with δ≈(330,480) keV — where DM dilution (ρ∝1/m_χ) forces small δ and the sideband/ROI event ratio lands near 0.8–1 (versus ∼0.1 light, ≳15 thermal), a testable prediction. Such a heavy higgsino cannot arise from freeze-out, so he builds a proof-of-concept: freeze-out during early matter domination reheating to T_RH≈1 TeV, tied to the μ term via a Kim-Nilles mechanism that also solves strong CP.</p>
-<p>Why it matters: it closes today&rsquo;s headline arc — the ordinary thermal reading is dead, and survival demands a 10⁷ GeV gaugino scale plus a bespoke cosmology, connecting a direct-detection anomaly to axion/strong-CP physics. Caveats are frank: the Δχ² contours are a &ldquo;heuristic guide&rdquo; only, the heavy point is not the best fit, results depend on LMC-tail halo modeling, solar-capture curves bracket limiting behavior rather than a precise bound, and the model needs a tuned axion misalignment (θ≲0.05).</p>]]></description>
-  </item>
-
-  <item>
-    <title>Nucleon Strong-Interaction Size from Charmonium Photoproduction</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-09318</link>
-    <guid isPermaLink="false">arxiv:2609.09318</guid>
-    <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Xiangdong Ji et al.</dc:creator>
-    <description><![CDATA[<p>Ji, Joosten, Meziani, and Pefkou extract the nucleon&rsquo;s overall strong-interaction radius by combining world near-threshold J/ψ photoproduction data (GlueX, Hall C, CLAS12) with a recent Bayesian quark-sector GFF analysis. Fitting the differential cross sections in a holographic-QCD model — A_g(t) dipole, C_g(t) tripole, B_g=0 — yields the gluon stress-energy form factors (χ²/ndf=1.005 after dropping the lowest GlueX energy bin). Energy-momentum conservation then relates the total A,C form factors to the scalar (trace-anomaly) color-field distribution G^s(t), whose Breit-frame radius is ⟨r_s²⟩¹/2=0.94±0.09 fm — larger than the PDG charge radius (0.8409 fm) and larger than the mass radius, defining a gluonic &ldquo;skin&rdquo; analogous to the neutron skin in ²⁰⁸Pb.</p>
-<p>Why it matters: it delivers a clean, quotable first experimental number for the nucleon&rsquo;s strong-interaction extent, mapping the color field that generates most of the nucleon mass rather than its charge. The ordering (strong &gt; charge &gt; mass) agrees with lattice and dispersive determinations cited. Caveats are stated plainly: the identification of the photoproduction amplitude with the gluonic SET is framework-dependent (open-charm and alternative production mechanisms may contaminate), B_g=0 is an assumption, and the result inherits both statistical and model uncertainty. SoLID and EIC/ePIC are projected to improve precision by up to an order of magnitude.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Can Elastic Neutrino Scattering Account for the LZ230616 Event?</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-10504</link>
-    <guid isPermaLink="false">arxiv:2609.10504</guid>
-    <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ayan Chattaraj et al.</dc:creator>
-    <description><![CDATA[<p>Chattaraj et al. systematically test whether coherent elastic neutrino–nucleus scattering (CEνNS) can produce the 248 keV LZ recoil. Kinematics alone require E_ν≳118 MeV, killing solar and DSNB fluxes; only atmospheric neutrinos reach that energy, but their SM rate in the signal bin (225–271 keV) is R_I≃2×10⁻⁶ events. Introducing BSM scalar or vector mediators tuned to give one signal-region event overshoots the low-energy bins by 𝒪(10⁵⁾ events — six orders of magnitude above background — so the R_I=1 contour sits entirely inside the R_II-excluded region. Exotic monochromatic fluxes fare no better: DM annihilation (χχ→νν̅) requires ⟨σv⟩≳10⁻¹⁸ cm³/s and DM decay τ_χ≲10¹⁵ s, both far past existing bounds, while overpopulating low-recoil bins by hundreds of events. PBH evaporation is worst: the exponentially soft Hawking spectrum gives R_II/R_I∼10⁴–10²³ and demands f_PBH≳95, exceeding the total DM density.</p>
-<p>Why it matters: the useful null of the day. The broad recoil spectrum inherent to <em>elastic</em> scattering is fundamentally incompatible with an isolated high-energy feature, reinforcing that the LZ event demands an inelastic/threshold mechanism (higgsino, exothermic DM). Caveat: the analysis is deliberately restricted to elastic channels — inelastic neutrino processes and atmospheric-neutrino upscattering (their ref. [29]) are outside scope.</p>]]></description>
   </item>
 
 </channel>
