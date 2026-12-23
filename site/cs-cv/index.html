@@ -36,17 +36,50 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">722 papers</span>
-  <span class="count">621 days</span>
+  <span class="count">724 papers</span>
+  <span class="count">622 days</span>
   <span class="count">since 2010</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 <nav class="years" aria-label="By year">
-  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">167</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
+  <a href="2026.html" class="current" aria-current="page">2026 <span class="n">169</span></a><a href="2025.html">2025 <span class="n">135</span></a><a href="2024.html">2024 <span class="n">91</span></a><a href="2023.html">2023 <span class="n">66</span></a><a href="2022.html">2022 <span class="n">68</span></a><a href="2021.html">2021 <span class="n">47</span></a><a href="2020.html">2020 <span class="n">53</span></a><a href="2019.html">2019 <span class="n">38</span></a><a href="2018.html">2018 <span class="n">25</span></a><a href="2017.html">2017 <span class="n">13</span></a><a href="2016.html">2016 <span class="n">7</span></a><a href="2015.html">2015 <span class="n">4</span></a><a href="2014.html">2014 <span class="n">3</span></a><a href="2013.html">2013 <span class="n">2</span></a><a href="2012.html">2012 <span class="n">1</span></a><a href="2011.html">2011 <span class="n">1</span></a><a href="2010.html">2010 <span class="n">1</span></a>
 </nav>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    Wednesday, December 23, 2026
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-37429">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.37429" target="_blank" rel="noopener">arXiv:2612.37429</a>
+      
+      <a class="permalink" href="#a2612-37429" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation</h3>
+    <p class="byline">Zhizun Zeng et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
+<p>Retrieval-augmented (RAG) long video generation has recently attracted increasing attention for its ability to maintain temporal coherence by incorporating relevant historical information under a limited context budget. However, existing learning-based retrieval approaches often rely on frame-level representations and carefully designed training objectives, potentially overlooking fine-grained spatiotemporal information and introducing dependence on task-specific supervision. In this paper, we propose POT-RAG, a training-free retrieval framework that leverages Patch-level Optimal Transport (OT) to construct informative queries for long video generation. Our key insight is that effective historical retrieval should capture both fine-grained local visual details and their temporal evolution across recent frames rather than relying solely on global frame-level representations. Specifically, POT-RAG takes the earliest frame in the recent window as an initial spatial anchor and progressively establishes patch-level correspondences with subsequent frames in chronological order through temporally modulated OT. At each fusion step, source patches are partitioned by peak transport confidence into strongly matched patches &ndash; which update the evolving virtual frame via load-normalized aggregation &ndash; and low-confidence residual patches preserved directly as novel visual evidence. Finally, the initial anchor, retained residual patches, and updated virtual frame are concatenated along the token dimension, mean-pooled, and projected by the frozen retrieval autoencoder into a query without additional retriever training. Extensive experiments on 128 MovieGenBench prompts across three autoregressive backbones and qualitative results demonstrate the strong long-horizon video generation performance of the proposed framework. The project page is at https://POT-RAG.github.io/POT-RAG/.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-37547">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.37547" target="_blank" rel="noopener">arXiv:2612.37547</a>
+      
+      <a class="permalink" href="#a2612-37547" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Wasserstein-Barycenter Parts for Robust Visual Retrieval</h3>
+    <p class="byline">Dao Sy Duy Minh et al.</p>
+    <div class="paper-body"><p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Visual retrieval has to work under severe nuisance more and more often, where changes in sensor, viewpoint or modality alter the pixels but not the identity of the target. Such changes wash out texture and colour, while the layout of recurring local parts often survives. Part-based methods already find these parts, but they usually summarise each part with a single mean vector, the slot mean. We argue that this is insufficient: after this averaging step only the part mean is retained, which is not enough for accurate retrieval. To address this issue, we propose WBPrior, a lightweight plug-and-play part representation that brings a layout prior into retrieval. Each patch predicts a mean vector and a positive variance, which together define a diagonal Gaussian; the square root of the variance is a learned scale vector. Each part then becomes the 2-Wasserstein barycenter of the Gaussians assigned to it: the single Gaussian closest on average to all of them in optimal-transport distance. For diagonal Gaussians this barycenter has an exact closed form, so every part carries a mean vector and a learned scale vector with negligible additional aggregation cost. In a controlled study that changes only this step, the slot mean breaks down on corrupted images and performs worse than the global image descriptor used alone. The barycenter repairs this failure, and it helps most where appearance is most degraded. The same head makes each of seven published cross-view retrievers more robust. It is also competitive with specialised systems on drone geo-localisation, sketch retrieval and aerial-ground person re-identification. Robust retrieval depends not only on how parts are found, but also on how each part is represented.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -3191,7 +3224,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-23 07:23 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+  <p>Original arXiv abstracts selected by keywords and authors. No AI summaries. · built 2026-12-23 07:41 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
