@@ -34,120 +34,131 @@
 
 <article class="issue">
   <p class="kicker">Latest issue</p>
-  <h1 class="issue-date">Tuesday, December 22, 2026</h1>
+  <h1 class="issue-date">Wednesday, December 23, 2026</h1>
   <div class="meta">
-    <span class="count">127 papers read</span>
-    <span class="chip">Proton weak charge shifts</span><span class="chip">Mass ordering, ablated</span><span class="chip">Agents with deterministic backends</span><span class="chip">Full-colour showers</span><span class="chip">Dark matter claims</span>
+    <span class="count">89 papers read</span>
+    <span class="chip">four-loop QCD evolution</span><span class="chip">diboson precision and SMEFT</span><span class="chip">colour evolution in showers</span><span class="chip">spin observables for CP</span><span class="chip">gated agents</span>
   </div>
-  <h2 id="p2s-target-moves-before-p2-runs">P2&rsquo;s target moves before P2 runs</h2>
-<p>Czarnecki et al. <a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a> compute the proton weak charge with two-loop matching and NLL running, and get Q_W^p = 0.0712 ± 0.0005 ± 0.0006. The two-loop terms raise it by 1.2×10⁻³ relative to the one-loop formula P2 uses. That shift is six times the uncertainty quoted for the formula and roughly the size of P2&rsquo;s 1.8% goal. Last week the same first author closed helium&rsquo;s 9σ gap. This time the correction arrives before the measurement. Elsewhere today: a third JUNO-era global fit, a full-colour parton shower on quantum hardware, and two more agent frameworks that keep the LLM away from the numbers.</p>
+  <h2 id="four-loop-evolution-kernels-complete">Four-loop evolution kernels, complete</h2>
+<p>Gehrmann et al. <a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a> compute the QCD singlet splitting functions to four loops. Together with the known non-singlet results, that gives the complete analytic evolution kernels for proton structure through four loops. The exact results confirm several conjectures about the analytic structure and fix the small- and large-x behaviour. This is the reference input for N³LO evolution, and the most-cited paper of the day in waiting. Around it sit a cluster of diboson precision results, shower colour work one day after the first quantum full-colour shower, and a second paper in three days using <span class="arithmatex">\(t\bar t\)</span> spin tomography for scalar CP.</p>
 <h2 id="themes">Themes</h2>
-<h3 id="ordering-with-the-ablation-table">Ordering, with the ablation table</h3>
-<p>Capozzi et al. <a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a> find normal ordering at 3.9σ and show what it rests on:</p>
+<h3 id="diboson-precision-with-an-eft-bill">Diboson precision, with an EFT bill</h3>
+<ul>
+<li><strong>ZZ.</strong> Buonocore et al. <a href="https://arxiv.org/abs/2612.37615">arXiv:2612.37615</a> give the full NNLO tower for on-shell ZZ: QCD, EW and the first explicit mixed QCD–EW corrections. The mixed terms are needed to remove uncertainties as large as O(100%) in the TeV tails.</li>
+<li><strong>Diphoton.</strong> Gehrmann et al. <a href="https://arxiv.org/abs/2612.37336">arXiv:2612.37336</a> reach NNLO for diphotons with the experimental isolation cone, fragmentation included, and compare to ATLAS.</li>
+<li><strong>SMEFT Sudakov logs.</strong> Coloretti et al. <a href="https://arxiv.org/abs/2612.37360">arXiv:2612.37360</a> apply EW Sudakov logs to the SMEFT pieces in WW/WZ as well as the SM, and expected HL-LHC limits weaken by up to ~80%. Since diboson searches now report EFT combinations by default, those fits inherit this correction.</li>
+</ul>
+<h3 id="colour-after-yesterdays-quantum-shower">Colour, after yesterday&rsquo;s quantum shower</h3>
+<p>Haag et al. <a href="https://arxiv.org/abs/2612.37262">arXiv:2612.37262</a> map where the <span class="arithmatex">\(1/N\)</span> expansion of colour evolution holds and where it fails. In the phenomenological range, the Dyson series with the <span class="arithmatex">\(1/N^2\)</span> diagonal term exponentiated is most reliable. A new adjacent-transposition approximation matches full evolution to a few per cent. This is the classical counterpart to Araz et al.&rsquo;s full-colour shower on IBM hardware. Bates et al. <a href="https://arxiv.org/abs/2612.35627">arXiv:2612.35627</a> add coherent QED to PanScales at NLL. Preuss <a href="https://arxiv.org/abs/2612.37205">arXiv:2612.37205</a> extends Pythia&rsquo;s NLL Apollo shower to hadron collisions with CKKW-L merging.</p>
+<h3 id="spin-does-the-work">Spin does the work</h3>
+<p>Gonçalves et al. <a href="https://arxiv.org/abs/2612.35682">arXiv:2612.35682</a> use loop-level Higgs and light-scalar effects in <span class="arithmatex">\(t\bar t\)</span>. CP-odd spin entries isolate the interference that spin-summed rates cancel, which tightens the HL-LHC bound on the Higgs–top phase from 26° to 6°. That is the move Batell et al. made for heavy scalars on 12-21. Asljung et al. <a href="https://arxiv.org/abs/2612.37750">arXiv:2612.37750</a> argue that existing <span class="arithmatex">\(t\bar t\)</span> entanglement data already exclude &ldquo;classical&rdquo; hidden-variable models of spin-1/2 decays, and give a ZZ witness for spin-1.</p>
+<h3 id="agents-behind-a-deterministic-gate">Agents behind a deterministic gate</h3>
+<p>In Xiang et al.&rsquo;s Auto-PWA <a href="https://arxiv.org/abs/2612.37520">arXiv:2612.37520</a>, an LLM picks partial-wave models while a symmetry gate vetoes bad ones. It recovers three blind channels from scratch, but only at truth level. Kriesten et al.&rsquo;s PRAXIS <a href="https://arxiv.org/abs/2612.35622">arXiv:2612.35622</a> computes which Warsaw coefficients actually interfere in each process: neutral-current Drell–Yan goes from 17 to 31 operators once masses are restored. It is pitched as a preprocessing layer for agent likelihoods. This is the same pattern as yesterday&rsquo;s HEPmate and DYSMEFT.</p>
+<h2 id="worth-a-look">Worth a look</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a></strong> (Gehrmann et al.): The four-loop singlet kernels in analytic form, which closes four-loop DGLAP.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.36064">arXiv:2612.36064</a></strong> (Colangelo): Shows the claimed 2 GeV exotic ππ tetraquark is an artefact. An unphysical P-wave bump near 1.4 GeV, forced by the Olsson sum rule, drives the pole. A clean takedown of an S-matrix-bootstrap claim.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.37673">arXiv:2612.37673</a></strong> (Pinto et al.): A neural-network ππ parametrisation with calibrated closure tests. Dropping CMD-3 shifts the global <span class="arithmatex">\(a_\mu^{\pi\pi}\)</span> by −11.5×10⁻¹⁰, several times its 1.5×10⁻¹⁰ error. Read it alongside last week&rsquo;s unitarity argument favouring CMD-3.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.35682">arXiv:2612.35682</a></strong> (Gonçalves et al.): With 304 fb⁻¹, the projected pseudoscalar-Yukawa sensitivity already beats ATLAS&rsquo;s observed <span class="arithmatex">\(t\bar th\)</span>/<span class="arithmatex">\(th\)</span> bound, despite the loop suppression.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.37360">arXiv:2612.37360</a></strong> (Coloretti et al.): An 80% weakening of projected limits from a correction most SMEFT fits omit.</li>
+</ul>
+<h2 id="from-the-community">From the community</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.37467">arXiv:2612.37467</a></strong> <em>Fast Machine Learning for Science: A Roadmap</em> — Javier Duarte et al. (physics.ins-det). Sets out 5–10-year milestones as fast ML moves from trigger inference toward closed-loop instruments.</li>
+</ul>
+<h2 id="also-noted">Also noted</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.37727">arXiv:2612.37727</a></strong> <em>Instanton-induced proton decay in flavour deconstruction models</em> — Joe Davighi et al. (hep-ph). Follows Koren et al.&rsquo;s 12-14 instanton route. Proton decay excludes otherwise-allowed regions with large third-generation coupling, even above 100 TeV.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.37309">arXiv:2612.37309</a></strong> <em>Self-gravity in superradiant clouds of ultralight vectors</em> — Zhen-Hong Lyu et al. (gr-qc). The vector ground state is protected, consistent with Baryakhtar et al. on 12-18, while annihilation signals from excited states are weakened.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.37732">arXiv:2612.37732</a></strong> <em>On the naturalness of gravitational waves from strong first-order phase transitions</em> — Fabio Bernardo et al. (hep-ph). LISA-visible transitions are fine-tuned in the Abelian Higgs model; the paper includes a gauge-invariant NNLO nucleation rate.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.35849">arXiv:2612.35849</a></strong> <em>One-loop matching of polarized quasi- and pseudo-distributions</em> — Christopher J. Monahan et al. (hep-lat). The ratio-scheme kernel mismatch suppresses lattice gluon helicity by 20–40%.</li>
+</ul>
+<h2 id="deep-dives">Deep dives</h2>
+<h3 id="arxiv261235710-the-four-loop-singlet-splitting-functions-in-qcd-thomas-gehrmann-et-al"><a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a> — The four-loop singlet splitting functions in QCD (Thomas Gehrmann et al.)</h3>
+<p>Gehrmann, von Manteuffel, Schneider, Sotnikov and Yang obtain <span class="arithmatex">\(\gamma^{(3)}_{qg}\)</span>, <span class="arithmatex">\(\gamma^{(3)}_{gq}\)</span> and <span class="arithmatex">\(\gamma^{(3)}_{gg}\)</span> for symbolic <span class="arithmatex">\(n\)</span>. Together with their earlier <span class="arithmatex">\(P_{qq}^{(3)}\)</span> and non-singlet results, this completes four-loop DGLAP analytically.</p>
+<p><strong>Method.</strong>
+- The obstacle was the gauge-variant counterterm operators. They encode these through a generating functional, so every gluon and quark CTO Feynman rule can be rebuilt recursively from ghost OMEs alone.
+- A massive regulator lets all external momenta be set collinear. This partial-fractions the propagators and greatly simplifies the IBP reduction.
+- They compute 2000 even Mellin moments and fit them to a weight-≤7 harmonic-sum ansatz.</p>
+<p><strong>Checks.</strong>
+- The result reproduces all moments through <span class="arithmatex">\(n=22\)</span>.
+- It confirms the quartic-Casimir <span class="arithmatex">\(qg/gq\)</span> relation, the &ldquo;no <span class="arithmatex">\(\pi^2\)</span>&rdquo; prediction and reciprocity.
+- The weight-7 terms reproduce the four-loop <span class="arithmatex">\(\mathcal{N}=4\)</span> twist-two anomalous dimension: wrapping in the planar part, and the non-planar Konishi value <span class="arithmatex">\(-17280\,\zeta_5/N_c^2\)</span>.</p>
+<p><strong>New endpoint information.</strong>
+- Large <span class="arithmatex">\(x\)</span>: the off-diagonal coefficients <span class="arithmatex">\(l_{ij;k}\)</span> for <span class="arithmatex">\(k\le3\)</span> are new.
+- Small <span class="arithmatex">\(x\)</span>: the NLL Casimir-scaling violation in <span class="arithmatex">\(P_{gq}\)</span> survives at leading colour.
+- There is an NNLL <span class="arithmatex">\(\zeta_2\)</span> discrepancy at next-to-leading power against the Davies–Kom–Moch–Vogt resummation. The paper flags this but does not resolve it.</p>
+<p><strong>Why it matters.</strong> N³LO PDF fits can now drop the splitting-function approximation uncertainty entirely. Ancillary parametrisations are accurate to <span class="arithmatex">\(&lt;10^{-5}\)</span>.</p>
+<p><strong>Caveat.</strong> The practical shift is modest. The moment-based approximations already agree to a few per cent at moderate and large <span class="arithmatex">\(x\)</span>. Only the off-diagonal kernels at small <span class="arithmatex">\(x\)</span> sit near the upper edge of their bands, which is where to look for effects on fitted gluons.</p>
+<h3 id="arxiv261236064-there-is-no-2-gev-tetraquark-in-the-exotic-s-wave-of-scattering-gilberto-colangelo"><a href="https://arxiv.org/abs/2612.36064">arXiv:2612.36064</a> — There is no 2 GeV tetraquark in the exotic S-wave of ππ scattering (Gilberto Colangelo)</h3>
+<p>Colangelo argues that the claimed <span class="arithmatex">\(I=2\)</span> pole near 2 GeV (Guerrieri–Häring–Su, from the S-matrix bootstrap) is an artefact of the optimisation.</p>
+<p><strong>Roy-equation check.</strong>
+- He extends the S2-wave Roy representation to 2 GeV. The estimated truncation error is <span class="arithmatex">\(\mathcal{O}(10^{-3})\)</span>, against <span class="arithmatex">\(\Delta\mathrm{Re}\,t^2_0\sim0.5\)</span> needed for a pole.
+- The resulting unitarity bound shows that GHS&rsquo;s <span class="arithmatex">\(\mathrm{Im}\,t^2_0\)</span> dips below it. Their other inputs must therefore differ.</p>
+<p><strong>The culprit.</strong>
+- The difference traces to a large P-wave bump near 1.4 GeV, which data exclude.
+- Interpolating from the Caprini–Colangelo–Leutwyler (CCL) Roy solution to the GHS P-wave moves an S2 zero from <span class="arithmatex">\(2.05-i0.87\)</span> GeV toward the real axis.
+- Once the Roy equations are re-solved consistently, the zero stalls at <span class="arithmatex">\(2.15-i0.68\)</span> GeV, so the bump alone is not enough.</p>
+<p><strong>The second driver: the Olsson sum rule.</strong>
+- The bootstrap ansatz falls off as <span class="arithmatex">\(s^{-1/2}\)</span> asymptotically, losing high-energy Regge strength (0.072 vs 0.095).
+- It also underestimates S0 below 1 GeV, contributing −0.037.
+- The extremisation makes up the ~0.05 shortfall between 1 and 2 GeV. It inflates the P-wave by about +0.04, and pushes <span class="arithmatex">\(\mathrm{Im}\,t^2_0\)</span> to its unitarity floor. That second effect is numerically marginal for the sum rule but decisive for the pole.</p>
+<p>The same mechanism explains why the pole location changes with the ansatz cutoff <span class="arithmatex">\(\sigma_{\max}\)</span> from run to run.</p>
+<p><strong>Caveats.</strong>
+- Complex pole positions lie outside the Lehmann ellipse and are diagnostic only.
+- The GHS curves were digitised by an LLM.
+- Most of the numerics were performed by Gemini.</p>
+<h3 id="arxiv261237673-neural-network-parametrisations-of-the-ee-hadrons-cross-sections-andres-pinto-et-al"><a href="https://arxiv.org/abs/2612.37673">arXiv:2612.37673</a> — Neural-Network Parametrisations of the e⁺e⁻ → Hadrons Cross-Sections (Andr'es Pinto et al.)</h3>
+<p>Pinto and Malaescu fit the <span class="arithmatex">\(\pi^+\pi^-\)</span> cross-section with a model-free neural network (NNxsec) and find that the CMD-3/KLOE split, not the fit uncertainty, dominates the answer.</p>
+<p><strong>Method.</strong>
+- The network is a positivity-preserving MLP. Each measurement is compared as a bin average (finite bins) or point value (scans).
+- The loss uses the full covariance χ².
+- Uncertainties come from 1000 replicas, each trained on a data replica drawn from the covariance.</p>
+<p><strong>Closure tests</strong> use a Gounaris–Sakurai–VDM truth:
+- Mean bias is <span class="arithmatex">\((-0.03\pm0.01)\%\)</span> against a 0.21% spread.
+- 68% intervals cover 72.7% of the time, so they are mildly conservative.</p>
+<p><strong>Results over 0.3–1.8 GeV.</strong>
+- The global fit gives <span class="arithmatex">\(a_\mu^{\pi\pi,\rm LO}=513.38\pm1.04\,[1.53]\times10^{-10}\)</span>; the bracketed error includes local PDG-style scaling for tensions.
+- A local combination (BLUE) of single-experiment fits gives <span class="arithmatex">\(511.99\pm1.84\,[2.67]\)</span>.
+- Tension is pervasive: in 0.6–0.9 GeV the scale factor exceeds 1 almost everywhere, with median <span class="arithmatex">\(\chi^2/\nu=2.5\)</span>. Mean residuals relative to the fit run from CMD-3 at +1.6% to KLOE at −2.8%.</p>
+<p><strong>Leave-one-out.</strong></p>
 <table>
 <thead>
 <tr>
-<th>Fit</th>
-<th>NO preference</th>
+<th>Removed</th>
+<th>Global fit shift</th>
+<th>BLUE shift</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>All data</td>
-<td>3.9σ</td>
+<td>CMD-3</td>
+<td>−11.5</td>
+<td>−5.6</td>
 </tr>
 <tr>
-<td>Without JUNO</td>
-<td>2.7σ</td>
-</tr>
-<tr>
-<td>Without atmospheric</td>
-<td>2.0σ</td>
-</tr>
-<tr>
-<td>Without both</td>
-<td>1.0σ</td>
+<td>KLOE</td>
+<td>+4.6</td>
+<td>+3.2</td>
 </tr>
 </tbody>
 </table>
-<p>This matches NuFit 7.0&rsquo;s finding last week that atmospheric inputs carry most of the weight. The fit is three-flavour only, so last week&rsquo;s sterile-neutrino test, which cut the JUNO lever below 2σ, still applies. Li et al. <a href="https://arxiv.org/abs/2612.31365">arXiv:2612.31365</a> instead compare |Δm²₃₁| against |Δm²₃₂| across experiments, without using each experiment&rsquo;s internal ordering sensitivity. They land 2.69σ from inverted ordering, with JUNO again breaking the degeneracy.</p>
-<h3 id="the-llm-proposes-the-code-computes">The LLM proposes, the code computes</h3>
-<p>Vicente&rsquo;s HEPmate <a href="https://arxiv.org/abs/2612.31523">arXiv:2612.31523</a> has an agent write the model as YAML. It then checks the model and drives SARAH, SPheno, micrOMEGAs, MadGraph and others, and it stops inconsistent models before anything runs. This is the deterministic-backend pattern IRIS used for LZ, packaged as a general tool. Marzocca&rsquo;s DYSMEFT <a href="https://arxiv.org/abs/2612.33302">arXiv:2612.33302</a> is a public Drell–Yan SMEFT likelihood built mainly for agent use, with no flavour assumptions. Below that layer:
-- pyhs3 (Stark et al. <a href="https://arxiv.org/abs/2612.32371">arXiv:2612.32371</a>) reproduces ATLAS&rsquo;s 169-parameter HH→bbγγ likelihood without ROOT, to within 7×10⁻³ in 2ΔlnL.
-- FRAM (MLhad Collaboration et al. <a href="https://arxiv.org/abs/2612.31467">arXiv:2612.31467</a>) gives the first Feldman–Cousins intervals on Pythia flavour parameters.</p>
-<h3 id="colour-beyond-leading-colour">Colour beyond leading colour</h3>
-<p>Araz et al. <a href="https://arxiv.org/abs/2612.35013">arXiv:2612.35013</a> run a hybrid shower in which a quantum processor carries the full colour state. Qubits and gates grow linearly with parton number. On IBM hardware they reproduce the string effect, and they see colour correlations form between initially uncorrelated partons during no-emission steps. Leading colour cannot produce that effect. Plätzer et al. <a href="https://arxiv.org/abs/2612.35011">arXiv:2612.35011</a> treat the same colour density matrix classically, using a growing tensor network that evolves under a Lindblad equation.</p>
-<h3 id="dark-matter-two-claims-one-stale-input">Dark matter: two claims, one stale input</h3>
-<ul>
-<li><strong>GRAVITY+.</strong> The collaboration <a href="https://arxiv.org/abs/2612.31505">arXiv:2612.31505</a> resolves a compact ~12,000 M☉ perturber in a quasar lens. On abundance grounds it favours a collapsed halo over an intermediate-mass black hole, and it calls the observation incompatible with canonical CDM.</li>
-<li><strong>Keshet&rsquo;s lines.</strong> Keshet <a href="https://arxiv.org/abs/2612.34694">arXiv:2612.34694</a> reports a 72.1 GeV line triad at the Galactic Center at 2.3σ, reaching ~6σ only when combined with his own cluster claims. Fermi-LAT&rsquo;s 17-year line search reported no signal yesterday.</li>
-<li><strong>LZ input.</strong> Mukherjee <a href="https://arxiv.org/abs/2612.31732">arXiv:2612.31732</a> evaluates endothermic suppression at a 248 keV LZ recoil. Last week&rsquo;s NEST reanalysis moved that energy to 230 keV.</li>
-</ul>
-<h2 id="worth-a-look">Worth a look</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a></strong> (Czarnecki et al.): Moves the SM target for P2 by about the experiment&rsquo;s own precision goal. Read it before quoting low-Q² sin²θ_W.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a></strong> (Capozzi et al.): The cleanest decomposition yet of where the ordering preference comes from. Quote the drop-one numbers next to the 3.9σ.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.35013">arXiv:2612.35013</a></strong> (Araz et al.): The first full-colour shower on quantum hardware, with linear rather than exponential resource scaling.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.31505">arXiv:2612.31505</a></strong> (GRAVITY+): A single spatially resolved object used as a small-scale-structure test. Check the abundance argument before believing the SIDM reading.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.33592">arXiv:2612.33592</a></strong> (Mroczek): Lattice and perturbative QCD bounds show that all nine hadronic merger EOS models tested sit too low at T = 100 MeV. This is a use for last week&rsquo;s N³LO pressure.</li>
-</ul>
-<h2 id="from-the-community">From the community</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2612.32307">arXiv:2612.32307</a></strong> <em>Monte Carlo Event Generators for Particle Physics: MCnet Status Report for 2026</em> — Christian Bierlich et al. (hep-ph). The first of a proposed annual, citable record of generator development.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.31588">arXiv:2612.31588</a></strong> <em>Schrödinger&rsquo;s Alarming Phenomenon</em> — Edward W. Kolb et al. (astro-ph.CO). A close reading of the 1939 paper that introduced cosmological particle production.</li>
-</ul>
-<h2 id="also-noted">Also noted</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2612.35263">arXiv:2612.35263</a></strong> <em>Di-Higgs production from gluon fusion in the SMEFT at dimension-8</em> — Ilaria Brivio et al. (hep-ph). Adding dimension-8 operators degrades the C_H constraint 15–20×, which is relevant to the self-coupling thread.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.33909">arXiv:2612.33909</a></strong> <em>Search for the lepton-flavor violating decays τ⁻→ℓ⁻η at Belle II</em> — Belle II Collaboration et al. (hep-ex). Sets the world&rsquo;s best limit on the μη mode, at 4.7×10⁻⁸.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.35105">arXiv:2612.35105</a></strong> <em>An Expanded Search for Dark Photons with FASER at the LHC</em> — FASER Collaboration (hep-ex). Gives world-leading limits at 15–155 MeV, including the first μμ and ππ channels.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.34293">arXiv:2612.34293</a></strong> <em>Bubble Wall Dynamics and Gravitational Wave Signals in Extended Scalar Sectors</em> — Rafael Boto et al. (hep-ph). Wall dynamics now run inside BSMPT, and LTE fails to give stationary solutions for strong transitions.</li>
-</ul>
-<h2 id="deep-dives">Deep dives</h2>
-<h3 id="arxiv261235074-the-weak-charge-of-the-proton-at-two-loops-andrzej-czarnecki-et-al"><a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a> — The weak charge of the proton at two loops (Andrzej Czarnecki et al.)</h3>
-<p><em>Abstract only.</em> Two-loop matching onto the low-energy EFT gives <strong>Q_W^p = 0.0712 ± 0.0005 ± 0.0006</strong>. The calculation then runs to 2 GeV at NLL with QCD and takes hadronic matrix elements from lattice QCD and dispersion relations. Relative to the one-loop formula P2 uses, the two-loop terms raise Q_W^p by <strong>1.2×10⁻³</strong>. That shift is six times the uncertainty quoted for the formula and about the size of P2&rsquo;s 1.8% goal. It raises the extracted sin²θ_W by <strong>3×10⁻⁴</strong>, against a stated target precision of 0.14%.</p>
-<p>Why it matters: the SM reference point for P2 moves by roughly one experimental error before any data exist. Any low-Q² sin²θ_W comparison built on the one-loop expression is now stale. Caveat: the error budget is hadronic. The first uncertainty is dominated by the γZ box and the second comes from the parity-violating γγ box. Combined in quadrature they give about 8×10⁻⁴, which is itself a large fraction of the shift. Without the full text, the inputs and scheme choices cannot be checked.</p>
-<h3 id="arxiv261234662-global-analysis-of-neutrino-oscillations-and-mass-ordering-in-the-light-of-juno-francesco-capozzi-et-al"><a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a> — Global analysis of neutrino oscillations and mass ordering in the light of JUNO (Francesco Capozzi et al.)</h3>
-<p>The fit finds normal ordering (NO) preferred over inverted ordering (IO) at 3.9σ (Δχ² = 15.3). Most of that is synergy rather than additive evidence:
-- ALL−JUNO alone gives Δχ² = 7.4.
-- JUNO standalone gives 0.4, with best-fit continuous α = +0.35.
-- The two together roughly double the sum, because their |Δm²| values align in NO and separate in IO.</p>
-<p>The permuted fit sequences show the following:
-- SolRea+Atmos already reaches 3.0σ, and adding JUNO takes it to 3.7σ.
-- SolRea+JUNO alone mildly prefers IO (−0.7σ).
-- Adding accelerator appearance data never helps and sometimes hurts, which reflects the T2K–NOvA tension.</p>
-<p>Per experiment, IceCube and NOvA align with JUNO in NO, while T2K and, to a lesser degree, SK-atm align better in IO. The authors therefore warn against reading the ordering off JUNO plus any single experiment.</p>
-<p>Other results:
-- |Δm²| is measured to 0.6% and δm² to 1.0%.
-- sin δ &lt; 0 at 1.4σ.
-- JUNO alone sees θ₁₃ &gt; 0 at 3.1σ.</p>
-<p>Caveats the authors flag:
-- A δm² tension above 2σ, both between solar and long-baseline reactor data (SNO+ and SK-reactor pull high) and between SolRea and JUNO. They call it a &ldquo;sobering reminder&rdquo; that fluctuations of that size occur.
-- Possible percent-level energy-reconstruction biases in water-based detectors, which would shift |Δm²|.
-- The fit is three-flavour only.
-- Preliminary IceCube, SK-atm and KM3NeT updates and the MINOS reanalysis are excluded.</p>
-<p>The results agree with NuFit 7.0 and Beccaria et al. to a fraction of σ, except that the θ₂₃ octant differs from the latter at about 1σ.</p>
-<h3 id="arxiv261235013-full-colour-parton-showers-on-a-quantum-computer-jack-y-araz-et-al"><a href="https://arxiv.org/abs/2612.35013">arXiv:2612.35013</a> — Full-colour parton showers on a quantum computer (Jack Y. Araz et al.)</h3>
-<p>A single unitary, built from the colour register, an empty candidate-gluon register and a flag qubit, generates both soft-gluon emission and full-colour Sudakov evolution. Each mid-circuit flag measurement yields a unit-weight shower history, as a quantum trajectory of the Lindblad equation. By Schur&rsquo;s lemma, each radiating colour line reduces to one rotation with angle √Δt·w_ℓ·√C_F, and that angle carries all the kinematic dependence. Resources:
-- The register needs 4N+5 qubits.
-- An attempt with n gluons present costs 120n+3 two-qubit gates, so a full shower&rsquo;s gate count grows <strong>quadratically</strong> with N, against exponential growth of the colour space.</p>
-<p>On IBM Phoenix, with circuits of 434–1,032 two-qubit gates:
-- <strong>Two-gluon probability:</strong> 0.568 ± 0.012, against 0.569 noiseless.
-- <strong>String effect:</strong> the q–q̄ share opposite g₁ is 0.275 ± 0.008, against 0.275 in full colour. Leading colour is disfavoured at 2.6σ, and the raw share already sits 6.7σ below the no-signal value.
-- <strong>Colour-state dependence:</strong> two colour states of the same four partons give third-emission probabilities of 0.573 versus 0.200.
-- <strong>Colour mixing without emission:</strong> outer correlators of the initially factorised singlet-pair state grow from 0 to about 0.14 after one no-emission attempt and about 0.32 after two. At leading colour they stay exactly zero.</p>
-<p>Caveats:
-- The setup is soft-only, with no recoil.
-- At Δt = 0.1 the finite-step error exceeds the data errors, so comparisons are to the circuit rather than the continuum (P(3) = 0.133 versus 0.208).
-- Post-selection leaves about 14–17% of shots, falling to 0.4–0.9% by the third attempt.
-- Mitigation depends on classically simulable references. Assigning those references their leading-colour values flips the multiplicity test to disfavour full colour at 4.6σ, though the angular shares are robust to this.
-- Twenty gluons would need 85 qubits and about 2.4×10⁴ gates, which likely means error correction.</p>
-<p><em>(Full text for the GRAVITY+ and Mroczek picks was not supplied, so they are omitted here.)</em></p>
+<p>Shifts are in units of <span class="arithmatex">\(10^{-10}\)</span>. Without CMD-3, the two methods themselves differ by <span class="arithmatex">\((4.5\pm1.3)\times10^{-10}\)</span>.</p>
+<p><strong>Why it matters.</strong> The quoted errors capture local scatter, not the coherent CMD-3 vs. KLOE normalisation split. That split, and the choice of combination method, are the real systematics. This sharpens the stakes of last week&rsquo;s unitarity argument favouring CMD-3.</p>
+<p><strong>Caveats.</strong>
+- The new BaBar data are not included.
+- The global fit has <span class="arithmatex">\(\chi^2/N=1.72\)</span> on training data and 2.78 on validation.
+- Its statistical and systematic components add in quadrature to only within ~9% of the total.</p>
 </article>
 
 <section class="recent">
   <h2 class="section-label">Previous issues</h2>
   <ul class="issue-list">
+  
+    <li>
+      <a href="digest/2026-12-22.html"><span class="date">Tuesday, December 22, 2026</span></a>
+      <span class="themes"><span class="chip">Proton weak charge shifts</span><span class="chip">Mass ordering, ablated</span><span class="chip">Agents with deterministic backends</span><span class="chip">Full-colour showers</span><span class="chip">Dark matter claims</span></span>
+    </li>
   
     <li>
       <a href="digest/2026-12-21.html"><span class="date">Monday, December 21, 2026</span></a>
@@ -179,11 +190,6 @@
       <span class="themes"><span class="chip">20 GeV excess not DM</span><span class="chip">LZ model built by agent</span><span class="chip">Higgs-factory precision plumbing</span><span class="chip">Calibration over discrimination</span></span>
     </li>
   
-    <li>
-      <a href="digest/2026-12-10.html"><span class="date">Thursday, December 10, 2026</span></a>
-      <span class="themes"><span class="chip">Migdal claim challenged</span><span class="chip">Run 3 flavor precision</span><span class="chip">X(2370) glueball debate</span><span class="chip">Lepton-collider QCD precision</span></span>
-    </li>
-  
   </ul>
 </section>
 
@@ -193,7 +199,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-22 09:09 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-23 07:23 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

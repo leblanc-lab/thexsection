@@ -38,84 +38,50 @@ digest thinks with. Read these to catch up after time away.</p>
 <article class="issue tier">
   <p class="kicker">The last seven days of postings, compressed.</p>
   <h2 class="issue-date">This week</h2>
-  <h1 id="the-cross-section-weekly-synthesis-week-ending-2026-12-22">The Cross Section: Weekly Synthesis, week ending 2026-12-22</h1>
-<p>The week&rsquo;s central argument was how much the neutrino mass-ordering preference can bear. Four analyses took apart the global-fit number, and each showed it depends on specific inputs. Bound-state and electroweak QED had a strong week: one result closed a long-standing anomaly and another moved an experimental target before the measurement. The lone LZ event got a recalibrated recoil energy, and the follow-up literature has been slow to adopt it. Phase-transition reliability work continued its steady repair of LTE and gauge-choice weaknesses. Tooling moved toward GPU-default event generation and agent frameworks with deterministic backends. Migdal-in-MARVEL is effectively closed, and perturbative dense QCD gained its first new order since 1977.</p>
+  <h1 id="the-cross-section-rolling-synthesis-week-ending-2026-12-23">The Cross Section: rolling synthesis, week ending 2026-12-23</h1>
+<p>Precision calculations dominated the week. Higher-order QED and EW terms closed helium&rsquo;s 9σ gap and moved P2&rsquo;s target before the experiment runs. Four-loop QCD reached both cold quark matter and the full DGLAP kernels. Neutrino mass ordering fits kept citing roughly 4σ while their own ablations showed how conditional that number is. Two method threads became routine: <span class="arithmatex">\(t\bar t\)</span> spin tomography is now a search tool, and LLM agents are being boxed behind deterministic backends. Two anomaly threads lost ground: MARVEL&rsquo;s Migdal claim and a claimed ππ tetraquark.</p>
 <h2 id="running-themes">Running themes</h2>
 <ul>
-<li><strong>Mass ordering, increasingly qualified (heating).</strong> Beccaria et al.&rsquo;s 3.8σ global fit was stress-tested all week.</li>
-<li>Adding a sterile neutrino pushes NO below 2σ, with solar priors needed to restore it <a href="https://arxiv.org/abs/2612.23152">arXiv:2612.23152</a>.</li>
-<li>NuFit 7.0 reaches Δχ²≈14 only with collaboration-supplied IceCube, SK and ORCA tables. It also flags &gt;3σ internal tensions for SK reactor on Δm²₂₁ and ORCA on |Δm²₃ℓ| <a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a>.</li>
-<li>Capozzi et al. find 3.9σ, but only 1.0σ without both JUNO and atmospheric data <a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a>. Li et al. get 2.69σ from Δm² comparison alone <a href="https://arxiv.org/abs/2612.31365">arXiv:2612.31365</a>.</li>
-<li>The house norm is now to quote any NO σ alongside its drop-one numbers and the three-flavour caveat.</li>
-<li>
-<p>Cosmology side: a varying electron mass lifts Σm_ν back above the NO floor once SH0ES is included <a href="https://arxiv.org/abs/2612.25025">arXiv:2612.25025</a>.</p>
-</li>
-<li>
-<p><strong>Precision QED as anomaly-killer (heating).</strong></p>
-</li>
-<li>Liu&rsquo;s three-loop Lamb-shift C₅₀ removes CODATA theory uncertainties <a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a>.</li>
-<li>Czarnecki et al.&rsquo;s mα^{15/2} term accounts for helium&rsquo;s 9σ 2³S₁ gap, 0.45(5) vs 0.477(53) MHz, which undercuts the fifth-force models built on it <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>.</li>
-<li>
-<p>The same first author&rsquo;s two-loop Q_W^p shifts P2&rsquo;s SM target by about P2&rsquo;s own precision goal <a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a>.</p>
-</li>
-<li>
-<p><strong>LZ230616 interpretation (steady, input in flux).</strong></p>
-</li>
-<li>NEST reanalysis moves the recoil from 248 to 230 keV (216–258) and opens inelastic δ down to ~190 keV <a href="https://arxiv.org/abs/2612.25030">arXiv:2612.25030</a>.</li>
-<li>Tungsten/xenon yield ratios swing up to ~166× with the form-factor model, which weakens CRESST cross-checks <a href="https://arxiv.org/abs/2612.25333">arXiv:2612.25333</a>.</li>
-<li>
-<p>New templates still use the stale energy: Mukherjee explicitly uses 248 keV <a href="https://arxiv.org/abs/2612.31732">arXiv:2612.31732</a>, and it is unclear whether McKeen et al. use the revised value <a href="https://arxiv.org/abs/2612.27388">arXiv:2612.27388</a>.</p>
-</li>
-<li>
-<p><strong>Phase-transition fragility list (steady, being repaired).</strong></p>
-</li>
-<li>Matched one-loop rates underestimate real-time Langevin decay <a href="https://arxiv.org/abs/2612.28300">arXiv:2612.28300</a>.</li>
-<li>Landau-gauge calculations can flip LVK exclusion verdicts <a href="https://arxiv.org/abs/2612.27343">arXiv:2612.27343</a>.</li>
-<li>Percolation does not imply completion <a href="https://arxiv.org/abs/2612.27476">arXiv:2612.27476</a>.</li>
-<li>
-<p>Fix side: Carena et al.&rsquo;s entropy-matching closure lands within 2% of WallGo, against 21% for LTE <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a>. BSMPT confirms LTE fails for strong transitions <a href="https://arxiv.org/abs/2612.34293">arXiv:2612.34293</a>.</p>
-</li>
-<li>
-<p><strong>Compute and agents: deterministic core, LLM on the outside (heating).</strong></p>
-</li>
-<li>MadGraph7 runs GPU-native at ~100× <a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a>, and the OpenLoops numerator now runs on GPU at 330× end-to-end <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a>. GPU generation now reaches NLO.</li>
-<li>HEPmate packages the IRIS-style deterministic backend <a href="https://arxiv.org/abs/2612.31523">arXiv:2612.31523</a>, and DYSMEFT is an agent-facing likelihood <a href="https://arxiv.org/abs/2612.33302">arXiv:2612.33302</a>.</li>
-<li>
-<p>Counterexamples on verifiability: Phenomaton <a href="https://arxiv.org/abs/2612.24004">arXiv:2612.24004</a> and an LLM-built de Sitter model with only partial Lean checks <a href="https://arxiv.org/abs/2612.30255">arXiv:2612.30255</a>.</p>
-</li>
-<li>
-<p><strong>HVP / ππ (steady).</strong></p>
-</li>
-<li>A unitarity fit of inelastic channels favours CMD-3 and pulls KLOE upward <a href="https://arxiv.org/abs/2612.23117">arXiv:2612.23117</a>, with the formalism in <a href="https://arxiv.org/abs/2612.23140">arXiv:2612.23140</a>.</li>
-<li>Generator-spread inputs keep arriving: SHERPA low-energy hadrons <a href="https://arxiv.org/abs/2612.24786">arXiv:2612.24786</a>, YFS with collinear logs <a href="https://arxiv.org/abs/2612.27148">arXiv:2612.27148</a>, and BabaYaga radiative Bhabha <a href="https://arxiv.org/abs/2612.30784">arXiv:2612.30784</a>.</li>
+<li><strong>Bound-state and electroweak precision (heating).</strong> Liu&rsquo;s three-loop C₅₀ Lamb-shift coefficient <a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a> removes CODATA&rsquo;s H and He⁺ theory uncertainties. Czarnecki et al. then closed helium&rsquo;s 9σ gap with an mα^{15/2} term <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>. The same group computed the two-loop proton weak charge, Q_W^p = 0.0712 ± 0.0005 ± 0.0006 <a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a>. That shift is about the size of P2&rsquo;s 1.8% goal. The pattern this week: anomalies treated as new-physics hints have turned out to be missing SM terms.</li>
+<li><strong>Four-loop QCD (heating).</strong> Three coordinated papers gave the N³LO pressure of cold quark matter, the first new order since 1977: <a href="https://arxiv.org/abs/2612.26762">arXiv:2612.26762</a>, <a href="https://arxiv.org/abs/2612.27160">arXiv:2612.27160</a> and <a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a>. Within days, Mroczek used it <a href="https://arxiv.org/abs/2612.33592">arXiv:2612.33592</a> to show that nine hadronic merger EOS models sit too low at T = 100 MeV. Gehrmann et al.&rsquo;s four-loop singlet splitting functions <a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a> complete four-loop evolution. Diboson NNLO (ZZ mixed QCD–EW, isolated diphotons) continued alongside.</li>
+<li><strong>Mass ordering: the number holds, the basis narrows (steady, increasingly caveated).</strong> NuFit 7.0 <a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a> gives Δχ² = 2.1 without atmospheric data, 5.0 with its own IceCube analysis, and 14.2 only with collaboration-supplied χ² tables. Capozzi et al. <a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a> find 3.9σ, falling to 2.7σ without JUNO, 2.0σ without atmospheric data, and 1.0σ without both. Li et al. <a href="https://arxiv.org/abs/2612.31365">arXiv:2612.31365</a> get 2.69σ from Δm² comparisons alone. All of these fits assume three flavours, so the 12-16 sterile stress test still applies.</li>
+<li><strong>Spin tomography doing physics (heating).</strong> Batell et al. <a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a> turn always-negative scalar–<span class="arithmatex">\(gg\to t\bar t\)</span> interference into a CP-odd polarization observable that reaches scalars with no mass peak. Gonçalves et al. <a href="https://arxiv.org/abs/2612.35682">arXiv:2612.35682</a> use the same move to tighten the HL-LHC Higgs–top CP phase bound from 26° to 6°. Unbinned spin-density tooling <a href="https://arxiv.org/abs/2612.27204">arXiv:2612.27204</a> supports both.</li>
+<li><strong>Generators: GPUs and full colour (heating).</strong> MadGraph7 <a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a> runs about 100× faster at LO, and the OpenLoops port to Pepper <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a> gains 330× end to end, extending the GPU-default bet to one loop. On colour, Araz et al. ran a full-colour shower on IBM hardware <a href="https://arxiv.org/abs/2612.35013">arXiv:2612.35013</a>. Plätzer et al. <a href="https://arxiv.org/abs/2612.35011">arXiv:2612.35011</a> and Haag et al. <a href="https://arxiv.org/abs/2612.37262">arXiv:2612.37262</a> supplied the classical counterparts.</li>
+<li><strong>Agents behind deterministic gates (steady, consolidating).</strong> HEPmate <a href="https://arxiv.org/abs/2612.31523">arXiv:2612.31523</a>, DYSMEFT <a href="https://arxiv.org/abs/2612.33302">arXiv:2612.33302</a>, Auto-PWA <a href="https://arxiv.org/abs/2612.37520">arXiv:2612.37520</a> and PRAXIS <a href="https://arxiv.org/abs/2612.35622">arXiv:2612.35622</a> all follow IRIS&rsquo;s pattern: the LLM proposes and code computes. The counterexample is an LLM-built de Sitter model <a href="https://arxiv.org/abs/2612.30255">arXiv:2612.30255</a> whose stability is not machine-verified.</li>
+<li><strong>Phase-transition fragility (steady).</strong> Matched one-loop rates underestimate Langevin decay <a href="https://arxiv.org/abs/2612.28300">arXiv:2612.28300</a>, and Landau-gauge calculations can flip LVK exclusions <a href="https://arxiv.org/abs/2612.27343">arXiv:2612.27343</a>. There is partial relief: an entropy-matching closure <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a> lands within a median 2% of WallGo, against 21% for LTE.</li>
 </ul>
 <h2 id="turning-points">Turning points</h2>
 <ul>
-<li><strong>Helium 9σ closed by QED</strong> <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>. Fifth-force interpretations of the gap lose their motivation.</li>
-<li><strong>MARVEL Migdal claim dismantled.</strong> At least four of six events are hydrogen recoils, and the molecular loophole is closed <a href="https://arxiv.org/abs/2612.27371">arXiv:2612.27371</a>.</li>
-<li><strong>N³LO cold quark matter pressure.</strong> A coordinated triple release <a href="https://arxiv.org/abs/2612.26762">arXiv:2612.26762</a>, <a href="https://arxiv.org/abs/2612.27160">arXiv:2612.27160</a>, <a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a> produced the first new perturbative order since 1977. It is already used to bound merger EOS models <a href="https://arxiv.org/abs/2612.33592">arXiv:2612.33592</a>.</li>
-<li><strong>Interference as a CP probe.</strong> Batell et al. turn negative tt̄ interference into CP-odd spin observables that can see scalars with no mass peak <a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a>. This is collider tomography applied rather than demonstrated.</li>
+<li>The helium 2³S₁ gap is explained by QED, a 0.45(5) MHz shift against 0.477(53) MHz observed. Electron–electron fifth-force models built on the gap lose their motivation.</li>
+<li>MARVEL Migdal: Esposito et al. <a href="https://arxiv.org/abs/2612.27371">arXiv:2612.27371</a> find that at least four of six events are hydrogen recoils, closing the molecular loophole Cox et al. left open.</li>
+<li>Four-loop DGLAP is complete with <a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a>.</li>
+<li>The claimed 2 GeV ππ tetraquark is an Olsson-sum-rule artefact <a href="https://arxiv.org/abs/2612.36064">arXiv:2612.36064</a>.</li>
+<li>Fermi-LAT&rsquo;s 17-year line/box search <a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a> is null, with limits up to two orders of magnitude better below 10 GeV.</li>
 </ul>
 <h2 id="open-questions">Open questions</h2>
 <ul>
-<li>Do LZ fits migrate to the 230 keV energy and public likelihood, and do IRIS-type tuned-interference fits survive the change?</li>
-<li>NuFit&rsquo;s SK-reactor and ORCA tensions: will updated collaboration tables shift the atmospheric weight in the ordering fits?</li>
-<li>C₉: charm loop vs Z′, both ~7σ over the SM, with b→d mildly disfavouring a common charm loop. The discriminators are R_K at Upgrade II and B⁺→π⁺μμ <a href="https://arxiv.org/abs/2612.28213">arXiv:2612.28213</a>.</li>
-<li>ATLAS 3.5σ instanton-like excess: watch for a measured D⁰ fraction, ~23 vs ~3 per thousand signal events <a href="https://arxiv.org/abs/2612.25277">arXiv:2612.25277</a>.</li>
-<li>CMB birefringence (4.8σ): radio galaxies give −0.3 ± 1.3°, which leaves it unresolved <a href="https://arxiv.org/abs/2612.25071">arXiv:2612.25071</a>.</li>
-<li>Small-scale structure: GRAVITY+&rsquo;s ~12,000 M☉ perturber, claimed incompatible with canonical CDM, needs its abundance argument checked <a href="https://arxiv.org/abs/2612.31505">arXiv:2612.31505</a>.</li>
-<li>Keshet&rsquo;s 72.1 GeV lines (2.3σ alone) <a href="https://arxiv.org/abs/2612.34694">arXiv:2612.34694</a> stand against Fermi-LAT&rsquo;s null 17-year line search <a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a>.</li>
+<li><strong>ATLAS 3.5σ instanton-like excess.</strong> Watch for ATLAS measuring the D⁰→Kπ fraction per thousand signal events, ~23 versus ~3 <a href="https://arxiv.org/abs/2612.25277">arXiv:2612.25277</a>.</li>
+<li><strong>LZ event.</strong> Inelastic fits mostly survive solar annihilation <a href="https://arxiv.org/abs/2612.27388">arXiv:2612.27388</a>, or evade solar capture outright as ≳100 TeV higgsinos <a href="https://arxiv.org/abs/2612.28640">arXiv:2612.28640</a>. Mukherjee <a href="https://arxiv.org/abs/2612.31732">arXiv:2612.31732</a> still uses 248 keV rather than the NEST-revised 230 keV. Tungsten cross-checks carry a ~166× form-factor ambiguity <a href="https://arxiv.org/abs/2612.25333">arXiv:2612.25333</a>.</li>
+<li><strong>C₉.</strong> A charm loop and a Z′ both beat the SM by ~7σ <a href="https://arxiv.org/abs/2612.28213">arXiv:2612.28213</a>. R_K at Upgrade II would separate them at ~6σ.</li>
+<li><strong>HVP.</strong> Dropping CMD-3 shifts a_μ^ππ by −11.5×10⁻¹⁰ <a href="https://arxiv.org/abs/2612.37673">arXiv:2612.37673</a>. Radiative Bhabha has now been added to BabaYaga <a href="https://arxiv.org/abs/2612.30784">arXiv:2612.30784</a>, and the YFS LL fix <a href="https://arxiv.org/abs/2612.27148">arXiv:2612.27148</a> bears on the generator spread.</li>
+<li><strong>Small-scale DM.</strong> GRAVITY+ <a href="https://arxiv.org/abs/2612.31505">arXiv:2612.31505</a> calls its ~12,000 M☉ perturber incompatible with canonical CDM; its abundance argument needs scrutiny. Keshet&rsquo;s 72.1 GeV triad <a href="https://arxiv.org/abs/2612.34694">arXiv:2612.34694</a> is 2.3σ alone and sits against Fermi-LAT&rsquo;s null result.</li>
+<li><strong>X(2370) glueball reading.</strong> The test is S+P-wave dominance in decays <a href="https://arxiv.org/abs/2612.26702">arXiv:2612.26702</a>.</li>
+<li><strong>EFT fits.</strong> EW Sudakov logs in SMEFT weaken projected WW/WZ limits by up to ~80% <a href="https://arxiv.org/abs/2612.37360">arXiv:2612.37360</a>. Dimension-8 operators degrade the C_H constraint 15–20× <a href="https://arxiv.org/abs/2612.35263">arXiv:2612.35263</a>.</li>
 </ul>
 <h2 id="recurring-references">Recurring references</h2>
 <ul>
-<li>Ordering: <a href="https://arxiv.org/abs/2612.23152">arXiv:2612.23152</a>, <a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a>, <a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a></li>
-<li>LZ: <a href="https://arxiv.org/abs/2612.25030">arXiv:2612.25030</a></li>
-<li>Precision QED and electroweak: <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>, <a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a>, <a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a></li>
-<li>Dense QCD: <a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a></li>
-<li>Migdal: <a href="https://arxiv.org/abs/2612.27371">arXiv:2612.27371</a></li>
-<li>Phase transitions: <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a></li>
-<li>GPU generation: <a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a>, <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a></li>
-<li>ππ: <a href="https://arxiv.org/abs/2612.23117">arXiv:2612.23117</a></li>
+<li><a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a>: NuFit 7.0, the ordering baseline.</li>
+<li><a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a>: the drop-one ordering table.</li>
+<li><a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>: helium closure.</li>
+<li><a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a>: C₅₀ Lamb shift.</li>
+<li><a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a>: Q_W^p for P2.</li>
+<li><a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a>: the N³LO pressure EOS studies will use.</li>
+<li><a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a>: four-loop splitting functions.</li>
+<li><a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a>: interference as a CP signal.</li>
+<li><a href="https://arxiv.org/abs/2612.35013">arXiv:2612.35013</a>: quantum full-colour shower.</li>
+<li><a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a>: MadGraph7.</li>
+<li><a href="https://arxiv.org/abs/2612.31523">arXiv:2612.31523</a>: HEPmate.</li>
+<li><a href="https://arxiv.org/abs/2612.27354">arXiv:2612.27354</a>: vector superradiance limits, corroborated by <a href="https://arxiv.org/abs/2612.37309">arXiv:2612.37309</a>.</li>
 </ul>
 </article>
 
@@ -581,84 +547,50 @@ digest thinks with. Read these to catch up after time away.</p>
   <article class="issue tier">
     <p class="kicker">week</p>
     <h2 class="issue-date">2026-W52</h2>
-    <h1 id="the-cross-section-weekly-synthesis-week-ending-2026-12-22">The Cross Section: Weekly Synthesis, week ending 2026-12-22</h1>
-<p>The week&rsquo;s central argument was how much the neutrino mass-ordering preference can bear. Four analyses took apart the global-fit number, and each showed it depends on specific inputs. Bound-state and electroweak QED had a strong week: one result closed a long-standing anomaly and another moved an experimental target before the measurement. The lone LZ event got a recalibrated recoil energy, and the follow-up literature has been slow to adopt it. Phase-transition reliability work continued its steady repair of LTE and gauge-choice weaknesses. Tooling moved toward GPU-default event generation and agent frameworks with deterministic backends. Migdal-in-MARVEL is effectively closed, and perturbative dense QCD gained its first new order since 1977.</p>
+    <h1 id="the-cross-section-rolling-synthesis-week-ending-2026-12-23">The Cross Section: rolling synthesis, week ending 2026-12-23</h1>
+<p>Precision calculations dominated the week. Higher-order QED and EW terms closed helium&rsquo;s 9σ gap and moved P2&rsquo;s target before the experiment runs. Four-loop QCD reached both cold quark matter and the full DGLAP kernels. Neutrino mass ordering fits kept citing roughly 4σ while their own ablations showed how conditional that number is. Two method threads became routine: <span class="arithmatex">\(t\bar t\)</span> spin tomography is now a search tool, and LLM agents are being boxed behind deterministic backends. Two anomaly threads lost ground: MARVEL&rsquo;s Migdal claim and a claimed ππ tetraquark.</p>
 <h2 id="running-themes">Running themes</h2>
 <ul>
-<li><strong>Mass ordering, increasingly qualified (heating).</strong> Beccaria et al.&rsquo;s 3.8σ global fit was stress-tested all week.</li>
-<li>Adding a sterile neutrino pushes NO below 2σ, with solar priors needed to restore it <a href="https://arxiv.org/abs/2612.23152">arXiv:2612.23152</a>.</li>
-<li>NuFit 7.0 reaches Δχ²≈14 only with collaboration-supplied IceCube, SK and ORCA tables. It also flags &gt;3σ internal tensions for SK reactor on Δm²₂₁ and ORCA on |Δm²₃ℓ| <a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a>.</li>
-<li>Capozzi et al. find 3.9σ, but only 1.0σ without both JUNO and atmospheric data <a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a>. Li et al. get 2.69σ from Δm² comparison alone <a href="https://arxiv.org/abs/2612.31365">arXiv:2612.31365</a>.</li>
-<li>The house norm is now to quote any NO σ alongside its drop-one numbers and the three-flavour caveat.</li>
-<li>
-<p>Cosmology side: a varying electron mass lifts Σm_ν back above the NO floor once SH0ES is included <a href="https://arxiv.org/abs/2612.25025">arXiv:2612.25025</a>.</p>
-</li>
-<li>
-<p><strong>Precision QED as anomaly-killer (heating).</strong></p>
-</li>
-<li>Liu&rsquo;s three-loop Lamb-shift C₅₀ removes CODATA theory uncertainties <a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a>.</li>
-<li>Czarnecki et al.&rsquo;s mα^{15/2} term accounts for helium&rsquo;s 9σ 2³S₁ gap, 0.45(5) vs 0.477(53) MHz, which undercuts the fifth-force models built on it <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>.</li>
-<li>
-<p>The same first author&rsquo;s two-loop Q_W^p shifts P2&rsquo;s SM target by about P2&rsquo;s own precision goal <a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a>.</p>
-</li>
-<li>
-<p><strong>LZ230616 interpretation (steady, input in flux).</strong></p>
-</li>
-<li>NEST reanalysis moves the recoil from 248 to 230 keV (216–258) and opens inelastic δ down to ~190 keV <a href="https://arxiv.org/abs/2612.25030">arXiv:2612.25030</a>.</li>
-<li>Tungsten/xenon yield ratios swing up to ~166× with the form-factor model, which weakens CRESST cross-checks <a href="https://arxiv.org/abs/2612.25333">arXiv:2612.25333</a>.</li>
-<li>
-<p>New templates still use the stale energy: Mukherjee explicitly uses 248 keV <a href="https://arxiv.org/abs/2612.31732">arXiv:2612.31732</a>, and it is unclear whether McKeen et al. use the revised value <a href="https://arxiv.org/abs/2612.27388">arXiv:2612.27388</a>.</p>
-</li>
-<li>
-<p><strong>Phase-transition fragility list (steady, being repaired).</strong></p>
-</li>
-<li>Matched one-loop rates underestimate real-time Langevin decay <a href="https://arxiv.org/abs/2612.28300">arXiv:2612.28300</a>.</li>
-<li>Landau-gauge calculations can flip LVK exclusion verdicts <a href="https://arxiv.org/abs/2612.27343">arXiv:2612.27343</a>.</li>
-<li>Percolation does not imply completion <a href="https://arxiv.org/abs/2612.27476">arXiv:2612.27476</a>.</li>
-<li>
-<p>Fix side: Carena et al.&rsquo;s entropy-matching closure lands within 2% of WallGo, against 21% for LTE <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a>. BSMPT confirms LTE fails for strong transitions <a href="https://arxiv.org/abs/2612.34293">arXiv:2612.34293</a>.</p>
-</li>
-<li>
-<p><strong>Compute and agents: deterministic core, LLM on the outside (heating).</strong></p>
-</li>
-<li>MadGraph7 runs GPU-native at ~100× <a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a>, and the OpenLoops numerator now runs on GPU at 330× end-to-end <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a>. GPU generation now reaches NLO.</li>
-<li>HEPmate packages the IRIS-style deterministic backend <a href="https://arxiv.org/abs/2612.31523">arXiv:2612.31523</a>, and DYSMEFT is an agent-facing likelihood <a href="https://arxiv.org/abs/2612.33302">arXiv:2612.33302</a>.</li>
-<li>
-<p>Counterexamples on verifiability: Phenomaton <a href="https://arxiv.org/abs/2612.24004">arXiv:2612.24004</a> and an LLM-built de Sitter model with only partial Lean checks <a href="https://arxiv.org/abs/2612.30255">arXiv:2612.30255</a>.</p>
-</li>
-<li>
-<p><strong>HVP / ππ (steady).</strong></p>
-</li>
-<li>A unitarity fit of inelastic channels favours CMD-3 and pulls KLOE upward <a href="https://arxiv.org/abs/2612.23117">arXiv:2612.23117</a>, with the formalism in <a href="https://arxiv.org/abs/2612.23140">arXiv:2612.23140</a>.</li>
-<li>Generator-spread inputs keep arriving: SHERPA low-energy hadrons <a href="https://arxiv.org/abs/2612.24786">arXiv:2612.24786</a>, YFS with collinear logs <a href="https://arxiv.org/abs/2612.27148">arXiv:2612.27148</a>, and BabaYaga radiative Bhabha <a href="https://arxiv.org/abs/2612.30784">arXiv:2612.30784</a>.</li>
+<li><strong>Bound-state and electroweak precision (heating).</strong> Liu&rsquo;s three-loop C₅₀ Lamb-shift coefficient <a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a> removes CODATA&rsquo;s H and He⁺ theory uncertainties. Czarnecki et al. then closed helium&rsquo;s 9σ gap with an mα^{15/2} term <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>. The same group computed the two-loop proton weak charge, Q_W^p = 0.0712 ± 0.0005 ± 0.0006 <a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a>. That shift is about the size of P2&rsquo;s 1.8% goal. The pattern this week: anomalies treated as new-physics hints have turned out to be missing SM terms.</li>
+<li><strong>Four-loop QCD (heating).</strong> Three coordinated papers gave the N³LO pressure of cold quark matter, the first new order since 1977: <a href="https://arxiv.org/abs/2612.26762">arXiv:2612.26762</a>, <a href="https://arxiv.org/abs/2612.27160">arXiv:2612.27160</a> and <a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a>. Within days, Mroczek used it <a href="https://arxiv.org/abs/2612.33592">arXiv:2612.33592</a> to show that nine hadronic merger EOS models sit too low at T = 100 MeV. Gehrmann et al.&rsquo;s four-loop singlet splitting functions <a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a> complete four-loop evolution. Diboson NNLO (ZZ mixed QCD–EW, isolated diphotons) continued alongside.</li>
+<li><strong>Mass ordering: the number holds, the basis narrows (steady, increasingly caveated).</strong> NuFit 7.0 <a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a> gives Δχ² = 2.1 without atmospheric data, 5.0 with its own IceCube analysis, and 14.2 only with collaboration-supplied χ² tables. Capozzi et al. <a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a> find 3.9σ, falling to 2.7σ without JUNO, 2.0σ without atmospheric data, and 1.0σ without both. Li et al. <a href="https://arxiv.org/abs/2612.31365">arXiv:2612.31365</a> get 2.69σ from Δm² comparisons alone. All of these fits assume three flavours, so the 12-16 sterile stress test still applies.</li>
+<li><strong>Spin tomography doing physics (heating).</strong> Batell et al. <a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a> turn always-negative scalar–<span class="arithmatex">\(gg\to t\bar t\)</span> interference into a CP-odd polarization observable that reaches scalars with no mass peak. Gonçalves et al. <a href="https://arxiv.org/abs/2612.35682">arXiv:2612.35682</a> use the same move to tighten the HL-LHC Higgs–top CP phase bound from 26° to 6°. Unbinned spin-density tooling <a href="https://arxiv.org/abs/2612.27204">arXiv:2612.27204</a> supports both.</li>
+<li><strong>Generators: GPUs and full colour (heating).</strong> MadGraph7 <a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a> runs about 100× faster at LO, and the OpenLoops port to Pepper <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a> gains 330× end to end, extending the GPU-default bet to one loop. On colour, Araz et al. ran a full-colour shower on IBM hardware <a href="https://arxiv.org/abs/2612.35013">arXiv:2612.35013</a>. Plätzer et al. <a href="https://arxiv.org/abs/2612.35011">arXiv:2612.35011</a> and Haag et al. <a href="https://arxiv.org/abs/2612.37262">arXiv:2612.37262</a> supplied the classical counterparts.</li>
+<li><strong>Agents behind deterministic gates (steady, consolidating).</strong> HEPmate <a href="https://arxiv.org/abs/2612.31523">arXiv:2612.31523</a>, DYSMEFT <a href="https://arxiv.org/abs/2612.33302">arXiv:2612.33302</a>, Auto-PWA <a href="https://arxiv.org/abs/2612.37520">arXiv:2612.37520</a> and PRAXIS <a href="https://arxiv.org/abs/2612.35622">arXiv:2612.35622</a> all follow IRIS&rsquo;s pattern: the LLM proposes and code computes. The counterexample is an LLM-built de Sitter model <a href="https://arxiv.org/abs/2612.30255">arXiv:2612.30255</a> whose stability is not machine-verified.</li>
+<li><strong>Phase-transition fragility (steady).</strong> Matched one-loop rates underestimate Langevin decay <a href="https://arxiv.org/abs/2612.28300">arXiv:2612.28300</a>, and Landau-gauge calculations can flip LVK exclusions <a href="https://arxiv.org/abs/2612.27343">arXiv:2612.27343</a>. There is partial relief: an entropy-matching closure <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a> lands within a median 2% of WallGo, against 21% for LTE.</li>
 </ul>
 <h2 id="turning-points">Turning points</h2>
 <ul>
-<li><strong>Helium 9σ closed by QED</strong> <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>. Fifth-force interpretations of the gap lose their motivation.</li>
-<li><strong>MARVEL Migdal claim dismantled.</strong> At least four of six events are hydrogen recoils, and the molecular loophole is closed <a href="https://arxiv.org/abs/2612.27371">arXiv:2612.27371</a>.</li>
-<li><strong>N³LO cold quark matter pressure.</strong> A coordinated triple release <a href="https://arxiv.org/abs/2612.26762">arXiv:2612.26762</a>, <a href="https://arxiv.org/abs/2612.27160">arXiv:2612.27160</a>, <a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a> produced the first new perturbative order since 1977. It is already used to bound merger EOS models <a href="https://arxiv.org/abs/2612.33592">arXiv:2612.33592</a>.</li>
-<li><strong>Interference as a CP probe.</strong> Batell et al. turn negative tt̄ interference into CP-odd spin observables that can see scalars with no mass peak <a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a>. This is collider tomography applied rather than demonstrated.</li>
+<li>The helium 2³S₁ gap is explained by QED, a 0.45(5) MHz shift against 0.477(53) MHz observed. Electron–electron fifth-force models built on the gap lose their motivation.</li>
+<li>MARVEL Migdal: Esposito et al. <a href="https://arxiv.org/abs/2612.27371">arXiv:2612.27371</a> find that at least four of six events are hydrogen recoils, closing the molecular loophole Cox et al. left open.</li>
+<li>Four-loop DGLAP is complete with <a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a>.</li>
+<li>The claimed 2 GeV ππ tetraquark is an Olsson-sum-rule artefact <a href="https://arxiv.org/abs/2612.36064">arXiv:2612.36064</a>.</li>
+<li>Fermi-LAT&rsquo;s 17-year line/box search <a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a> is null, with limits up to two orders of magnitude better below 10 GeV.</li>
 </ul>
 <h2 id="open-questions">Open questions</h2>
 <ul>
-<li>Do LZ fits migrate to the 230 keV energy and public likelihood, and do IRIS-type tuned-interference fits survive the change?</li>
-<li>NuFit&rsquo;s SK-reactor and ORCA tensions: will updated collaboration tables shift the atmospheric weight in the ordering fits?</li>
-<li>C₉: charm loop vs Z′, both ~7σ over the SM, with b→d mildly disfavouring a common charm loop. The discriminators are R_K at Upgrade II and B⁺→π⁺μμ <a href="https://arxiv.org/abs/2612.28213">arXiv:2612.28213</a>.</li>
-<li>ATLAS 3.5σ instanton-like excess: watch for a measured D⁰ fraction, ~23 vs ~3 per thousand signal events <a href="https://arxiv.org/abs/2612.25277">arXiv:2612.25277</a>.</li>
-<li>CMB birefringence (4.8σ): radio galaxies give −0.3 ± 1.3°, which leaves it unresolved <a href="https://arxiv.org/abs/2612.25071">arXiv:2612.25071</a>.</li>
-<li>Small-scale structure: GRAVITY+&rsquo;s ~12,000 M☉ perturber, claimed incompatible with canonical CDM, needs its abundance argument checked <a href="https://arxiv.org/abs/2612.31505">arXiv:2612.31505</a>.</li>
-<li>Keshet&rsquo;s 72.1 GeV lines (2.3σ alone) <a href="https://arxiv.org/abs/2612.34694">arXiv:2612.34694</a> stand against Fermi-LAT&rsquo;s null 17-year line search <a href="https://arxiv.org/abs/2612.30895">arXiv:2612.30895</a>.</li>
+<li><strong>ATLAS 3.5σ instanton-like excess.</strong> Watch for ATLAS measuring the D⁰→Kπ fraction per thousand signal events, ~23 versus ~3 <a href="https://arxiv.org/abs/2612.25277">arXiv:2612.25277</a>.</li>
+<li><strong>LZ event.</strong> Inelastic fits mostly survive solar annihilation <a href="https://arxiv.org/abs/2612.27388">arXiv:2612.27388</a>, or evade solar capture outright as ≳100 TeV higgsinos <a href="https://arxiv.org/abs/2612.28640">arXiv:2612.28640</a>. Mukherjee <a href="https://arxiv.org/abs/2612.31732">arXiv:2612.31732</a> still uses 248 keV rather than the NEST-revised 230 keV. Tungsten cross-checks carry a ~166× form-factor ambiguity <a href="https://arxiv.org/abs/2612.25333">arXiv:2612.25333</a>.</li>
+<li><strong>C₉.</strong> A charm loop and a Z′ both beat the SM by ~7σ <a href="https://arxiv.org/abs/2612.28213">arXiv:2612.28213</a>. R_K at Upgrade II would separate them at ~6σ.</li>
+<li><strong>HVP.</strong> Dropping CMD-3 shifts a_μ^ππ by −11.5×10⁻¹⁰ <a href="https://arxiv.org/abs/2612.37673">arXiv:2612.37673</a>. Radiative Bhabha has now been added to BabaYaga <a href="https://arxiv.org/abs/2612.30784">arXiv:2612.30784</a>, and the YFS LL fix <a href="https://arxiv.org/abs/2612.27148">arXiv:2612.27148</a> bears on the generator spread.</li>
+<li><strong>Small-scale DM.</strong> GRAVITY+ <a href="https://arxiv.org/abs/2612.31505">arXiv:2612.31505</a> calls its ~12,000 M☉ perturber incompatible with canonical CDM; its abundance argument needs scrutiny. Keshet&rsquo;s 72.1 GeV triad <a href="https://arxiv.org/abs/2612.34694">arXiv:2612.34694</a> is 2.3σ alone and sits against Fermi-LAT&rsquo;s null result.</li>
+<li><strong>X(2370) glueball reading.</strong> The test is S+P-wave dominance in decays <a href="https://arxiv.org/abs/2612.26702">arXiv:2612.26702</a>.</li>
+<li><strong>EFT fits.</strong> EW Sudakov logs in SMEFT weaken projected WW/WZ limits by up to ~80% <a href="https://arxiv.org/abs/2612.37360">arXiv:2612.37360</a>. Dimension-8 operators degrade the C_H constraint 15–20× <a href="https://arxiv.org/abs/2612.35263">arXiv:2612.35263</a>.</li>
 </ul>
 <h2 id="recurring-references">Recurring references</h2>
 <ul>
-<li>Ordering: <a href="https://arxiv.org/abs/2612.23152">arXiv:2612.23152</a>, <a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a>, <a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a></li>
-<li>LZ: <a href="https://arxiv.org/abs/2612.25030">arXiv:2612.25030</a></li>
-<li>Precision QED and electroweak: <a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>, <a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a>, <a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a></li>
-<li>Dense QCD: <a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a></li>
-<li>Migdal: <a href="https://arxiv.org/abs/2612.27371">arXiv:2612.27371</a></li>
-<li>Phase transitions: <a href="https://arxiv.org/abs/2612.31337">arXiv:2612.31337</a></li>
-<li>GPU generation: <a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a>, <a href="https://arxiv.org/abs/2612.31171">arXiv:2612.31171</a></li>
-<li>ππ: <a href="https://arxiv.org/abs/2612.23117">arXiv:2612.23117</a></li>
+<li><a href="https://arxiv.org/abs/2612.27390">arXiv:2612.27390</a>: NuFit 7.0, the ordering baseline.</li>
+<li><a href="https://arxiv.org/abs/2612.34662">arXiv:2612.34662</a>: the drop-one ordering table.</li>
+<li><a href="https://arxiv.org/abs/2612.29281">arXiv:2612.29281</a>: helium closure.</li>
+<li><a href="https://arxiv.org/abs/2612.26383">arXiv:2612.26383</a>: C₅₀ Lamb shift.</li>
+<li><a href="https://arxiv.org/abs/2612.35074">arXiv:2612.35074</a>: Q_W^p for P2.</li>
+<li><a href="https://arxiv.org/abs/2612.27161">arXiv:2612.27161</a>: the N³LO pressure EOS studies will use.</li>
+<li><a href="https://arxiv.org/abs/2612.35710">arXiv:2612.35710</a>: four-loop splitting functions.</li>
+<li><a href="https://arxiv.org/abs/2612.29523">arXiv:2612.29523</a>: interference as a CP signal.</li>
+<li><a href="https://arxiv.org/abs/2612.35013">arXiv:2612.35013</a>: quantum full-colour shower.</li>
+<li><a href="https://arxiv.org/abs/2612.27381">arXiv:2612.27381</a>: MadGraph7.</li>
+<li><a href="https://arxiv.org/abs/2612.31523">arXiv:2612.31523</a>: HEPmate.</li>
+<li><a href="https://arxiv.org/abs/2612.27354">arXiv:2612.27354</a>: vector superradiance limits, corroborated by <a href="https://arxiv.org/abs/2612.37309">arXiv:2612.37309</a>.</li>
 </ul>
   </article>
   
@@ -2081,7 +2013,7 @@ digest thinks with. Read these to catch up after time away.</p>
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-22 09:09 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-23 07:23 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

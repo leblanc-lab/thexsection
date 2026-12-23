@@ -7,7 +7,103 @@
   <description>The standout papers, read in full</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>The four-loop singlet splitting functions in QCD</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-35710</link>
+    <guid isPermaLink="false">arxiv:2612.35710</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Thomas Gehrmann et al.</dc:creator>
+    <description><![CDATA[<p>Gehrmann, von Manteuffel, Schneider, Sotnikov and Yang obtain γ⁽³⁾_qg, γ⁽³⁾_gq and γ⁽³⁾_gg for symbolic n. Together with their earlier P_qq⁽³⁾ and non-singlet results, this completes four-loop DGLAP analytically.</p>
+<p><strong>Method.</strong>
+- The obstacle was the gauge-variant counterterm operators. They encode these through a generating functional, so every gluon and quark CTO Feynman rule can be rebuilt recursively from ghost OMEs alone.
+- A massive regulator lets all external momenta be set collinear. This partial-fractions the propagators and greatly simplifies the IBP reduction.
+- They compute 2000 even Mellin moments and fit them to a weight-≤7 harmonic-sum ansatz.</p>
+<p><strong>Checks.</strong>
+- The result reproduces all moments through n=22.
+- It confirms the quartic-Casimir qg/gq relation, the &ldquo;no π²&rdquo; prediction and reciprocity.
+- The weight-7 terms reproduce the four-loop 𝒩=4 twist-two anomalous dimension: wrapping in the planar part, and the non-planar Konishi value -17280 ζ_5/N_c².</p>
+<p><strong>New endpoint information.</strong>
+- Large x: the off-diagonal coefficients l_ij;k for k≤3 are new.
+- Small x: the NLL Casimir-scaling violation in P_gq survives at leading colour.
+- There is an NNLL ζ_2 discrepancy at next-to-leading power against the Davies–Kom–Moch–Vogt resummation. The paper flags this but does not resolve it.</p>
+<p><strong>Why it matters.</strong> N³LO PDF fits can now drop the splitting-function approximation uncertainty entirely. Ancillary parametrisations are accurate to &lt;10⁻⁵.</p>
+<p><strong>Caveat.</strong> The practical shift is modest. The moment-based approximations already agree to a few per cent at moderate and large x. Only the off-diagonal kernels at small x sit near the upper edge of their bands, which is where to look for effects on fitted gluons.</p>]]></description>
+  </item>
+
+  <item>
+    <title>There is no 2 GeV tetraquark in the exotic S-wave of ππ scattering</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-36064</link>
+    <guid isPermaLink="false">arxiv:2612.36064</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Gilberto Colangelo</dc:creator>
+    <description><![CDATA[<p>Colangelo argues that the claimed I=2 pole near 2 GeV (Guerrieri–Häring–Su, from the S-matrix bootstrap) is an artefact of the optimisation.</p>
+<p><strong>Roy-equation check.</strong>
+- He extends the S2-wave Roy representation to 2 GeV. The estimated truncation error is 𝒪(10⁻³⁾, against ΔRe t²_0∼0.5 needed for a pole.
+- The resulting unitarity bound shows that GHS&rsquo;s Im t²_0 dips below it. Their other inputs must therefore differ.</p>
+<p><strong>The culprit.</strong>
+- The difference traces to a large P-wave bump near 1.4 GeV, which data exclude.
+- Interpolating from the Caprini–Colangelo–Leutwyler (CCL) Roy solution to the GHS P-wave moves an S2 zero from 2.05-i0.87 GeV toward the real axis.
+- Once the Roy equations are re-solved consistently, the zero stalls at 2.15-i0.68 GeV, so the bump alone is not enough.</p>
+<p><strong>The second driver: the Olsson sum rule.</strong>
+- The bootstrap ansatz falls off as s⁻¹/2 asymptotically, losing high-energy Regge strength (0.072 vs 0.095).
+- It also underestimates S0 below 1 GeV, contributing −0.037.
+- The extremisation makes up the ~0.05 shortfall between 1 and 2 GeV. It inflates the P-wave by about +0.04, and pushes Im t²_0 to its unitarity floor. That second effect is numerically marginal for the sum rule but decisive for the pole.</p>
+<p>The same mechanism explains why the pole location changes with the ansatz cutoff σ_max from run to run.</p>
+<p><strong>Caveats.</strong>
+- Complex pole positions lie outside the Lehmann ellipse and are diagnostic only.
+- The GHS curves were digitised by an LLM.
+- Most of the numerics were performed by Gemini.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Neural-Network Parametrisations of the e⁺e⁻ → Hadrons Cross-Sections</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-37673</link>
+    <guid isPermaLink="false">arxiv:2612.37673</guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Andr\'es Pinto et al.</dc:creator>
+    <description><![CDATA[<p>Pinto and Malaescu fit the π⁺π⁻ cross-section with a model-free neural network (NNxsec) and find that the CMD-3/KLOE split, not the fit uncertainty, dominates the answer.</p>
+<p><strong>Method.</strong>
+- The network is a positivity-preserving MLP. Each measurement is compared as a bin average (finite bins) or point value (scans).
+- The loss uses the full covariance χ².
+- Uncertainties come from 1000 replicas, each trained on a data replica drawn from the covariance.</p>
+<p><strong>Closure tests</strong> use a Gounaris–Sakurai–VDM truth:
+- Mean bias is (-0.03±0.01)% against a 0.21% spread.
+- 68% intervals cover 72.7% of the time, so they are mildly conservative.</p>
+<p><strong>Results over 0.3–1.8 GeV.</strong>
+- The global fit gives a_μ^ππ,LO=513.38±1.04 [1.53]×10⁻¹⁰; the bracketed error includes local PDG-style scaling for tensions.
+- A local combination (BLUE) of single-experiment fits gives 511.99±1.84 [2.67].
+- Tension is pervasive: in 0.6–0.9 GeV the scale factor exceeds 1 almost everywhere, with median χ²/ν=2.5. Mean residuals relative to the fit run from CMD-3 at +1.6% to KLOE at −2.8%.</p>
+<p><strong>Leave-one-out.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Removed</th>
+<th>Global fit shift</th>
+<th>BLUE shift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CMD-3</td>
+<td>−11.5</td>
+<td>−5.6</td>
+</tr>
+<tr>
+<td>KLOE</td>
+<td>+4.6</td>
+<td>+3.2</td>
+</tr>
+</tbody>
+</table>
+<p>Shifts are in units of 10⁻¹⁰. Without CMD-3, the two methods themselves differ by (4.5±1.3)×10⁻¹⁰.</p>
+<p><strong>Why it matters.</strong> The quoted errors capture local scatter, not the coherent CMD-3 vs. KLOE normalisation split. That split, and the choice of combination method, are the real systematics. This sharpens the stakes of last week&rsquo;s unitarity argument favouring CMD-3.</p>
+<p><strong>Caveats.</strong>
+- The new BaBar data are not included.
+- The global fit has χ²/N=1.72 on training data and 2.78 on validation.
+- Its statistical and systematic components add in quadrature to only within ~9% of the total.</p>]]></description>
+  </item>
 
   <item>
     <title>The weak charge of the proton at two loops</title>
@@ -3084,7 +3180,7 @@
 - <strong>Molecular content not quantified.</strong> The paper does not report a B_s⁰π⁰ width. That is today&rsquo;s discriminating number against Albaladejo et al. and Sánchez-Illana et al. It also gives no explicit compositeness, despite promising to quantify the admixture.
 - <strong>Radiative widths may be mislabeled.</strong> The quoted 58/55 keV values come from the Table 4 rows for B&rsquo;_s1(1P). The B_s1(1P) rows, which correspond to the state assigned to 5747 in Table 3, give 50.9/34.6 keV.
 - <strong>Bare-state wavefunctions.</strong> All radiative widths use quark-model wavefunctions, not the dressed ones.
-- <em><em>B_s2^</em> width is a fit, not a test.</em><strong>The ³P_0 strengt</strong>γ_0 was fitted to the B_s2^*(5840) width, so reproducing its 1.5 MeV is not an independent check.
+- <em><em>B_s2^</em> width is a fit, not a test.</em>* The ³P_0 strength γ_0 was fitted to the B_s2^*(5840) width, so reproducing its 1.5 MeV is not an independent check.
 - <strong>Residual offset.</strong> The 0⁺ still misses by ~30 MeV.</p>]]></description>
   </item>
 
@@ -3996,36 +4092,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Javier De Miguel et al.</dc:creator>
     <description><![CDATA[<p>A proof-of-principle DALI haloscope — a 20-plate yttria-stabilized zirconia Fabry–Pérot resonator read out by an antenna, run at fixed λ/8 spacing with Q_L≈2200 near 6.907 GHz and T_sys≃59 K — reinterprets 36 hours of data (originally an axion search) as a dark-photon search. No magnetic field is needed since kinetic mixing converts dark photons at the dielectric discontinuities. After baseline removal, iterative RFI masking, grand-spectrum stacking with the lab-frame line shape, and an end-to-end injection efficiency of η_e2e≃0.60, no significant excess survives. Fourteen retained clusters all fall below adopted confidence and are flagged for rescan. The result excludes kinetic mixing χ≲6.8×10⁻¹⁴ at 28.54 μeV (6.902 GHz), across 88.1% of the unmasked 28.482–28.610 μeV band at 90% CL — claimed as the strongest laboratory bound in this frequency range.</p>
 <p>Why it matters: it fits today&rsquo;s haloscope theme (alongside DALI&rsquo;s companion resonator paper), demonstrating that the open Fabry–Pérot architecture — whose cross section decouples from resonance frequency — can deliver competitive high-frequency limits with mature commercial hardware. As a magnet-free dark-photon channel, it is a cheap, fast complement to cavity haloscopes. Caveats are explicit: only a single frequency step (one plate spacing), a scaled-down prototype (~1:100 in area), an undercoupled antenna (β≃0.36), assumption that dark photons saturate the local density with randomly-oriented polarization (κ²⁼¹/3), and a residual 0.09σ baseline systematic.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Qubit-Qutrit Quantum Tomography of hadronic Λφ and ΛK*⁰ systems</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-11151</link>
-    <guid isPermaLink="false">arxiv:2609.11151</guid>
-    <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Veronica Kanachova et al.</dc:creator>
-    <description><![CDATA[<p>Extending collider quantum tomography to unequal-spin final states, Kanachova et al. formalize the spin-½⊗1 density matrix for Λφ and ΛK*⁰ pairs and confront its inescapable incompleteness: the parity-violating Λ→pπ⁻ is fully self-analyzing, but the parity-conserving V→PP decay carries no rank-1 (dipole) analyzer, so only 23 of the 35 spin parameters are measurable — the meson vector polarization Pᵢ (3) and the dipole–dipole correlations Cᵢⱼ (9) drop out identically. The key result is that entanglement can still be certified exactly from this censored data. Zeroing the 12 missing parameters is equivalent to a &ldquo;partial time reversal&rdquo; on the meson (𝒰_B∘T_B), and the reconstruction ρ_meas satisfies ρ_meas^{T_B}=𝒰_B(ρ_meas), so the Peres–Horodecki test collapses to a single diagonalization: a negative eigenvalue of ρ_meas certifies entanglement, with no false positives, and no analysis of the same 23 observables can do better. Pure entangled states retain exactly half their negativity; mixed states have quantifiable &ldquo;blind windows&rdquo; (e.g. isotropic-noise dilution entangled for p&gt;1/4 but uncertifiable until p&gt;2/5).</p>
-<p>Why it matters: this opens a new hadronization probe. Because local dressing cannot create entanglement, surviving correlations lower-bound the quark-pair correlation at production, and comparing degradation in Λφ/ΛK*⁰ (meson channel) against ΛΛ̄ (baryon channel) as a function of ΔR isolates p_meson vs p_baryon — a coherence-transport quantity never measured. Estimators are simple angular moments extractable from existing datasets. Caveat: the theorems&rsquo; validity relies on the specific 12-parameter censoring; other 12-subsets give false positives, and much of the numerical verification was AI-assisted (Claude Opus 5) with a stated but unproven pure-state conjecture.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Positive- and negative-parity charm-strange and bottom-strange mesons from lattice QCD</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-11026</link>
-    <guid isPermaLink="false">arxiv:2609.11026</guid>
-    <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Forrest Guyton et al.</dc:creator>
-    <description><![CDATA[<p>Guyton and Meinel deliver a full RBC/UKQCD determination of decay constants, binding energies, and Weinberg compositeness for the lightest scalar, pseudoscalar, vector, and axial-vector Dₛ and Bₛ mesons, using domain-wall light/strange quarks and anisotropic clover charm/bottom on seven ensembles (mπ = 139–431 MeV, a = 0.073–0.114 fm) with combined chiral-continuum extrapolation. For negative-parity states they obtain f_{Dₛ}=251.4(2.1)(0.4)(2.5) MeV, f_{Dₛ<em>}=272.5(4.3)(1.0)(2.7), f_{Bₛ}=228.4(5.8)(0.5)(2.3), f_{Bₛ</em>}=229.2(4.4)(0.8)(2.3) MeV, plus ratios f_{Dₛ<em>}/f_{Dₛ}=1.086(14)(11) and f_{Bₛ</em>}/f_{Bₛ}=1.003(22)(10), consistent with FLAG. The positive-parity sector uses a GEVP with q̄q, derivative, and meson-meson-scattering operators (the latter at both source and sink), Lüscher&rsquo;s method, and effective-range expansions to extract infinite-volume bound-state masses: m_{Dₛ0<em>}−m_D−m_K=−48(14)(4) MeV, m_{Dₛ1}−m_{D</em>}−m_K=−61(15)(2), m_{Bₛ0<em>}−m_B−m_K=−69(13)(4), m_{Bₛ1}−m_{B</em>}−m_K=−77(10)(5). The charm results agree with experiment (−45.0(6), −44.7(6) MeV). Positive-parity decay constants — including the first-ever lattice f_{Bₛ0*}=207(12)(8)(2) and f_{Bₛ1}=196(16)(11)(2) MeV — are reported.</p>
-<p>Why it matters: the below-threshold binding, small positive-parity decay constants, and scattering lengths consistently support a predominantly D⁽<em>⁾K/B⁽</em>⁾K molecular interpretation of the Dₛ0*(2317)-like states, and the negative-parity constants feed dispersive bounds on b→s form factors relevant to the b→sℓℓ anomalies. Caveats acknowledged: two-pion left-hand cuts (which extend above the ground-state energies at low mπ) are neglected, invalidating strict Lüscher/ERE there, and weak-binding corrections to Weinberg&rsquo;s criterion are expected to be large in some channels.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Distinguishing a pseudoscalar from a vector t t̄ resonance with top-quark spin correlations at the HL-LHC</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-11641</link>
-    <guid isPermaLink="false">arxiv:2609.11641</guid>
-    <pubDate>Fri, 11 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ahmed Bellagroudi et al.</dc:creator>
-    <description><![CDATA[<p>Bellagroudi and Fassi ask a post-discovery question: given a t t̄ resonance, can dilepton spin correlations separate a CP-odd 2HDM pseudoscalar A (0⁻, spin-singlet ¹S₀, iγ₅ vertex) from a leptophobic topcolor Z′ (1⁻, chiral vector)? Using MadGraph+Pythia+Delphes with matrix-element spin-preserving decays and neutrino-weighting reconstruction, they find a parton-level helicity-correlation gap Δc_hel≃0.43 (A: +0.33, Z′: −0.08), nearly mass-independent, surviving reconstruction with dilution ≈0.66. Normalizing A to CMS HIG-22-013 coupling limits and rate-matching Z′ so the test probes spin structure, the LO t t̄-only baseline gives 2.27σ (400 GeV) and 2.74σ (800 GeV) at 3000 fb⁻¹, using a 4×4 (c_hel, c_han) template likelihood. Reverse non-nested direction agrees; equal-yield tests give 1.86 and 2.70σ (confirming 800 GeV is shape-driven); profiling a Gaussian-constrained SM c_hel nuisance yields 2.07/2.63σ (optimistic) down to 1.67/2.26σ. A g⁴-mapped scan places 5σ at couplings ~22%/16% above reference.</p>
-<p>Why it matters: this makes the toponium-vs-scalar interpretation debate quantitative, showing spin correlations can in principle assign resonance spin/parity where a rate excess cannot. The 800 GeV point is the cleanest demonstration; 400 GeV is intrinsically fragile because the near-threshold SM continuum is itself spin-singlet/pseudoscalar-like (the same physics driving threshold entanglement enhancement), and 1500 GeV is unreachable (~12 events). Honest caveats abound: LO normalization, fixed on-shell widths, no non-t t̄ backgrounds, and — critically — omitted signal–continuum interference, plus a single-mode &ldquo;bracket&rdquo; nuisance rather than a proper mass-dependent sideband fit.</p>]]></description>
   </item>
 
 </channel>
