@@ -7,7 +7,54 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Effect of hadronic matter on parton energy loss</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-38226</link>
+    <guid isPermaLink="false">arxiv:2612.38226</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ritoban Datta et al.</dc:creator>
+    <description><![CDATA[<p>Datta and Majumder extend MATTER+LBT (JETSCAPE v3.5, AA22 tune) energy loss below T_c. They do this by modifying the recoil distribution of medium partons: n_R ∝ 1/(exp[E F(T)/T] ± 1), with F = 1 + (a/T)^n. In the small-angle limit this gives m_D² → m_D²/F², Γ → Γ/F and q̂ ∝ F⁻³ up to a log. As a result q̂/T³ turns over near T_c, qualitatively matching lattice, instead of rising as HTL does.</p>
+<p>Setup and choices:
+- They take n=1 and a=25 MeV. n was not fitted to data.
+- α_s^fix is raised from 0.3 to 0.45 to compensate for the reduced q̂ and for EPS09 shadowing.
+- An in-nucleus σ_inel normalisation factor is fixed from simultaneous hadron and jet R_pPb: √λ ≈ 1.1 ± 5%.</p>
+<p>Results in 5.02 TeV Pb–Pb:
+- <strong>Hadron R_AA:</strong> improved agreement for charged hadrons at p_T ≲ 30 GeV, the long-standing jet–hadron tension in JETSCAPE.
+- <strong>v₂:</strong> the centrality dependence of high-p_T v₂ is reproduced for hadrons and R=0.2 jets.
+- <strong>Peripheral events:</strong> suppression at low p_T is slightly underestimated in 50–60%. The authors attribute this to the impact-parameter-independent EPS09.</p>
+<p>For substructure specifically, the only observable is the ALICE Soft Drop r_g ratio for charged jets with 60–80 GeV, R=0.2 (central) and R=0.4 (semi-peripheral). The text says only that the model is &ldquo;further tested&rdquo; against it and gives no statement of agreement or tension. Treat it as a comparison, not a result.</p>
+<p>Caveats:
+- This is proceedings-length, and figure references in the text are garbled.
+- The coupling retune means the improvement is not cleanly attributable to hadronic-phase loss versus shadowing.
+- A Bayesian extraction of a_n is deferred.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Probing up-flavoured portal dark QCD at the energy and intensity frontiers</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-38573</link>
+    <guid isPermaLink="false">arxiv:2612.38573</guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Chih-Ting Lu et al.</dc:creator>
+    <description><![CDATA[<p>This is primarily a BSM/LLP paper. Its substructure content is the 14 TeV HL-LHC semivisible emerging jet (SVEJ) tagger for flavoured up-type (u, c, t) portals, where dark-pion lifetime hierarchies give partly displaced, partly invisible jets.</p>
+<p>Tagging chain:
+- <strong>Displacement:</strong> ⟨d_xy⟩ plus α_3D, with D_N^max extended to 12. Raising D_N^max over the tested values (4, 8, 10, 12) improved separation.
+- <strong>Track-based girth:</strong> g_j &gt; 0.10 on both tagged jets. This uses all associated tracks, following the CMS flavour-aligned EJ definition.
+- <strong>Jet mass, noTop channel only:</strong> m_J1 &gt; 40 GeV and m_J2 &gt; 20 GeV, driven by Λ_D = 10 GeV and wide-angle dark radiation. Jet mass is dropped in the Top channel because hadronic tops overlap the signal.
+- <strong>Missing-energy kinematics:</strong> M_T(J_i) cuts in the Top channel; p_T^miss/M_T(J1,J2) &gt; 0.1 in the noTop channel.
+- <strong>Rejected variables:</strong> M_T2, Δφ(J1, MET) and razor variables showed heavy signal–background overlap or no added separation.</p>
+<p>Reach:
+- Flavoured mediator-pair reach is about 2.1 TeV (SVEJ) and 2.2 TeV (far detectors, background-free).
+- In the unflavoured case, the EJ reach is about 2.0 TeV at 3000 fb⁻¹, and ANUBIS reaches about 2.4 TeV.</p>
+<p>Caveats:
+- Backgrounds are 10⁶-event Pythia samples with parameterized reconstruction and no background uncertainties.
+- The Top channel uses truth-assisted dark-quark jet matching.
+- Signal regions are not combined.
+- Removing online b-tagging from the dijet trigger is not shown to be bandwidth-feasible.
+- The supplied text is truncated.</p>
+<p><strong>Overlap with the first paper:</strong> essentially none beyond both using groomed or track-based jet-shape observables as secondary handles.</p>]]></description>
+  </item>
 
   <item>
     <title>Multi-Point Probes of Hadronization with Energy Correlators</title>
@@ -4078,26 +4125,6 @@
     <description><![CDATA[<p>CMS (EXO-24-001, 138 fb⁻¹) searches for a boosted, potentially displaced dark-sector topology: Y₁ → χ₂χ₂, each χ₂ → χ₁ + Y₀(→qq̄), with Y₀ fixed at 1 GeV so that the four light-quark prongs merge into a single AK8 jet recoiling against an ISR jet. No excess; limits set on the χ₂χ₁Y₀ coupling and Y₁ mass for the benchmark points in their scan (mediator 100–500 GeV, Lxy from O(0.1) to O(10³) mm).</p>
 <p>The substructure content is the reason to read this. The tagger is an <strong>interaction network</strong> (not ParticleNet), chosen explicitly so that secondary-vertex information can be added as heterogeneous graph inputs alongside PF-candidate four-momenta — the argument being that displaced multiprong jets carry nonlocal constituent correlations that local-neighborhood architectures capture less well. Fully connected graph, SV-augmented nodes. Reported AUC ranges 0.95 (light, prompt) down to 0.88 (heaviest + most displaced), with the degradation attributed both to boost (four prongs overlapping) and to displacement (track association / SV reconstruction / subjet-parton matching breaking down). SR is sGNN &gt; 0.8; QCD estimated via a 0.4 &lt; sGNN &lt; 0.8 sideband with per-bin MC transfer factors.</p>
 <p>The more transferable methodological point: they <strong>extend Lund-jet-plane substructure reweighting (<a href="https://arxiv.org/abs/2507.07775">arXiv:2507.07775</a>) to displaced large-radius jets for the first time</strong>, applying per-prong data/MC corrections. The caveat is stark — resulting tagger-efficiency uncertainties are <strong>50–70%</strong>, dominated by subjet-matching failures (quarks near the AK8 boundary, unmatched or ambiguous subjets) that worsen at low mediator mass where prongs collimate. So the technique is demonstrated but not yet precise for highly boosted displaced substructure; treat the AUC numbers as the achievable ceiling and the 50–70% SF uncertainty as the real limitation.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Counting b-jets at the FCC-ee as a probe of top-quark flavor physics</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-09856</link>
-    <guid isPermaLink="false">arxiv:2607.09856</guid>
-    <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Shaouly Bar-Shalom et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet tagging, b-jet, b-jets) — abstract only, not yet read for a briefing.</em></p>
-<p>We explore the sensitivity of a future FCC-ee to multi-TeV new physics (NP) that can generate vector, scalar and tensor flavor-changing (FC) eetu_k contact interactions (u_k=u,c for k=1,2), probed via single top-quark production, e⁺ e⁻ →t u̅_k, t u̅_k γ (+ c.c.) and leading (following the top-quark decay) to two- and four-jet signals, e⁺ e⁻ →2j + X, 4j + X, where X denotes any non-jet final-state particles. Our analysis exploits an approximately conserved Standard Model (SM) quantum number introduced in [1] and termed &ldquo;b-Parity&rdquo; (b_P), which is applicable to scattering processes of the type e⁺ e⁻ →n ·j_b + m ·j_ℓ+ X, where n and m are the number of produced b-jets and light-jets (u,d,c,s, and/or gluons) and b_P=(-1)ⁿ. The FC eetu_k four-fermion interactions can generate distinct b_P-odd (b_P = -1) signals in these multi-jet events, for which the only significant SM background stems from b-jet misidentification. We demonstrate that the FCC-ee, operating at a √(s) = 240 GeV (the ZH run phase) with high luminosity and excellent flavor-tagging performance, is an ideal platform to search for these b_P-odd signatures. Indeed, by simply counting the number of final-state b-jets, the FCC-ee can probe NP scales of Λ∼10 TeV for the new heavy states that generate the vector, scalar and tensor eetu and/or eetc interactions. This reach, remarkably about 40 times the assumed FCC-ee center-of-mass energy, improves upon current bounds on some of these four-fermion operators by an order of magnitude and it critically relies on high-purity b-jet tagging.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Benchmarking the Nearside Energy-Energy Correlators with Mellin Transform</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-09860</link>
-    <guid isPermaLink="false">arxiv:2607.09860</guid>
-    <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yuxun Guo et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (energy correlators) — abstract only, not yet read for a briefing.</em></p>
-<p>We investigate nearside energy-energy correlators (EECs) at small angles, explicitly incorporating the QCD scaling behavior in both the perturbative and post-confinement regimes through a Mellin-transform framework. As an illustration, we show that a single parameter, Λ, characterizing the transition scale between the two regimes, provides an excellent description of nearside EECs in e⁺e⁻ annihilation, including the recent ALEPH analysis as well as earlier measurements across different energies, with next-to-next-to-leading-order accuracy and next-to-next-to-leading-logarithmic resummation.</p>]]></description>
   </item>
 
 </channel>

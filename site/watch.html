@@ -39,6 +39,47 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Thursday, December 24, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
+  </div>
+  <h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<h3 id="arxiv261238226-effect-of-hadronic-matter-on-parton-energy-loss-ritoban-datta-et-al"><a href="https://arxiv.org/abs/2612.38226">arXiv:2612.38226</a> — Effect of hadronic matter on parton energy loss (Ritoban Datta et al.)</h3>
+<p>Datta and Majumder extend MATTER+LBT (JETSCAPE v3.5, AA22 tune) energy loss below T_c. They do this by modifying the recoil distribution of medium partons: n_R ∝ 1/(exp[E F(T)/T] ± 1), with F = 1 + (a/T)^n. In the small-angle limit this gives m_D² → m_D²/F², Γ → Γ/F and q̂ ∝ F⁻³ up to a log. As a result q̂/T³ turns over near T_c, qualitatively matching lattice, instead of rising as HTL does.</p>
+<p>Setup and choices:
+- They take n=1 and a=25 MeV. n was not fitted to data.
+- α_s^fix is raised from 0.3 to 0.45 to compensate for the reduced q̂ and for EPS09 shadowing.
+- An in-nucleus σ_inel normalisation factor is fixed from simultaneous hadron and jet R_pPb: √λ ≈ 1.1 ± 5%.</p>
+<p>Results in 5.02 TeV Pb–Pb:
+- <strong>Hadron R_AA:</strong> improved agreement for charged hadrons at p_T ≲ 30 GeV, the long-standing jet–hadron tension in JETSCAPE.
+- <strong>v₂:</strong> the centrality dependence of high-p_T v₂ is reproduced for hadrons and R=0.2 jets.
+- <strong>Peripheral events:</strong> suppression at low p_T is slightly underestimated in 50–60%. The authors attribute this to the impact-parameter-independent EPS09.</p>
+<p>For substructure specifically, the only observable is the ALICE Soft Drop r_g ratio for charged jets with 60–80 GeV, R=0.2 (central) and R=0.4 (semi-peripheral). The text says only that the model is &ldquo;further tested&rdquo; against it and gives no statement of agreement or tension. Treat it as a comparison, not a result.</p>
+<p>Caveats:
+- This is proceedings-length, and figure references in the text are garbled.
+- The coupling retune means the improvement is not cleanly attributable to hadronic-phase loss versus shadowing.
+- A Bayesian extraction of a_n is deferred.</p>
+<h3 id="arxiv261238573-probing-up-flavoured-portal-dark-qcd-at-the-energy-and-intensity-frontiers-chih-ting-lu-et-al"><a href="https://arxiv.org/abs/2612.38573">arXiv:2612.38573</a> — Probing up-flavoured portal dark QCD at the energy and intensity frontiers (Chih-Ting Lu et al.)</h3>
+<p>This is primarily a BSM/LLP paper. Its substructure content is the 14 TeV HL-LHC semivisible emerging jet (SVEJ) tagger for flavoured up-type (u, c, t) portals, where dark-pion lifetime hierarchies give partly displaced, partly invisible jets.</p>
+<p>Tagging chain:
+- <strong>Displacement:</strong> ⟨d_xy⟩ plus α_3D, with D_N^max extended to 12. Raising D_N^max over the tested values (4, 8, 10, 12) improved separation.
+- <strong>Track-based girth:</strong> g_j &gt; 0.10 on both tagged jets. This uses all associated tracks, following the CMS flavour-aligned EJ definition.
+- <strong>Jet mass, noTop channel only:</strong> m_J1 &gt; 40 GeV and m_J2 &gt; 20 GeV, driven by Λ_D = 10 GeV and wide-angle dark radiation. Jet mass is dropped in the Top channel because hadronic tops overlap the signal.
+- <strong>Missing-energy kinematics:</strong> M_T(J_i) cuts in the Top channel; p_T^miss/M_T(J1,J2) &gt; 0.1 in the noTop channel.
+- <strong>Rejected variables:</strong> M_T2, Δφ(J1, MET) and razor variables showed heavy signal–background overlap or no added separation.</p>
+<p>Reach:
+- Flavoured mediator-pair reach is about 2.1 TeV (SVEJ) and 2.2 TeV (far detectors, background-free).
+- In the unflavoured case, the EJ reach is about 2.0 TeV at 3000 fb⁻¹, and ANUBIS reaches about 2.4 TeV.</p>
+<p>Caveats:
+- Backgrounds are 10⁶-event Pythia samples with parameterized reconstruction and no background uncertainties.
+- The Top channel uses truth-assisted dark-quark jet matching.
+- Signal regions are not combined.
+- Removing online b-tagging from the dijet trigger is not shown to be bandwidth-feasible.
+- The supplied text is truncated.</p>
+<p><strong>Overlap with the first paper:</strong> essentially none beyond both using groomed or track-based jet-shape observables as secondary handles.</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Wednesday, December 23, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
@@ -3950,7 +3991,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-23 07:41 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-24 07:20 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
