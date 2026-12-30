@@ -7,7 +7,27 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Kantorovich Strikes Back! Wasserstein GANs are not Optimal Transport?</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2023.html#a2206-07767</link>
+    <guid isPermaLink="false">arxiv:2206.07767</guid>
+    <pubDate>Mon, 09 Jan 2023 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Alexander Korotin et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport, title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>Wasserstein Generative Adversarial Networks (WGANs) are the popular generative models built on the theory of Optimal Transport (OT) and the Kantorovich duality. Despite the success of WGANs, it is still unclear how well the underlying OT dual solvers approximate the OT cost (Wasserstein-1 distance, 𝕎_1) and the OT gradient needed to update the generator. In this paper, we address these questions. We construct 1-Lipschitz functions and use them to build ray monotone transport plans. This strategy yields pairs of continuous benchmark distributions with the analytically known OT plan, OT cost and OT gradient in high-dimensional spaces such as spaces of images. We thoroughly evaluate popular WGAN dual form solvers (gradient penalty, spectral normalization, entropic regularization, etc.) using these benchmark pairs. Even though these solvers perform well in WGANs, none of them faithfully compute 𝕎_1 in high dimensions. Nevertheless, many provide a meaningful approximation of the OT gradient. These observations suggest that these solvers should not be treated as good estimators of 𝕎_1, but to some extent they indeed can be used in variational problems requiring the minimization of 𝕎_1.</p>]]></description>
+  </item>
+
+  <item>
+    <title>On adversarial robustness and the use of Wasserstein ascent-descent dynamics to enforce it</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2023.html#a2301-03662</link>
+    <guid isPermaLink="false">arxiv:2301.03662</guid>
+    <pubDate>Mon, 09 Jan 2023 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Camilo Garcia Trillos et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>We propose iterative algorithms to solve adversarial problems in a variety of supervised learning settings of interest. Our algorithms, which can be interpreted as suitable ascent-descent dynamics in Wasserstein spaces, take the form of a system of interacting particles. These interacting particle dynamics are shown to converge toward appropriate mean-field limit equations in certain large number of particles regimes. In turn, we prove that, under certain regularity assumptions, these mean-field equations converge, in the large time limit, toward approximate Nash equilibria of the original adversarial learning problems. We present results for nonconvex-nonconcave settings, as well as for nonconvex-concave ones. Numerical experiments illustrate our results.</p>]]></description>
+  </item>
 
   <item>
     <title>WPPNets and WPPFlows: The Power of Wasserstein Patch Priors for Superresolution</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mateusz Przyborowski et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
 <p>Gaussian mixture models find their place as a powerful tool, mostly in the clustering problem, but with proper preparation also in feature extraction, pattern recognition, image segmentation and in general machine learning. When faced with the problem of schema matching, different mixture models computed on different pieces of data can maintain crucial information about the structure of the dataset. In order to measure or compare results from mixture models, the Wasserstein distance can be very useful, however it is not easy to calculate for mixture distributions. In this paper we derive one of possible approximations for the Wasserstein distance between Gaussian mixture models and reduce it to linear problem. Furthermore, application examples concerning real world data are shown.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Physics Community Needs, Tools, and Resources for Machine Learning</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2022.html#a2203-16255</link>
-    <guid isPermaLink="false">arxiv:2203.16255</guid>
-    <pubDate>Wed, 30 Mar 2022 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Philip Harris et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (Nhan Tran, Philip Harris) — original abstract; no AI summary.</em></p>
-<p>Machine learning (ML) is becoming an increasingly important component of cutting-edge physics research, but its computational requirements present significant challenges. In this white paper, we discuss the needs of the physics community regarding ML across latency and throughput regimes, the tools and resources that offer the possibility of addressing these needs, and how these can be best utilized and accessed in the coming years.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Optimal transport for causal discovery</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2022.html#a2201-09366</link>
-    <guid isPermaLink="false">arxiv:2201.09366</guid>
-    <pubDate>Tue, 29 Mar 2022 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ruibo Tu et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>To determine causal relationships between two variables, approaches based on Functional Causal Models (FCMs) have been proposed by properly restricting model classes; however, the performance is sensitive to the model assumptions, which makes it difficult to use. In this paper, we provide a novel dynamical-system view of FCMs and propose a new framework for identifying causal direction in the bivariate case. We first show the connection between FCMs and optimal transport, and then study optimal transport under the constraints of FCMs. Furthermore, by exploiting the dynamical interpretation of optimal transport under the FCM constraints, we determine the corresponding underlying dynamical process of the static cause-effect pair data. It provides a new dimension for describing static causal discovery tasks while enjoying more freedom for modeling the quantitative causal influences. In particular, we show that Additive Noise Models (ANMs) correspond to volume-preserving pressureless flows. Consequently, based on their velocity field divergence, we introduce a criterion for determining causal direction. With this criterion, we propose a novel optimal transport-based algorithm for ANMs which is robust to the choice of models and extend it to post-nonlinear models. Our method demonstrated state-of-the-art results on both synthetic and causal discovery benchmark datasets.</p>]]></description>
   </item>
 
 </channel>

@@ -7,7 +7,27 @@
   <description>Machine learning</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Distributionally Robust Prescriptive Analytics with Wasserstein Distance</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2021.html#a2106-05724</link>
+    <guid isPermaLink="false">arxiv:2106.05724</guid>
+    <pubDate>Thu, 10 Jun 2021 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tianyu Wang et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
+<p>In prescriptive analytics, the decision-maker observes historical samples of (X, Y), where Y is the uncertain problem parameter and X is the concurrent covariate, without knowing the joint distribution. Given an additional covariate observation x, the goal is to choose a decision z conditional on this observation to minimize the cost 𝔼[c(z,Y)|X=x]. This paper proposes a new distributionally robust approach under Wasserstein ambiguity sets, in which the nominal distribution of Y|X=x is constructed based on the Nadaraya-Watson kernel estimator concerning the historical data. We show that the nominal distribution converges to the actual conditional distribution under the Wasserstein distance. We establish the out-of-sample guarantees and the computational tractability of the framework. Through synthetic and empirical experiments about the newsvendor problem and portfolio optimization, we demonstrate the strong performance and practical value of the proposed framework.</p>]]></description>
+  </item>
+
+  <item>
+    <title>RNN with Particle Flow for Probabilistic Spatio-temporal Forecasting</title>
+    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2021.html#a2106-06064</link>
+    <guid isPermaLink="false">arxiv:2106.06064</guid>
+    <pubDate>Thu, 10 Jun 2021 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Soumyasundar Pal et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (particle flow) — original abstract; no AI summary.</em></p>
+<p>Spatio-temporal forecasting has numerous applications in analyzing wireless, traffic, and financial networks. Many classical statistical models often fall short in handling the complexity and high non-linearity present in time-series data. Recent advances in deep learning allow for better modelling of spatial and temporal dependencies. While most of these models focus on obtaining accurate point forecasts, they do not characterize the prediction uncertainty. In this work, we consider the time-series data as a random realization from a nonlinear state-space model and target Bayesian inference of the hidden states for probabilistic forecasting. We use particle flow as the tool for approximating the posterior distribution of the states, as it is shown to be highly effective in complex, high-dimensional settings. Thorough experimentation on several real world time-series datasets demonstrates that our approach provides better characterization of uncertainty while maintaining comparable accuracy to the state-of-the art point forecasting methods.</p>]]></description>
+  </item>
 
   <item>
     <title>MLPF: Efficient machine-learned particle-flow reconstruction using graph neural networks</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Giuseppe Di Guglielmo et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (jet identification, Large Hadron Collider, collider, Nhan Tran, Philip Harris) — original abstract; no AI summary.</em></p>
 <p>We present the implementation of binary and ternary neural networks in the hls4ml library, designed to automatically convert deep neural network models to digital circuits with FPGA firmware. Starting from benchmark models trained with floating point precision, we investigate different strategies to reduce the network&rsquo;s resource consumption by reducing the numerical precision of the network parameters to binary or ternary. We discuss the trade-off between model accuracy and resource consumption. In addition, we show how to balance between latency and accuracy by retaining full precision on a selected subset of network components. As an example, we consider two multiclass classification tasks: handwritten digit recognition with the MNIST data set and jet identification with simulated proton-proton collisions at the CERN Large Hadron Collider. The binary and ternary implementation has similar performance to the higher precision implementation while using drastically fewer FPGA resources.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Multi-marginal optimal transport and probabilistic graphical models</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2020.html#a2006-14113</link>
-    <guid isPermaLink="false">arxiv:2006.14113</guid>
-    <pubDate>Thu, 25 Jun 2020 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Isabel Haasler et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: optimal transport) — original abstract; no AI summary.</em></p>
-<p>We study multi-marginal optimal transport problems from a probabilistic graphical model perspective. We point out an elegant connection between the two when the underlying cost for optimal transport allows a graph structure. In particular, an entropy regularized multi-marginal optimal transport is equivalent to a Bayesian marginal inference problem for probabilistic graphical models with the additional requirement that some of the marginal distributions are specified. This relation on the one hand extends the optimal transport as well as the probabilistic graphical model theories, and on the other hand leads to fast algorithms for multi-marginal optimal transport by leveraging the well-developed algorithms in Bayesian inference. Several numerical examples are provided to highlight the results.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Fair Regression with Wasserstein Barycenters</title>
-    <link>https://leblanc-lab.github.io/thexsection/cs-lg/2020.html#a2006-07286</link>
-    <guid isPermaLink="false">arxiv:2006.07286</guid>
-    <pubDate>Tue, 23 Jun 2020 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Evgenii Chzhen et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (title: wasserstein) — original abstract; no AI summary.</em></p>
-<p>We study the problem of learning a real-valued function that satisfies the Demographic Parity constraint. It demands the distribution of the predicted output to be independent of the sensitive attribute. We consider the case that the sensitive attribute is available for prediction. We establish a connection between fair regression and optimal transport theory, based on which we derive a close form expression for the optimal fair predictor. Specifically, we show that the distribution of this optimum is the Wasserstein barycenter of the distributions induced by the standard regression function on the sensitive groups. This result offers an intuitive interpretation of the optimal fair prediction and suggests a simple post-processing algorithm to achieve fairness. We establish risk and distribution-free fairness guarantees for this procedure. Numerical experiments indicate that our method is very effective in learning fair models, with a relative increase in error rate that is inferior to the relative gain in fairness.</p>]]></description>
   </item>
 
 </channel>
