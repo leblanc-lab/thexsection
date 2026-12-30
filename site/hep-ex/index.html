@@ -36,13 +36,58 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">619 papers</span>
-  <span class="count">121 days</span>
+  <span class="count">622 papers</span>
+  <span class="count">122 days</span>
   <span class="count">since 2026</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    Wednesday, December 30, 2026
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-45466">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.45466" target="_blank" rel="noopener">arXiv:2612.45466</a>
+      
+      <a class="permalink" href="#a2612-45466" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Self-Supervised Learning for Mapping of Space-charge Distortions in Liquid Argon Time Projection Chambers</h3>
+    <p class="byline">Jack Cleeve et al.</p>
+    <div class="paper-body"><p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
+<p>Space-charge effects in liquid argon time projection chambers (LArTPCs) distort the electric field that drifts ionization electrons to the anode. This affects ionization charge recombination and shifts the reconstructed position of ionization electrons, worsening reconstruction performance if left uncorrected. To correct for these effects, traditional calibration methods use dedicated laser systems and/or cosmic-ray muons whose true endpoints and crossing points are inferred with input from a space-charge simulation. We present a self-supervised, physics-informed neural network that learns the drift-direction displacement map from the observed tracks alone. The network learns the map by using the deviation of cosmic-ray tracks from straight lines alongside a curvature penalty and boundary conditions at the faces of the detector. We validate the method on a ground-based LArTPC detector modeled after the Short-Baseline Near Detector (SBND) and on a detector modeled after the proposed balloon-borne Gamma-Ray and AntiMatter Survey (GRAMS) experiment. With 500,000 Geant4-simulated cosmic-ray tracks, the learned maps agree with the reference distortion maps to 0.38 mm and 0.21 mm root-mean-squared error, respectively, corresponding to median percent errors of 10% and 8%. The distortion map shapes are reproduced closely, with correlation coefficients of at least 0.98. The residual error is mainly a 5-7% underestimate of the overall displacement amplitude. The method is agnostic to distortion size and only moderately worsens with an order of magnitude fewer tracks. When applied to publicly available MicroBooNE data, the method is unable to reproduce the existing distortion map, and we discuss potential reasons for this under-performance. Our method provides a complementary approach to space-charge calibration, requiring neither dedicated calibration hardware nor a simulated distortion map.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-45551">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.45551" target="_blank" rel="noopener">arXiv:2612.45551</a>
+      
+      <a class="permalink" href="#a2612-45551" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">FIREFLY: An End-to-End Framework for Benchmarking Real-time Anomaly Detection in Particle Imaging Detectors and Example Application on LArTPC Open Data</h3>
+    <p class="byline">Seokju Chung et al.</p>
+    <div class="paper-body"><p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
+<p>Next-generation imaging detectors in particle and astroparticle physics, such as liquid argon time projection chambers, will record data at rates far beyond what can be stored and processed offline, so data must be selected in real time without losing rare signals that may be poorly modeled or not anticipated. We present FIREFLY, an end-to-end framework for developing and benchmarking real-time anomaly detection on particle-imaging detector data, from training to inference on a field-programmable gate array (FPGA). The pipeline has two parts. In the first, which is specific to the detector and the task, a large network (the Teacher) is trained on detector images to produce an anomaly score. In the second, which is largely independent of the application, the Teacher is compressed by knowledge distillation into a small quantized convolutional network (the Student), which is converted to firmware with hls4ml, deployed on an FPGA, and benchmarked for task performance, resource usage, latency, and power. As an example application, we train a convolutional autoencoder on cosmogenic backgrounds in public MicroBooNE data, with a small sample of simulated electron-neutrino interactions as outlier exposure, and distill it into two Students with 17 and 37 times fewer parameters, deployed on a Xilinx Alveo U250 card. At a background acceptance of 1%, the Students select about three times as many electron-neutrino interactions as a selection based on the integrated pixel intensity, match the Teacher performance, and agree closely between firmware and software implementations. Each occupies less than a fifth of one super logic region on the FPGA and processes a 64x64 image in under 50 microseconds. Signals that resemble the training background, such as muon-neutrino interactions, are only weakly separated. We discuss what is needed for deployment in running and future experiments.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-46960">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.46960" target="_blank" rel="noopener">arXiv:2612.46960</a>
+      
+      <a class="permalink" href="#a2612-46960" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Recent developments in Particle Flow Calorimetry - A snapshot</h3>
+    <p class="byline">Mary Cruz Fouz et al.</p>
+    <div class="paper-body"><p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
+<p>The Particle Flow Paradigm is a driver for most if not all detector concepts for current and future colliders. There are several approaches to implement particle flow in detectors. These include a high three-dimensional segmentation or the emphasis on measuring subcomponents of jets with high precision. This article reviews briefly the status of the various approaches mainly based on material shown at the LCWS2025 in Valencia.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -8566,7 +8611,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Original arXiv abstracts from new hep-ex announcements. No AI summaries. · built 2026-12-29 07:41 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+  <p>Original arXiv abstracts from new hep-ex announcements. No AI summaries. · built 2026-12-30 07:22 <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>

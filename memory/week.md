@@ -1,54 +1,56 @@
-# The Cross Section: weekly synthesis, week ending 2026-12-25
+# The Cross Section: rolling synthesis, week ending 2026-12-30
 
-The week's centre of gravity was **precision infrastructure reaching completion**. Four-loop DGLAP closed, the two-loop six-parton master integrals were finished, and NNLO fragmentation matching filled its last gap. Agent-built tools crossed from demos into a citable result, and $t\bar t$ spin observables settled into use as a working CP probe. Two conversations stayed live under the progress: the neutrino-ordering significance depends on assuming three flavours, and the S-matrix bootstrap is being audited for optimizer artefacts. The week closed with J-PARC's 5.6σ H-dibaryon claim, which has no prior thread in our record.
+*Sources: digests for 12-24, 12-25 and 12-30. No digests were provided for 12-26 through 12-29.*
+
+Four threads carried this holiday week. First, the master-integral programme reached a milestone: the two-loop six-parton integral set is now complete. Method papers on finding regions, and on avoiding master integrals altogether, followed immediately. Second, the bootstrap is now read with suspicion after Colangelo's 12-23 takedown, which traced a tetraquark to the optimizer, and each new extremal-amplitude claim gets checked against it. Third, the $t\bar t$ threshold excess gained its first dedicated off-shell event generator, alongside an argument that top NLO uncertainties are underestimated. Fourth, J-PARC E42 claimed the H-dibaryon at 5.6σ global, the week's biggest single result, and it still awaits scrutiny. In the background, the JUNO sterile-neutrino caveat on mass ordering was reinforced, and the LZ exothermic-dark-matter reading continued.
 
 ## Running themes
 
-- **$t\bar t$ spin/interference as a CP instrument (heating).** Batell et al. [arXiv:2612.29523](https://arxiv.org/abs/2612.29523) turned negative signal–background interference into a CP-odd polarization handle. With it, the authors can reach heavy scalars that leave no $m_{t\bar t}$ peak. Two days later Gonçalves et al. [arXiv:2612.35682](https://arxiv.org/abs/2612.35682) applied the same move at loop level, projecting the HL-LHC Higgs–top phase bound tightening from 26° to 6°. Matsuoka [arXiv:2612.38623](https://arxiv.org/abs/2612.38623) added an elementary-pseudoscalar entry to the toponium-vs-scalar dispute.
-- **Agents behind deterministic gates (heating).** The pattern is that the LLM proposes and code computes. Examples this week:
-  - HEPmate [arXiv:2612.31523](https://arxiv.org/abs/2612.31523)
-  - DYSMEFT [arXiv:2612.33302](https://arxiv.org/abs/2612.33302)
-  - Auto-PWA [arXiv:2612.37520](https://arxiv.org/abs/2612.37520), truth-level only
-  - PRAXIS [arXiv:2612.35622](https://arxiv.org/abs/2612.35622)
-  - PQCD Copilot [arXiv:2612.38837](https://arxiv.org/abs/2612.38837)
-
-  The counter-example is De Luca et al.'s de Sitter model [arXiv:2612.30255](https://arxiv.org/abs/2612.30255): its stability rests on unverified EFT assumptions.
-- **Multi-loop and evolution kernels closing (heating).**
-  - Four-loop singlet splitting functions [arXiv:2612.35710](https://arxiv.org/abs/2612.35710)
-  - Nonplanar two-loop six-point masters [arXiv:2612.39333](https://arxiv.org/abs/2612.39333)
-  - NNLO heavy-quark fragmentation matching [arXiv:2612.38700](https://arxiv.org/abs/2612.38700)
-  - Method-of-regions via Lee–Pomeransky critical points, found independently by two groups [arXiv:2612.39906](https://arxiv.org/abs/2612.39906), [arXiv:2612.41201](https://arxiv.org/abs/2612.41201)
-- **Colour beyond leading colour (emerging).**
-  - The first full-colour shower on quantum hardware [arXiv:2612.35013](https://arxiv.org/abs/2612.35013), with linear resource scaling.
-  - A classical tensor-network counterpart [arXiv:2612.35011](https://arxiv.org/abs/2612.35011).
-  - A map of where the $1/N$ expansion holds [arXiv:2612.37262](https://arxiv.org/abs/2612.37262).
-- **GPU-default (steady, spreading).** OpenLoops in Pepper brings GPU generation to NLO [arXiv:2612.31171](https://arxiv.org/abs/2612.31171), MAGI targets Geant4 transport [arXiv:2612.30880](https://arxiv.org/abs/2612.30880), and GUINEA-PIG X [arXiv:2612.41377](https://arxiv.org/abs/2612.41377) carries the bet into accelerator simulation.
-- **Phase-transition fragility list (steady).** Carena et al. [arXiv:2612.31337](https://arxiv.org/abs/2612.31337) offer a cheap non-LTE wall-velocity closure. Boto et al. [arXiv:2612.34293](https://arxiv.org/abs/2612.34293) find that LTE fails for strong transitions. The LTE entry looks increasingly retired.
+- **Amplitudes and integrals (heating).** Liu et al. [arXiv:2612.39333](https://arxiv.org/abs/2612.39333) completed the nonplanar two-loop six-point masters, which closes the integral side of NNLO four-jet production. Related work this week:
+  - Bargiela [arXiv:2612.37797](https://arxiv.org/abs/2612.37797) gave closed-form planar double-box masters.
+  - Benedek et al. [arXiv:2612.39906](https://arxiv.org/abs/2612.39906) and Novichkov [arXiv:2612.41201](https://arxiv.org/abs/2612.41201) independently mapped method-of-regions regions onto critical points.
+  - Xu [arXiv:2612.45428](https://arxiv.org/abs/2612.45428) offered a route that needs no master integrals at all.
+- **Bootstrap under scrutiny (heating).** Albert et al. [arXiv:2612.39789](https://arxiv.org/abs/2612.39789) and [arXiv:2612.41357](https://arxiv.org/abs/2612.41357) report that a large-N ρ extremum produces Regge trajectories that were never imposed. Correia et al. [arXiv:2612.45479](https://arxiv.org/abs/2612.45479) derive a rigorous finite-energy Froissart bound. In both cases the extremal amplitude's features need the same scrutiny Colangelo applied on 12-23.
+- **$t\bar t$ threshold and top Monte Carlo (heating).**
+  - Buonocore et al. [arXiv:2612.46392](https://arxiv.org/abs/2612.46392) released public POWHEG generators with an off-shell Coulomb Green's function.
+  - Frederix [arXiv:2612.45465](https://arxiv.org/abs/2612.45465) shows that b-jet-dependent NLO uncertainties in $t\bar tW$ are too small. This extends November's uncertainty audit to top MC.
+  - Matsuoka [arXiv:2612.38623](https://arxiv.org/abs/2612.38623) proposes an elementary pseudoscalar as the alternative to toponium.
+- **Exotic hadrons and poles (new).**
+  - The H-dibaryon claim [arXiv:2612.40369](https://arxiv.org/abs/2612.40369).
+  - Ji et al. [arXiv:2612.47073](https://arxiv.org/abs/2612.47073) find that chiral extrapolation of the two Λ(1405) poles is path-dependent.
+  - Lyu et al. [arXiv:2612.46026](https://arxiv.org/abs/2612.46026) find a HAL QCD quasivirtual pole near the $J/\psi J/\psi$ threshold.
+- **JUNO ordering conditional on three flavours (steady).** De Holanda et al. [arXiv:2612.39111](https://arxiv.org/abs/2612.39111) independently reproduce the sterile "clone" structure from the 12-16 Gonzalez-Garcia et al. stress test. Barbieri et al. [arXiv:2612.37631](https://arxiv.org/abs/2612.37631) find that BBN helium breaks the low-reheating rescue of 3+1.
+- **Agents and ML judged on real outputs (steady).**
+  - The CANON-built bases behind [arXiv:2612.39333](https://arxiv.org/abs/2612.39333) are the first agent contribution to a result people will cite.
+  - MLCollider [arXiv:2612.46391](https://arxiv.org/abs/2612.46391) fits the "LLM proposes, code computes" pattern.
+  - Two papers report honest failures on real data:
+    - Cleeve et al. [arXiv:2612.45466](https://arxiv.org/abs/2612.45466) cannot reproduce MicroBooNE's space-charge map from data.
+    - Jumawan et al. [arXiv:2612.46868](https://arxiv.org/abs/2612.46868) find a false discovery in ATLAS Open Data from a background method that closed in its control region.
 
 ## Turning points
 
-- **J-PARC E42 H-dibaryon** [arXiv:2612.40369](https://arxiv.org/abs/2612.40369). It is a ΛΛ structure at 2250.6 MeV, with 5.6σ global significance, sitting just below the ΞN threshold. This is a new thread.
-- **P2's SM target moved.** Czarnecki et al. [arXiv:2612.35074](https://arxiv.org/abs/2612.35074) apply two-loop matching and shift Q_W^p by roughly P2's own precision goal, before the experiment has run.
-- **Agent work contributed to a citable result.** The CANON framework built the bases for the six-point master integrals [arXiv:2612.39333](https://arxiv.org/abs/2612.39333).
-- **Four-loop DGLAP complete** [arXiv:2612.35710](https://arxiv.org/abs/2612.35710). It becomes the reference input for N³LO evolution.
-- **Bootstrap takedown.** Colangelo [arXiv:2612.36064](https://arxiv.org/abs/2612.36064) traced the claimed 2 GeV ππ tetraquark to an unphysical P-wave bump. This sets the scrutiny standard for later bootstrap claims.
+- **Six-parton two-loop integrals complete** ([arXiv:2612.39333](https://arxiv.org/abs/2612.39333)). The bottleneck for NNLO four-jet production shifts from integrals to amplitudes.
+- **NNLO fragmentation inputs complete.** Biello et al. [arXiv:2612.38700](https://arxiv.org/abs/2612.38700) supply the last missing heavy-quark threshold matching for NNLO variable-flavour fragmentation fits. This follows spacelike four-loop evolution on 12-23.
+- **H-dibaryon claimed.** J-PARC E42 [arXiv:2612.40369](https://arxiv.org/abs/2612.40369) reports a ΛΛ structure at 2250.6 ± 1.5 MeV, 9.4 MeV wide, just below the ΞN threshold.
+- **Threshold generator public** ([arXiv:2612.46392](https://arxiv.org/abs/2612.46392)). Future refits of the $t\bar t$ excess now have a dedicated tool.
+- **LHCb Upgrade I validated.** LHCb [arXiv:2612.38667](https://arxiv.org/abs/2612.38667) beat its design goals, and the first payoff, B_s→φφ triple-product asymmetries [arXiv:2612.38812](https://arxiv.org/abs/2612.38812), came at twice the previous precision.
 
 ## Open questions
 
-- **H-dibaryon threshold treatment.** Only a Breit–Wigner fit is reported, and production happens inside a nucleus. Watch for coupled-channel and cusp reanalyses.
-- **Is the bootstrap ρ real or an extremum artefact?** Albert et al. [arXiv:2612.39789](https://arxiv.org/abs/2612.39789), [arXiv:2612.41357](https://arxiv.org/abs/2612.41357) find unimposed Regge trajectories with the lattice slope. The maximization principle is still only a conjecture, and the result needs Colangelo-style scrutiny.
-- **Mass ordering is conditional on three flavours.** Capozzi et al. [arXiv:2612.34662](https://arxiv.org/abs/2612.34662) report 3.9σ, which falls to 1.0σ without JUNO and atmospheric data. De Holanda et al. [arXiv:2612.39111](https://arxiv.org/abs/2612.39111) reproduce the sterile "clone" degeneracy that Gonzalez-Garcia et al. found on 12-16. Any quoted σ should carry both caveats.
-- **The LZ event's energy input is stale.** Templates still cite 248 keV against NEST's revised 230 keV. This applies to Mukherjee's endothermic study [arXiv:2612.31732](https://arxiv.org/abs/2612.31732) and to two exothermic fits [arXiv:2612.40034](https://arxiv.org/abs/2612.40034), [arXiv:2612.41196](https://arxiv.org/abs/2612.41196) that converge on m ≈ 70–100 GeV and δ ≈ 780–865 keV.
-- **HVP inputs.** Dropping CMD-3 shifts $a_\mu^{\pi\pi}$ by −11.5×10⁻¹⁰ [arXiv:2612.37673](https://arxiv.org/abs/2612.37673). Separately, data-driven charm moments sit about 3σ below theory, with the shortfall localized below 4.8 GeV [arXiv:2612.41295](https://arxiv.org/abs/2612.41295). That second result is a direct target for BESIII R measurements.
-- **SMEFT fits missing corrections.** EW Sudakov logs weaken projected diboson limits by up to ~80% [arXiv:2612.37360](https://arxiv.org/abs/2612.37360). Dimension-8 operators degrade the di-Higgs C_H constraint 15–20× [arXiv:2612.35263](https://arxiv.org/abs/2612.35263).
+- **H-dibaryon threshold treatment.** The abstract reports only a Breit–Wigner fit, and the production happens inside a carbon nucleus. Watch for coupled-channel and threshold reanalyses.
+- **Bootstrap robustness.** Do the unimposed Regge trajectories in [arXiv:2612.41357](https://arxiv.org/abs/2612.41357), and the diffractive minima in [arXiv:2612.45479](https://arxiv.org/abs/2612.45479), survive optimizer scrutiny? Albert et al. frame their maximization principle as a conjecture.
+- **Toponium excess.** [arXiv:2612.46392](https://arxiv.org/abs/2612.46392) promises an impact study but gives no numbers. It is also unclear whether Matsuoka's coupling of a few ×10⁻³ can feed the excess.
+- **JUNO ordering.** Quoted 3.8–3.9σ ordering results should be treated as conditional on three flavours until a global fit absorbs the clone structure.
+- **LZ event energy.** Two exothermic fits ([arXiv:2612.40034](https://arxiv.org/abs/2612.40034), [arXiv:2612.41196](https://arxiv.org/abs/2612.41196)) converge on m ≈ 70–100 GeV and δ ≈ 780–865 keV. Both abstracts still cite 248 keV, while NEST has revised the energy to 230 keV. Watch which energy future likelihoods use, and whether others adopt Ghorbani's solar-capture test.
+- **Charm moments.** Beltran et al. [arXiv:2612.41295](https://arxiv.org/abs/2612.41295) find data-driven charm moments ~3σ below both pQCD and lattice, localized to open charm below 4.8 GeV. New BESIII R measurements could settle it.
+- **Metastable cosmic strings.** Blasi et al. [arXiv:2612.39439](https://arxiv.org/abs/2612.39439) find cored, lower-tension strings across much of the PTA-preferred region, so decay rates need revisiting.
 
 ## Recurring references
 
-- [arXiv:2612.29523](https://arxiv.org/abs/2612.29523): Batell et al., interference as a CP handle (cited 12-21, 12-23)
-- [arXiv:2612.36064](https://arxiv.org/abs/2612.36064): Colangelo, bootstrap tetraquark takedown (12-23, 12-25)
-- [arXiv:2612.35013](https://arxiv.org/abs/2612.35013): Araz et al., quantum full-colour shower (12-22, 12-23)
-- [arXiv:2612.31523](https://arxiv.org/abs/2612.31523): HEPmate, the deterministic-backend template (12-22, 12-23)
-- [arXiv:2612.34662](https://arxiv.org/abs/2612.34662) / [arXiv:2612.39111](https://arxiv.org/abs/2612.39111): ordering σ and its sterile caveat
-- [arXiv:2612.35710](https://arxiv.org/abs/2612.35710), [arXiv:2612.39333](https://arxiv.org/abs/2612.39333): the closed multi-loop references
-- [arXiv:2612.40369](https://arxiv.org/abs/2612.40369): H-dibaryon claim, anchor for follow-ups
-- [arXiv:2612.35074](https://arxiv.org/abs/2612.35074): revised proton weak charge for P2
+- [arXiv:2612.39333](https://arxiv.org/abs/2612.39333): six-point master-integral completion. Anchor for NNLO four-jet work and for agent-assisted physics.
+- [arXiv:2612.41357](https://arxiv.org/abs/2612.41357) and [arXiv:2612.39789](https://arxiv.org/abs/2612.39789): ρ bootstrap. Read alongside Colangelo's 12-23 takedown, for which no arXiv ID appears in these digests.
+- [arXiv:2612.46392](https://arxiv.org/abs/2612.46392): off-shell toponium generators.
+- [arXiv:2612.45465](https://arxiv.org/abs/2612.45465): underestimated top NLO uncertainties.
+- [arXiv:2612.39111](https://arxiv.org/abs/2612.39111): JUNO sterile clones. Pair with the 12-16 stress test.
+- [arXiv:2612.40369](https://arxiv.org/abs/2612.40369): H-dibaryon claim.
+- [arXiv:2612.41201](https://arxiv.org/abs/2612.41201): regions from critical points.

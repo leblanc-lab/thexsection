@@ -7,7 +7,82 @@
   <description>An AI-powered digest and trend analysis of hep-ex and hep-ph</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Wednesday, December 30, 2026</title>
+    <link>https://leblanc-lab.github.io/thexsection/digest/2026-12-30.html</link>
+    <guid isPermaLink="true">https://leblanc-lab.github.io/thexsection/digest/2026-12-30.html</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <description><![CDATA[<h2 id="toponium-gets-a-proper-generator">Toponium gets a proper generator</h2>
+<p>Buonocore et al. <a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a> compute the momentum-dependent Coulomb Green&rsquo;s function, at LO and NLO, for off-shell top quarks. They implement it in two POWHEG generators: an improved hvq, and bb̄4l with the full decay chain and non-resonant pieces. Threshold terms already present at NLO are subtracted to avoid double counting. This is the event-generation layer under the tt̅ threshold excess, the one CMS confirmed in a second channel and November recast as an interference fit. The abstract promises an impact study for current measurements but gives no numbers; the code is public. Most of the rest of the day is top-quark Monte Carlo plumbing, plus bootstrap and pole papers that call for the same scrutiny last week gave the bootstrap.</p>
+<h2 id="themes">Themes</h2>
+<h3 id="top-monte-carlo-error-bars-included">Top Monte Carlo, error bars included</h3>
+<ul>
+<li><strong>tt̅W uncertainties.</strong> Frederix <a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a> compares additive and multiplicative combinations of NLO production and decay corrections in trilepton tt̅W. They agree for decay-inclusive observables, but the b-jet categories shift by −4%, +8% and +17%. He concludes that conventional NLO-plus-decay uncertainties are too small: the two-b-jet band grows from ±8% to ±11–12% once scales are varied independently. That extends November&rsquo;s uncertainty audit to top MC.</li>
+<li><strong>Negative weights.</strong> Frixione et al. <a href="https://arxiv.org/abs/2612.46139">arXiv:2612.46139</a> push them below 1% for every 2→2 and 2→3 process studied, and to 0.5% for FxFx tt̅+{0,1} jets.</li>
+<li><strong>Charged Higgs.</strong> Crivellin et al. <a href="https://arxiv.org/abs/2612.45417">arXiv:2612.45417</a> give NLO QCD for H^±→Wbb̅ below threshold: +25% near threshold, with scale uncertainty dropping from ~20% to a few percent.</li>
+</ul>
+<h3 id="bootstrap-and-poles-with-last-weeks-caution">Bootstrap and poles, with last week&rsquo;s caution</h3>
+<p>Correia et al. <a href="https://arxiv.org/abs/2612.45479">arXiv:2612.45479</a> turn Froissart–Martin into a finite-energy bound and find that TeV-scale pp scattering is far from the asymptotic regime. The bound is rigorous. The extremal amplitude&rsquo;s diffractive minima and spin towers deserve the scrutiny Colangelo applied when he traced last week&rsquo;s bootstrap tetraquark to the optimizer. Ji et al. <a href="https://arxiv.org/abs/2612.47073">arXiv:2612.47073</a> find exceptional points in the quark-mass plane for the Λ(1405). Two paths to the same SU(3) limit swap the singlet/octet assignment of its two poles, so chiral extrapolation of resonance poles is path-dependent. Lyu et al. <a href="https://arxiv.org/abs/2612.46026">arXiv:2612.46026</a> find a quasivirtual pole pair near the J/ψJ/ψ threshold with HAL QCD at the physical pion mass.</p>
+<h3 id="ml-judged-on-real-data">ML judged on real data</h3>
+<p>Feng et al.&rsquo;s MLCollider <a href="https://arxiv.org/abs/2612.46391">arXiv:2612.46391</a> has an agent run the full analysis and hand back an executable notebook. Three agent/LLM combinations reproduce a human BDT&rsquo;s cuts, which fits last week&rsquo;s &ldquo;LLM proposes, code computes&rdquo; pattern. Cleeve et al. <a href="https://arxiv.org/abs/2612.45466">arXiv:2612.45466</a> learn space-charge maps to 0.2–0.4 mm in simulation but cannot reproduce MicroBooNE&rsquo;s map from real data, and say so.</p>
+<h2 id="worth-a-look">Worth a look</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a></strong> (Buonocore et al.): Public generators for off-shell threshold tt̅. The tool the excess&rsquo;s next refit should use.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a></strong> (Frederix): A concrete argument, with a proposed fix, that b-jet-dependent NLO top uncertainties are underestimated.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45428">arXiv:2612.45428</a></strong> (Xu): Local subtraction in Schwinger-parameter space with no master integrals. A two-loop triple-Higgs contribution with exact masses took 57 minutes on a laptop, an alternative route after last week&rsquo;s master-integral completions.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45479">arXiv:2612.45479</a></strong> (Correia et al.): Gives the Froissart bound a quantitative statement at collider energies.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.46868">arXiv:2612.46868</a></strong> (Jumawan et al.): In ATLAS Open Data, the &ldquo;Generate&rdquo; background method produces a false discovery despite closing in the control region. Real data also need S/√B ≈ 2.5 for 5σ, against 0.84 in simulation.</li>
+</ul>
+<h2 id="also-noted">Also noted</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.45733">arXiv:2612.45733</a></strong> <em>Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?</em> — Donghui Jeong et al. (astro-ph.CO). No: the spike resupplies under 1% of the binary mass needed per hardening time.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45448">arXiv:2612.45448</a></strong> <em>Superradiant dark photon clouds around slowly spinning primordial black holes</em> — Nuno P. Branco et al. (astro-ph.CO). Vector clouds again survive self-gravity, in line with the 12-18 and 12-23 results.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.47116">arXiv:2612.47116</a></strong> <em>Revisiting the LHC limits on doubly charged scalar masses…</em> — Kirtiman Ghosh et al. (hep-ph). With neutrino-fixed branching ratios, the 1010 GeV bound softens to 800–920 GeV in τ-rich regions.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.46379">arXiv:2612.46379</a></strong> <em>Neutrino Scattering as a Probe of Atomic Electron Distributions</em> — Shicheng Wang et al. (hep-ph). Extracts a Ge screening length from CEνNS spectra.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45415">arXiv:2612.45415</a></strong> <em>Quantum gravity despite ghosts?</em> — Alessandro Strumia (hep-th). Every ghost prescription fails at degeneracy except a fakeon/Lee–Wick hybrid, which the author did not expect to survive.</li>
+</ul>
+<h2 id="deep-dives">Deep dives</h2>
+<h3 id="arxiv261246392-top-antitop-production-and-decay-at-threshold-with-off-shell-top-quarks-at-the-lhc-luca-buonocore-et-al"><a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a> — Top-Antitop Production and Decay at Threshold with Off-Shell Top Quarks at the LHC (Luca Buonocore et al.)</h3>
+<p>The fiducial suppression of the threshold peak seen in earlier off-shell treatments is largely an artefact of using the inclusive Green&rsquo;s function. Buonocore and Nason replace the Fadin–Khoze factor Im⟨0|R(E+iΓ)|0⟩ with the exclusive |⟨0|R(E+iΓ)|p<em>⟩|², which keeps the dependence on the top momentum p</em> once the tops are off shell. Using a Sturmian expansion they derive a closed, convergent LO form. They also derive the O(αs) correction from the one-loop potential, including an analytic-continuation formula they believe is new. The O(αs) terms are subtracted against the NLO generator. Hard corrections enter through multiplicative matching, with singlet/octet weights 2/7 and 5/7 in gg.</p>
+<p>With a ±15 GeV window on both top virtualities, the inclusive option suppresses the peak. The exclusive option restores it, because the phase-space suppression shifts about 5 GeV lower in M_tt̄. Other findings:
+- Bound-state–continuum interference is negligible.
+- The NLO potential correction strongly reduces the scale dependence.
+- Expanding to O(αs³) captures nearly all of the effect for wide bins, so full resummation is not needed there.</p>
+<p>Caveats:
+- Everything is at Les Houches level, with no parton shower.
+- P-wave terms are neglected.
+- bb4l keeps only the Born colour average.
+- In bb4l, b-quark FSR escaping R=0.5 jets smears the peak. The authors adopt R=1.5, which lowers the NLO rate through ISR contamination.
+- The extracted text ends before the ATLAS-bin cross sections (M_tt̄&lt;350 GeV, p*&lt;50 GeV), so the headline numbers cannot be quoted here.</p>
+<p>The authors call &ldquo;toponium observation&rdquo; somewhat misleading, since fixed order at N³LO already contains the bound states. The code is public (<code>ithreshold 44</code>).</p>
+<h3 id="arxiv261245465-multiplicative-combination-of-nlo-production-and-decay-corrections-in-ttw-production-rikkert-frederix"><a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a> — Multiplicative combination of NLO production and decay corrections in tt̄W production (Rikkert Frederix)</h3>
+<p><em>Abstract only.</em> The paper compares additive and multiplicative combination of NLO production and decay corrections for trilepton tt̄W⁺ at 13 TeV, in the narrow-width approximation with full spin correlations.</p>
+<ul>
+<li><strong>Inclusive in decay products:</strong> the two combinations agree exactly.</li>
+<li><strong>b-jet categories:</strong> the multiplicative rate is −4% with two b jets, and +8% and +17% with one and zero. The cause is that decay corrections, which migrate events to fewer b jets, also act on events with production radiation.</li>
+<li><strong>Width artefact:</strong> a fixed top width induces a spurious decay-scale dependence opposite to the production-scale one. Under a common variation of all scales the two partly cancel, leaving ±8% on the two-b rate. That is smaller than the ±10–11% of the production cross section alone.</li>
+<li><strong>Proposed fix:</strong> let widths follow the decay scales and vary production and decay scales independently, which gives ±11–12%. The author also proposes the additive/multiplicative difference as an extra uncertainty for b-jet-dependent observables.</li>
+</ul>
+<p>Scope is W⁺ only, NWA, fixed-order NLO.</p>
+<h3 id="arxiv261245428-local-cancellations-in-multiloop-amplitudes-from-schwinger-parameter-geometry-yingxuan-xu"><a href="https://arxiv.org/abs/2612.45428">arXiv:2612.45428</a> — Local Cancellations in Multiloop Amplitudes from Schwinger-Parameter Geometry (Yingxuan Xu)</h3>
+<p>Gauge cancellations, UV renormalization and IR subtraction can all be carried out pointwise on boundaries of a common Schwinger-parameter space, leaving finite 4D integrals with no tensor reduction and no master integrals.</p>
+<ul>
+<li><strong>UV:</strong> subdivergences are subtracted at ρ→0 on the contracted-graph simplex, and the ε×1/ε remainders are fixed analytically.</li>
+<li><strong>IR:</strong> soft and collinear limits are removed by lifting lower-point integrals onto the same simplex.</li>
+</ul>
+<p>Benchmarks:
+- IR-subtracted massless box: 4.9×10⁻⁸ relative agreement.
+- Two-loop subtracted triangle: 4.4×10⁻¹² (Euclidean) and 2.4×10⁻⁸ (physical).
+- Two-loop gg→H across the 4m_t² threshold: 5×10⁻⁶ at s=9m_t².</p>
+<p>The application is the full T_F C_F two-loop gg→HHH amplitude with exact m_t and m_H: 588 diagrams at √s=3m_t≈519 GeV, in 57 minutes on eight threads. Of that, 51 minutes go to the g_t³ structure. The g_t³ and g_t²λ₃ pieces are new. M₂⁺⁺/M₁⁺⁺ ≈ 1.8+17.4i, against −3 in the heavy-top limit. The code reproduces that limit as m_t grows, with the residual falling by about 4.03 per doubling of m_t.</p>
+<p>Caveats:
+- The T_F C_F piece is IR-finite, so the IR subtraction is shown only on scalar benchmarks.
+- Results are for a single phase-space point.
+- Ward-identity violations reach about 5×10⁻⁴ for g_t³.
+- Overlapping UV divergences and general non-Abelian IR subtraction are left for future work.</p>]]></description>
+  </item>
 
   <item>
     <title>Friday, December 25, 2026</title>
@@ -2553,76 +2628,6 @@
 - tZq, tWZ, tHq, tHW</p>
 <p>The operators cover top–boson, four-quark and top–lepton interactions, including complex coefficients. Object definitions are harmonized across processes, and detector-level SMEFT effects are treated consistently. No significant deviation from the SM is found, and 95% intervals are set.</p>
 <p>The methodological result is the comparison of two event categorizations: generic object counting versus orthogonal regions targeted at individual processes. The targeted design gives the best sensitivity for most coefficients. The abstract does not give the size of the gain, the coefficients for which the generic categories do as well or better, or any numerical limits.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Wednesday, November 11, 2026</title>
-    <link>https://leblanc-lab.github.io/thexsection/digest/2026-11-11.html</link>
-    <guid isPermaLink="true">https://leblanc-lab.github.io/thexsection/digest/2026-11-11.html</guid>
-    <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-    <description><![CDATA[<h2 id="a-19-ordering-taken-apart">A 1.9σ ordering, taken apart</h2>
-<p>The combined reactor plus ν_μ-disappearance fit disfavors inverted ordering at 1.9σ. Machado et al. <a href="https://arxiv.org/abs/2611.13629">arXiv:2611.13629</a> show that number is a balance of small pulls that disagree with each other. Reactor+T2K and reactor+NOvA point to opposite orderings, and the two experiments&rsquo; Δm² values differ by ~3.5%, about the size of the ordering effect itself. More JUNO data tops out near 3σ. Beyond that, the limiting factor is ν_μ energy reconstruction, which means neutrino–nucleus modeling at the percent level, so today&rsquo;s interaction-physics papers matter more than usual.</p>
-<h2 id="themes">Themes</h2>
-<h3 id="interaction-modeling-sets-the-limit">Interaction modeling sets the limit</h3>
-<p>Two papers sit right behind Machado&rsquo;s conclusion. Ježo et al. <a href="https://arxiv.org/abs/2611.13618">arXiv:2611.13618</a> compute heavy-quark F_4 and F_5 at NLO in APFEL++. They find these structure functions suppress the CC ν_τ cross section by up to 40% near the kinematic boundary, the first such estimate for SHiP, IceCube and DUNE. Fatima et al. <a href="https://arxiv.org/abs/2611.13602">arXiv:2611.13602</a> find that medium effects and final-state interactions substantially suppress η production on C and Ar. Both extend the 11-02 generator-rebuilding thread, which now has a concrete percent-level target.</p>
-<h3 id="light-field-bounds-recalibrated">Light-field bounds, recalibrated</h3>
-<ul>
-<li><strong>Pseudo-Goldstone couplings.</strong> Banerjee et al. <a href="https://arxiv.org/abs/2611.14473">arXiv:2611.14473</a> point out that linear-coupling bounds fail once a pNGB reaches O(f) near its source. As a result, terrestrial fifth-force and equivalence-principle tests lose their low-mass reach.</li>
-<li><strong>SPHEREx axion limits.</strong> Hainje et al. <a href="https://arxiv.org/abs/2611.13090">arXiv:2611.13090</a> set the first SPHEREx ALP limits over 0.5–3.3 eV, overlapping the window JWST closed to QCD-axion dark matter in September. Their best limit is g_aγγ&lt;2.1×10⁻¹¹ GeV⁻¹, and their own Cramér–Rao estimate says better methods alone could improve it more than 10×.</li>
-<li><strong>Helioscope mirrors.</strong> Frerick <a href="https://arxiv.org/abs/2611.13073">arXiv:2611.13073</a> shows that helioscope mirrors convert the longitudinal solar dark-photon flux that conventional searches miss.</li>
-</ul>
-<h3 id="precision-plumbing">Precision plumbing</h3>
-<ul>
-<li><strong>IR finiteness without dim reg.</strong> Capatti et al. <a href="https://arxiv.org/abs/2611.13184">arXiv:2611.13184</a> build an initial-state KLN construction compatible with collinear factorisation. It produces IR-finite partonic cross sections in four dimensions by Monte Carlo, demonstrated at NLO for Drell–Yan and tt̅.</li>
-<li><strong>A published correction.</strong> The same group&rsquo;s comment <a href="https://arxiv.org/abs/2611.13087">arXiv:2611.13087</a> argues that a 2024 PRL on vacuum-amplitude cross sections gets both its central claims wrong.</li>
-<li><strong>B→X_sγ uncertainty.</strong> Bartocci et al. <a href="https://arxiv.org/abs/2611.14318">arXiv:2611.14318</a> complete NLO for the resolved Q_1–Q_7γ term at m_c→0. This is one of the leading uncertainties in the SM B→X_sγ prediction, which August&rsquo;s exact-m_c NNLO work had brought into line with data.</li>
-</ul>
-<h2 id="worth-a-look">Worth a look</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2611.13629">arXiv:2611.13629</a></strong>: Which data pairings pull which way. A shift of 3.5% in a single experiment reverses the preference, so check this before quoting any ordering result.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.14473">arXiv:2611.14473</a></strong>: Above a few×10⁻¹² eV, nothing constrains a &gt;10-decade span of nucleon coupling. The paper names a ground–space clock comparison as the test.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.13617">arXiv:2611.13617</a></strong>: Dutta&rsquo;s MeV lepton-number-breaking scalar doubles as the SIDM mediator and decays to neutrinos at a rate fixed by neutrino masses. It is fit to dwarf-to-cluster data, not lensing, yet lands near Gilman&rsquo;s 11-02 neutrinophilic-scalar corner. It prefers normal ordering.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.13833">arXiv:2611.13833</a></strong>: Rubtsov et al. find an atmospheric-muon excess that is consistent across four experiments. It calls for more energetic muon parents early in the cascade, not extra soft multiplicity, which discriminates between proposed muon-puzzle fixes.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.13184">arXiv:2611.13184</a></strong>: Local Unitarity reaches hadron colliders with a universal MS conversion.</li>
-</ul>
-<h2 id="from-the-community">From the community</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2611.13583">arXiv:2611.13583</a></strong> <em>Active learning at a graduate summer school…</em> — Nicholas Kamp et al. (physics.ed-ph). Six lecturers new to active learning had about four hours of preparation, and afterward 33 of 36 students wanted more of it.</li>
-</ul>
-<h2 id="also-noted">Also noted</h2>
-<ul>
-<li><strong><a href="https://arxiv.org/abs/2611.14335">arXiv:2611.14335</a></strong> <em>Search for heavy top quark partners with charge 5/3…</em> — CMS Collaboration (hep-ex). Limits reach 1630 GeV for decays to tW. This is also the first search in the tH^± mode.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.14103">arXiv:2611.14103</a></strong> <em>Nucleon sigma terms in lattice QCD…</em> — Constantia Alexandrou et al. (hep-lat). They find σ_πN=53.0(7.4)(1.6) MeV, extending yesterday&rsquo;s g_A result on four spacings at physical pion mass.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.13222">arXiv:2611.13222</a></strong> <em>AlphaHits…</em> — Sascha Caron et al. (hep-ex). The model reconstructs tracks directly from hits with a TrackML score of 0.959, the best reported for inclusive full-detector reconstruction.</li>
-<li><strong><a href="https://arxiv.org/abs/2611.14331">arXiv:2611.14331</a></strong> <em>Perturbative QCD Constraints on Hot Neutron-Star Matter</em> — Tyler Gorda et al. (nucl-th). Extending the pQCD bound to finite temperature excludes seven of eleven relativistic mean-field models by ŝ=4.</li>
-</ul>
-<h2 id="deep-dives">Deep dives</h2>
-<h3 id="arxiv261113629-where-does-the-neutrino-mass-ordering-preference-come-from-pedro-a-n-machado-et-al"><a href="https://arxiv.org/abs/2611.13629">arXiv:2611.13629</a> — Where does the neutrino Mass Ordering preference come from? (Pedro A. N. Machado et al.)</h3>
-<p>The combined reactor + ν_μ-disappearance fit disfavors IO at 1.9σ (CL_s, pseudo-experiments), but the pieces disagree. JUNO&rsquo;s 207 days alone favor NO by Δχ²⁼¹.84. Forcing JUNO from its low global minimum (1.96×10⁻³ eV² in NO) onto Daya Bay&rsquo;s branch near 2.5×10⁻³ costs 5.6 units in NO and 4.0 in IO, so reactors alone give T_MO=0.21, which is no preference. Each ν_μ experiment pulls a different way. Reactor+NOvA disfavors IO at 1.4σ, while reactor+T2K disfavors NO at 0.8σ. The T2K–NOvA gap in |Δm²_31| is about 3.5% (~1σ), comparable to the 1.6–3.2% Δm²_ee–Δm²_μμ separation that distinguishes the orderings. In a stress test, sliding T2K onto NOvA&rsquo;s best fit gives a 1.8σ IO rejection, while the reverse gives a 1.7σ NO rejection. The cosδ_CP term contributes at most 0.4%, so it cannot explain the gap. Asimov projections stall the reactor contribution: 1500 more JUNO days yield 2.8σ, and a perfect reactor measurement asymptotes at 2.9σ.</p>
-<p><strong>Why it matters.</strong> Past ~3σ this channel is limited by ν_μ energy reconstruction at the percent level. That is the target for today&rsquo;s interaction-modeling papers, and the same requirement applies to HK. DUNE&rsquo;s matter-effect route sidesteps it.</p>
-<p><strong>Caveats.</strong> The shift exercise simply sums χ² curves and ignores the experiments&rsquo; shared δ_CP/θ_23 dependence. The known appearance-channel disagreement may leak into the Δm² values. The statistics also matter: naive √(T) would claim a 3.1σ IO tension where toys give 1.8σ.</p>
-<h3 id="arxiv261114473-running-out-of-field-range-nonlinear-sourcing-of-light-scalars-abhishek-banerjee-et-al"><a href="https://arxiv.org/abs/2611.14473">arXiv:2611.14473</a> — Running out of Field Range: Nonlinear Sourcing of Light Scalars (Abhishek Banerjee et al.)</h3>
-<p>For a pNGB with periodic potential and coupling, matter induces m_ρ²∝dQρ/f and drives θ→π/2. This caps the sourced field at πf/2 and suppresses the local linear coupling as cosθ. For the photon coupling the Earth saturates at d_e≃2.2×10⁻⁹⁽f/10 MeV), about 10⁴ below the MICROSCOPE linear limit. The two become comparable only near f∼100 GeV, so existing bounds sit outside their own validity regime. At f=10 MeV the recast results are:</p>
-<ul>
-<li><strong>MICROSCOPE:</strong> at orbit cosθ≃0.16, and the limit relaxes to d_e≲2.8, a factor 7×10⁴ weaker. It closes again near 3×10⁹ as the satellite walls screen the field.</li>
-<li><strong>Electron and nucleon couplings:</strong> d_m_e≲170 and d_m_N≲6, weakened by 2×10⁵ and 2×10⁶.</li>
-<li><strong>Eöt-Wash uranium test:</strong> develops a vertical wall below m_0=3×10⁻¹¹ eV once the air is sourced. MICROSCOPE loses reach above a few×10⁻¹² eV, leaving an unconstrained mass window between the two.</li>
-<li><strong>Stellar bounds:</strong> linear cooling bounds vanish because cores also saturate. Only quadratic pair emission survives, e.g. SN 1987A gives d_e≲4×10⁹.</li>
-</ul>
-<p>A ground–ISS clock comparison measures field values rather than gradients. With ACES Cs/H-maser it would reach d_e≳4×10⁴ above 1/h_ISS, with a ceiling near 10⁶ set by the ISS&rsquo;s own sourcing. A ²²⁹Th clock would reach ∼3×10⁻².</p>
-<p><strong>Caveats.</strong> The upper edges depend on geometry. The lab rock opens a notch in the uranium exclusion, the satellite is a toy model, and LAGEOS–Lunar is ambiguous at this f. Naturalness also needs a ℤ_N to avoid vacuum sourcing.</p>
-<h3 id="arxiv261113617-self-interacting-dark-matter-and-neutrino-masses-from-mev-scale-lepton-number-breaking-manoranjan-dutta"><a href="https://arxiv.org/abs/2611.13617">arXiv:2611.13617</a> — Self-interacting dark matter and neutrino masses from MeV-scale lepton-number breaking (Manoranjan Dutta)</h3>
-<p>One MeV-scale L-breaking vev generates μ_S for the inverse seesaw and a pseudo-Dirac splitting for DM. A structural result follows: any central coupling satisfies |g|≃Δm_χ/(2v_ϕ), so a vev-generated splitting cannot support strong <em>inelastic</em> SIDM. In the viable symmetric regime, Δm_χ≃2g_11v_ϕ is tens of MeV and scattering is elastic.</p>
-<p>With α_11 fixed by the relic density (decoupled, hotter dark sector) and exact partial waves including Majorana statistics, the fit is:</p>
-<ul>
-<li><strong>Main band:</strong> m_s≃1.9 MeV×(m_χ/GeV), with best fit m_χ=7.6 GeV, m_s=14.6 MeV and χ²/dof=2.04. The data&rsquo;s own floor is ~1.9, since a free power law gets 1.92.</li>
-<li><strong>Resonant islands:</strong> appear at higher mass.</li>
-<li><strong>Overall range:</strong> 3–70 GeV at 95% CL, with m_s = 6–28 MeV.</li>
-</ul>
-<p>The mediator decays to νν in roughly 40 ms at a rate fixed by ∑m_ν². That lifetime and SN 1987A confine v_ϕ to roughly 130–390 MeV. NO is preferred because its ν_3-dominated couplings weaken the SN bound by F=5.7, while IO (F≃1) forces m_s≲6 MeV, against N_eff.</p>
-<p><strong>Why it matters.</strong> It is a concrete NO-predicting model, landing as Machado shows how fragile the current oscillation NO hint is. CMB-S4-level N_eff would probe m_s≲11 MeV.</p>
-<p><strong>Caveats.</strong> The 70 GeV cap depends on thermal history; it falls to ~60 GeV at a common temperature. The SN treatment is one-zone and ignores flavor conversion in the envelope.</p>
-<p><em>(Full texts for <a href="https://arxiv.org/abs/2611.13833">arXiv:2611.13833</a> and <a href="https://arxiv.org/abs/2611.13184">arXiv:2611.13184</a> were not supplied, so they are not expanded here.)</em></p>]]></description>
   </item>
 
 </channel>

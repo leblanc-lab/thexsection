@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wednesday, December 30, 2026 — The Cross Section</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true},{left:'$$',right:'$$',display:true}],throwOnError:false});"></script>
+<link rel="stylesheet" href="../static/style.css">
+<link rel="alternate" type="application/rss+xml" title="The Cross Section" href="../feed.xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='none' stroke='%23ffb454' stroke-width='9'/><circle cx='50' cy='12' r='9' fill='%23ff5e78'/></svg>">
+</head>
+<body>
+<header class="masthead">
+  <div class="beamline" aria-hidden="true"></div>
+  <a class="wordmark" href="../index.html">The Cross&nbsp;<em>Section</em></a>
+  <p class="tagline">An AI-powered digest and trend analysis of hep-ex and hep-ph</p>
+  <nav>
+    <a href="../index.html">Today</a>
+    <a href="../archive.html">Back issues</a>
+    <a href="../radar.html">Radar</a>
+    <a href="../deep-dives/index.html">Deep dives</a>
+    <a href="../memory.html">Long view</a>
+    <a class="subscribe" href="https://thexsection.substack.com" target="_blank" rel="noopener">Subscribe</a>
+  </nav>
+</header>
+<main>
+
+<article class="issue">
+  <p class="kicker">Issue of</p>
+  <h1 class="issue-date">Wednesday, December 30, 2026</h1>
+  <div class="meta">
+    <span class="count">59 papers read</span>
+    <span class="chip">Top threshold in generators</span><span class="chip">NLO top uncertainties</span><span class="chip">Bootstrap and resonance poles</span><span class="chip">ML checked against real data</span>
+  </div>
+  <h2 id="toponium-gets-a-proper-generator">Toponium gets a proper generator</h2>
+<p>Buonocore et al. <a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a> compute the momentum-dependent Coulomb Green&rsquo;s function, at LO and NLO, for off-shell top quarks. They implement it in two POWHEG generators: an improved hvq, and bb̄4l with the full decay chain and non-resonant pieces. Threshold terms already present at NLO are subtracted to avoid double counting. This is the event-generation layer under the <span class="arithmatex">\(t\bar t\)</span> threshold excess, the one CMS confirmed in a second channel and November recast as an interference fit. The abstract promises an impact study for current measurements but gives no numbers; the code is public. Most of the rest of the day is top-quark Monte Carlo plumbing, plus bootstrap and pole papers that call for the same scrutiny last week gave the bootstrap.</p>
+<h2 id="themes">Themes</h2>
+<h3 id="top-monte-carlo-error-bars-included">Top Monte Carlo, error bars included</h3>
+<ul>
+<li><strong><span class="arithmatex">\(t\bar tW\)</span> uncertainties.</strong> Frederix <a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a> compares additive and multiplicative combinations of NLO production and decay corrections in trilepton <span class="arithmatex">\(t\bar tW\)</span>. They agree for decay-inclusive observables, but the b-jet categories shift by −4%, +8% and +17%. He concludes that conventional NLO-plus-decay uncertainties are too small: the two-b-jet band grows from ±8% to ±11–12% once scales are varied independently. That extends November&rsquo;s uncertainty audit to top MC.</li>
+<li><strong>Negative weights.</strong> Frixione et al. <a href="https://arxiv.org/abs/2612.46139">arXiv:2612.46139</a> push them below 1% for every 2→2 and 2→3 process studied, and to 0.5% for FxFx <span class="arithmatex">\(t\bar t\)</span>+{0,1} jets.</li>
+<li><strong>Charged Higgs.</strong> Crivellin et al. <a href="https://arxiv.org/abs/2612.45417">arXiv:2612.45417</a> give NLO QCD for <span class="arithmatex">\(H^\pm\to Wb\bar b\)</span> below threshold: +25% near threshold, with scale uncertainty dropping from ~20% to a few percent.</li>
+</ul>
+<h3 id="bootstrap-and-poles-with-last-weeks-caution">Bootstrap and poles, with last week&rsquo;s caution</h3>
+<p>Correia et al. <a href="https://arxiv.org/abs/2612.45479">arXiv:2612.45479</a> turn Froissart–Martin into a finite-energy bound and find that TeV-scale pp scattering is far from the asymptotic regime. The bound is rigorous. The extremal amplitude&rsquo;s diffractive minima and spin towers deserve the scrutiny Colangelo applied when he traced last week&rsquo;s bootstrap tetraquark to the optimizer. Ji et al. <a href="https://arxiv.org/abs/2612.47073">arXiv:2612.47073</a> find exceptional points in the quark-mass plane for the Λ(1405). Two paths to the same SU(3) limit swap the singlet/octet assignment of its two poles, so chiral extrapolation of resonance poles is path-dependent. Lyu et al. <a href="https://arxiv.org/abs/2612.46026">arXiv:2612.46026</a> find a quasivirtual pole pair near the <span class="arithmatex">\(J/\psi J/\psi\)</span> threshold with HAL QCD at the physical pion mass.</p>
+<h3 id="ml-judged-on-real-data">ML judged on real data</h3>
+<p>Feng et al.&rsquo;s MLCollider <a href="https://arxiv.org/abs/2612.46391">arXiv:2612.46391</a> has an agent run the full analysis and hand back an executable notebook. Three agent/LLM combinations reproduce a human BDT&rsquo;s cuts, which fits last week&rsquo;s &ldquo;LLM proposes, code computes&rdquo; pattern. Cleeve et al. <a href="https://arxiv.org/abs/2612.45466">arXiv:2612.45466</a> learn space-charge maps to 0.2–0.4 mm in simulation but cannot reproduce MicroBooNE&rsquo;s map from real data, and say so.</p>
+<h2 id="worth-a-look">Worth a look</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a></strong> (Buonocore et al.): Public generators for off-shell threshold <span class="arithmatex">\(t\bar t\)</span>. The tool the excess&rsquo;s next refit should use.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a></strong> (Frederix): A concrete argument, with a proposed fix, that b-jet-dependent NLO top uncertainties are underestimated.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45428">arXiv:2612.45428</a></strong> (Xu): Local subtraction in Schwinger-parameter space with no master integrals. A two-loop triple-Higgs contribution with exact masses took 57 minutes on a laptop, an alternative route after last week&rsquo;s master-integral completions.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45479">arXiv:2612.45479</a></strong> (Correia et al.): Gives the Froissart bound a quantitative statement at collider energies.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.46868">arXiv:2612.46868</a></strong> (Jumawan et al.): In ATLAS Open Data, the &ldquo;Generate&rdquo; background method produces a false discovery despite closing in the control region. Real data also need S/√B ≈ 2.5 for 5σ, against 0.84 in simulation.</li>
+</ul>
+<h2 id="also-noted">Also noted</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.45733">arXiv:2612.45733</a></strong> <em>Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?</em> — Donghui Jeong et al. (astro-ph.CO). No: the spike resupplies under 1% of the binary mass needed per hardening time.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45448">arXiv:2612.45448</a></strong> <em>Superradiant dark photon clouds around slowly spinning primordial black holes</em> — Nuno P. Branco et al. (astro-ph.CO). Vector clouds again survive self-gravity, in line with the 12-18 and 12-23 results.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.47116">arXiv:2612.47116</a></strong> <em>Revisiting the LHC limits on doubly charged scalar masses…</em> — Kirtiman Ghosh et al. (hep-ph). With neutrino-fixed branching ratios, the 1010 GeV bound softens to 800–920 GeV in τ-rich regions.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.46379">arXiv:2612.46379</a></strong> <em>Neutrino Scattering as a Probe of Atomic Electron Distributions</em> — Shicheng Wang et al. (hep-ph). Extracts a Ge screening length from CEνNS spectra.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.45415">arXiv:2612.45415</a></strong> <em>Quantum gravity despite ghosts?</em> — Alessandro Strumia (hep-th). Every ghost prescription fails at degeneracy except a fakeon/Lee–Wick hybrid, which the author did not expect to survive.</li>
+</ul>
+<h2 id="deep-dives">Deep dives</h2>
+<h3 id="arxiv261246392-top-antitop-production-and-decay-at-threshold-with-off-shell-top-quarks-at-the-lhc-luca-buonocore-et-al"><a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a> — Top-Antitop Production and Decay at Threshold with Off-Shell Top Quarks at the LHC (Luca Buonocore et al.)</h3>
+<p>The fiducial suppression of the threshold peak seen in earlier off-shell treatments is largely an artefact of using the inclusive Green&rsquo;s function. Buonocore and Nason replace the Fadin–Khoze factor Im⟨0|R(E+iΓ)|0⟩ with the exclusive |⟨0|R(E+iΓ)|p<em>⟩|², which keeps the dependence on the top momentum p</em> once the tops are off shell. Using a Sturmian expansion they derive a closed, convergent LO form. They also derive the O(αs) correction from the one-loop potential, including an analytic-continuation formula they believe is new. The O(αs) terms are subtracted against the NLO generator. Hard corrections enter through multiplicative matching, with singlet/octet weights 2/7 and 5/7 in gg.</p>
+<p>With a ±15 GeV window on both top virtualities, the inclusive option suppresses the peak. The exclusive option restores it, because the phase-space suppression shifts about 5 GeV lower in M_tt̄. Other findings:
+- Bound-state–continuum interference is negligible.
+- The NLO potential correction strongly reduces the scale dependence.
+- Expanding to O(αs³) captures nearly all of the effect for wide bins, so full resummation is not needed there.</p>
+<p>Caveats:
+- Everything is at Les Houches level, with no parton shower.
+- P-wave terms are neglected.
+- bb4l keeps only the Born colour average.
+- In bb4l, b-quark FSR escaping R=0.5 jets smears the peak. The authors adopt R=1.5, which lowers the NLO rate through ISR contamination.
+- The extracted text ends before the ATLAS-bin cross sections (M_tt̄&lt;350 GeV, p*&lt;50 GeV), so the headline numbers cannot be quoted here.</p>
+<p>The authors call &ldquo;toponium observation&rdquo; somewhat misleading, since fixed order at N³LO already contains the bound states. The code is public (<code>ithreshold 44</code>).</p>
+<h3 id="arxiv261245465-multiplicative-combination-of-nlo-production-and-decay-corrections-in-ttw-production-rikkert-frederix"><a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a> — Multiplicative combination of NLO production and decay corrections in tt̄W production (Rikkert Frederix)</h3>
+<p><em>Abstract only.</em> The paper compares additive and multiplicative combination of NLO production and decay corrections for trilepton tt̄W⁺ at 13 TeV, in the narrow-width approximation with full spin correlations.</p>
+<ul>
+<li><strong>Inclusive in decay products:</strong> the two combinations agree exactly.</li>
+<li><strong>b-jet categories:</strong> the multiplicative rate is −4% with two b jets, and +8% and +17% with one and zero. The cause is that decay corrections, which migrate events to fewer b jets, also act on events with production radiation.</li>
+<li><strong>Width artefact:</strong> a fixed top width induces a spurious decay-scale dependence opposite to the production-scale one. Under a common variation of all scales the two partly cancel, leaving ±8% on the two-b rate. That is smaller than the ±10–11% of the production cross section alone.</li>
+<li><strong>Proposed fix:</strong> let widths follow the decay scales and vary production and decay scales independently, which gives ±11–12%. The author also proposes the additive/multiplicative difference as an extra uncertainty for b-jet-dependent observables.</li>
+</ul>
+<p>Scope is W⁺ only, NWA, fixed-order NLO.</p>
+<h3 id="arxiv261245428-local-cancellations-in-multiloop-amplitudes-from-schwinger-parameter-geometry-yingxuan-xu"><a href="https://arxiv.org/abs/2612.45428">arXiv:2612.45428</a> — Local Cancellations in Multiloop Amplitudes from Schwinger-Parameter Geometry (Yingxuan Xu)</h3>
+<p>Gauge cancellations, UV renormalization and IR subtraction can all be carried out pointwise on boundaries of a common Schwinger-parameter space, leaving finite 4D integrals with no tensor reduction and no master integrals.</p>
+<ul>
+<li><strong>UV:</strong> subdivergences are subtracted at ρ→0 on the contracted-graph simplex, and the ε×1/ε remainders are fixed analytically.</li>
+<li><strong>IR:</strong> soft and collinear limits are removed by lifting lower-point integrals onto the same simplex.</li>
+</ul>
+<p>Benchmarks:
+- IR-subtracted massless box: 4.9×10⁻⁸ relative agreement.
+- Two-loop subtracted triangle: 4.4×10⁻¹² (Euclidean) and 2.4×10⁻⁸ (physical).
+- Two-loop gg→H across the 4m_t² threshold: 5×10⁻⁶ at s=9m_t².</p>
+<p>The application is the full T_F C_F two-loop gg→HHH amplitude with exact m_t and m_H: 588 diagrams at √s=3m_t≈519 GeV, in 57 minutes on eight threads. Of that, 51 minutes go to the g_t³ structure. The g_t³ and g_t²λ₃ pieces are new. M₂⁺⁺/M₁⁺⁺ ≈ 1.8+17.4i, against −3 in the heavy-top limit. The code reproduces that limit as m_t grows, with the residual falling by about 4.03 per doubling of m_t.</p>
+<p>Caveats:
+- The T_F C_F piece is IR-finite, so the IR subtraction is shown only on scalar benchmarks.
+- Results are for a single phase-space point.
+- Ward-identity violations reach about 5×10⁻⁴ for g_t³.
+- Overlapping UV divergences and general non-Abelian IR subtraction are left for future work.</p>
+</article>
+<nav class="pager">
+  <a class="prev" href="2026-12-25.html">&larr; Friday, December 25, 2026</a>
+  
+</nav>
+
+</main>
+<footer>
+  <div class="beamline" aria-hidden="true"></div>
+  <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-30 07:22 ·
+     an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+</footer>
+<script data-goatcounter="https://thexsection.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

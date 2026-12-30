@@ -7,7 +7,66 @@
   <description>The standout papers, read in full</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Top-Antitop Production and Decay at Threshold with Off-Shell Top Quarks at the LHC</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-46392</link>
+    <guid isPermaLink="false">arxiv:2612.46392</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Luca Buonocore et al.</dc:creator>
+    <description><![CDATA[<p>The fiducial suppression of the threshold peak seen in earlier off-shell treatments is largely an artefact of using the inclusive Green&rsquo;s function. Buonocore and Nason replace the Fadin–Khoze factor Im⟨0|R(E+iΓ)|0⟩ with the exclusive |⟨0|R(E+iΓ)|p<em>⟩|², which keeps the dependence on the top momentum p</em> once the tops are off shell. Using a Sturmian expansion they derive a closed, convergent LO form. They also derive the O(αs) correction from the one-loop potential, including an analytic-continuation formula they believe is new. The O(αs) terms are subtracted against the NLO generator. Hard corrections enter through multiplicative matching, with singlet/octet weights 2/7 and 5/7 in gg.</p>
+<p>With a ±15 GeV window on both top virtualities, the inclusive option suppresses the peak. The exclusive option restores it, because the phase-space suppression shifts about 5 GeV lower in M_tt̄. Other findings:
+- Bound-state–continuum interference is negligible.
+- The NLO potential correction strongly reduces the scale dependence.
+- Expanding to O(αs³) captures nearly all of the effect for wide bins, so full resummation is not needed there.</p>
+<p>Caveats:
+- Everything is at Les Houches level, with no parton shower.
+- P-wave terms are neglected.
+- bb4l keeps only the Born colour average.
+- In bb4l, b-quark FSR escaping R=0.5 jets smears the peak. The authors adopt R=1.5, which lowers the NLO rate through ISR contamination.
+- The extracted text ends before the ATLAS-bin cross sections (M_tt̄&lt;350 GeV, p*&lt;50 GeV), so the headline numbers cannot be quoted here.</p>
+<p>The authors call &ldquo;toponium observation&rdquo; somewhat misleading, since fixed order at N³LO already contains the bound states. The code is public (<code>ithreshold 44</code>).</p>]]></description>
+  </item>
+
+  <item>
+    <title>Multiplicative combination of NLO production and decay corrections in tt̄W production</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-45465</link>
+    <guid isPermaLink="false">arxiv:2612.45465</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rikkert Frederix</dc:creator>
+    <description><![CDATA[<p><em>Abstract only.</em> The paper compares additive and multiplicative combination of NLO production and decay corrections for trilepton tt̄W⁺ at 13 TeV, in the narrow-width approximation with full spin correlations.</p>
+<ul>
+<li><strong>Inclusive in decay products:</strong> the two combinations agree exactly.</li>
+<li><strong>b-jet categories:</strong> the multiplicative rate is −4% with two b jets, and +8% and +17% with one and zero. The cause is that decay corrections, which migrate events to fewer b jets, also act on events with production radiation.</li>
+<li><strong>Width artefact:</strong> a fixed top width induces a spurious decay-scale dependence opposite to the production-scale one. Under a common variation of all scales the two partly cancel, leaving ±8% on the two-b rate. That is smaller than the ±10–11% of the production cross section alone.</li>
+<li><strong>Proposed fix:</strong> let widths follow the decay scales and vary production and decay scales independently, which gives ±11–12%. The author also proposes the additive/multiplicative difference as an extra uncertainty for b-jet-dependent observables.</li>
+</ul>
+<p>Scope is W⁺ only, NWA, fixed-order NLO.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Local Cancellations in Multiloop Amplitudes from Schwinger-Parameter Geometry</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-45428</link>
+    <guid isPermaLink="false">arxiv:2612.45428</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yingxuan Xu</dc:creator>
+    <description><![CDATA[<p>Gauge cancellations, UV renormalization and IR subtraction can all be carried out pointwise on boundaries of a common Schwinger-parameter space, leaving finite 4D integrals with no tensor reduction and no master integrals.</p>
+<ul>
+<li><strong>UV:</strong> subdivergences are subtracted at ρ→0 on the contracted-graph simplex, and the ε×1/ε remainders are fixed analytically.</li>
+<li><strong>IR:</strong> soft and collinear limits are removed by lifting lower-point integrals onto the same simplex.</li>
+</ul>
+<p>Benchmarks:
+- IR-subtracted massless box: 4.9×10⁻⁸ relative agreement.
+- Two-loop subtracted triangle: 4.4×10⁻¹² (Euclidean) and 2.4×10⁻⁸ (physical).
+- Two-loop gg→H across the 4m_t² threshold: 5×10⁻⁶ at s=9m_t².</p>
+<p>The application is the full T_F C_F two-loop gg→HHH amplitude with exact m_t and m_H: 588 diagrams at √s=3m_t≈519 GeV, in 57 minutes on eight threads. Of that, 51 minutes go to the g_t³ structure. The g_t³ and g_t²λ₃ pieces are new. M₂⁺⁺/M₁⁺⁺ ≈ 1.8+17.4i, against −3 in the heavy-top limit. The code reproduces that limit as m_t grows, with the residual falling by about 4.03 per doubling of m_t.</p>
+<p>Caveats:
+- The T_F C_F piece is IR-finite, so the IR subtraction is shown only on scalar benchmarks.
+- Results are for a single phase-space point.
+- Ward-identity violations reach about 5×10⁻⁴ for g_t³.
+- Overlapping UV divergences and general non-Abelian IR subtraction are left for future work.</p>]]></description>
+  </item>
 
   <item>
     <title>First observation of an H-dibaryon state between the ΛΛ and Ξ⁻p thresholds</title>
@@ -4121,36 +4180,6 @@
     <description><![CDATA[<p>BESIII reports the first systematic observation of double-ss̅ production in the e⁺e⁻ continuum, tagging a prompt ϕ recoiling against a second strangeness-carrying system X(ss̅) ∈{η,η&rsquo;,K⁺K⁻,K⁺K^<em>-,K⁻K^</em>+,K⁰K̅⁰,K⁰K̅^<em>0}. From 167 pb⁻¹, they measure σ(e⁺e⁻→ϕ+anything)=506.3±6.9±19.7 pb (a first) plus the individual ϕ+X(ss̅) cross sections, with ϕK⁺K^</em>-, ϕK⁻K^<em>+, ϕK⁰K̅⁰, ϕK⁰K̅^</em>0 reported for the first time. After subtracting ISR (ϕγ_ISR) to isolate the QCD-driven part, the ratio is R_ss̅=(40.4±1.7_stat±1.5_syst)%.</p>
 <p>Why it matters: this large ratio directly echoes the double-cc̅ surprise seen by Belle and BABAR at 10.6 GeV, where R_cc̅ exceeded early NRQCD predictions and drove years of theory refinement. Extending the phenomenon to the strange sector — in the deep non-perturbative regime — supplies a clean hadronization number that challenges the frameworks tuned to R_cc̅ and opens a window on possible flavor correlations in fragmentation. The synergy of strange and charm &ldquo;flavor portals&rdquo; is the framing.</p>
 <p>Caveat, stated by the authors: the measurement omits higher-multiplicity final states (e.g. ϕK⁺K⁻π⁰), so R_ss̅ is a lower bound on total double-ss̅ rate; f_ss̅ assumptions for η/η&rsquo; and f-states carry model dependence, and several sub-channels have 6–11% systematics dominated by efficiency and background modelling.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Non-singlet splitting functions at four loops</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-17267</link>
-    <guid isPermaLink="false">arxiv:2609.17267</guid>
-    <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Thomas Gehrmann et al.</dc:creator>
-    <description><![CDATA[<p>The full non-singlet splitting functions P_ns⁺, P_ns⁻, and P_ns^s=P_ns^v-P_ns⁻ are now known analytically at four loops for arbitrary Mellin moment n — the reference the field will cite for N³LO evolution. The method computes off-shell quark operator matrix elements for twist-two spin-n operators, using generating functions to keep n arbitrary while retaining standard IBP identities (via Qgraf, Form, Reduze2, and the finite-field Finred code). Rather than fight the elliptic geometries appearing in one color sector, the differential equations in the tracing parameter t are Taylor-expanded about t=0, where the integrals reduce to known four-loop propagator masters; moments up to n∼4000 are then generated and the all-n result reconstructed from an ansatz of harmonic sums up to weight 7. Results confirm all known color coefficients and reproduce independent fixed-moment checks, the four-loop cusp coefficient A_q⁽⁴⁾, and yield fully analytic virtual anomalous dimensions B_q⁽⁴⁾ and B_g⁽⁴⁾ plus the eikonal soft anomalous dimension f_r⁽⁴⁾.</p>
-<p>Why it matters: consistent N³LO LHC cross sections require exactly these functions, previously available only as numerical approximations or partial analytics — anchoring today&rsquo;s precision-QCD theme. Agreement with the Moch–Ruijl–Ueda–Vermaseren–Vogt numerics is good, though P_ns⁽³⁾,+ sits slightly above their error band at small x. One honest wrinkle: the ln⁴ x small-x terms disagree with the resummation prediction of Davies et al., by a piece subleading in N_c and proportional to ζ_2 — possibly an (iπ)² phase effect the authors flag for investigation. The singlet case remains, requiring gauge-variant operator renormalization.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Enhanced Standard Model bound on charm CP violation from QCD penguins</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-16219</link>
-    <guid isPermaLink="false">arxiv:2609.16219</guid>
-    <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ali Mohamed et al.</dc:creator>
-    <description><![CDATA[<p>Using light-cone sum rules with an auxiliary momentum inserted at the weak vertex (following the B→ππ methodology of Khodjamirian) to avoid parasitic cuts, Mohamed and Piscopo compute for the first time the QCD-penguin operator matrix elements for D⁰→K⁺K⁻ and D⁰→π⁺π⁻ at leading order in α_s. The scalar penguins Q_5,Q_6 are strongly enhanced: -i⟨Q_6⟩_ππ=2.09 GeV³ versus 0.228 for the current-current Q_1^d — roughly a factor of ten. Two sources drive this: quark-condensate contributions arising at tree level (enhanced by 16π² over the loop-induced terms) and an annihilation-type contribution from the u̅ u component entering already at twist three. Recomputed current-current matrix elements agree with the earlier Lenz et al. determination to within 5–10%, and the resulting branching ratios (ℬ(ππ)=1.22×10⁻³, ℬ(KK)=2.44×10⁻³) match HFLAV within their ~100% uncertainties.</p>
-<p>Why it matters: the 2019 LHCb ΔA_CP∼10⁻³ needs penguin-to-tree ratios of order unity, an order of magnitude above naive estimates, and whether this fits the SM hinges on hadronic matrix elements. Enhanced penguins narrow the SM-vs-experiment gap — direct progress on the standing charm-CPV puzzle flagged in August. Caveat, stated plainly: the strong phases remain unconstrained at LO α_s, so no quantitative CP-asymmetry prediction follows; the bound assumes maximal phases. The annihilation approximation carries an expected ≥30% error because s_0/m_D²∼20–30% (versus ~3% for B decays).</p>]]></description>
-  </item>
-
-  <item>
-    <title>Dark Radiation Sticks Together: Dark QCD and the Hubble Tension</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-16120</link>
-    <guid isPermaLink="false">arxiv:2609.16120</guid>
-    <pubDate>Wed, 16 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Matthew R. Buckley et al.</dc:creator>
-    <description><![CDATA[<p>Buckley, Fernandez, and Putney propose a confining SU(N_c) dark sector with heavy stable quarks (the dark matter) and light quarks whose confinement at Λ_D∼ MeV turns the dark radiation into light dark pions. Crucially, residual strong interactions make this radiation a <em>viscous imperfect fluid</em> rather than free-streaming — modeled in a modified CLASS with drag (Γ_drag) and relaxation-time equations. The viscosity suppresses high-ℓ CMB oscillations relative to free-streaming ΔN_eff, letting the model raise H_0 without spoiling the high-ℓ multipoles or S_8. A full MCMC over Planck, ACT, DESI DR2, Pantheon+, SH0ES, and BBN yields H_0=71.60±0.63 km/s/Mpc with a residual tension of ∼3σ (Q_DMAP=3.0σ vs 6.0σ for ΛCDM), competitive with Hubble World Cup &ldquo;finalists.&rdquo; It also fits DESI BAO better than Planck-only ΛCDM.</p>
-<p>Why it matters: this is a genuinely different mechanism for the Hubble tension — not just extra N_eff, but self-interacting radiation whose fluid behavior evades the high-ℓ constraints that cap free-streaming models near 4σ. The large late-time self-interaction cross section (∼Λ_D⁻²) evades Bullet Cluster bounds because hard momentum transfer requires perturbative heavy-quark scattering. Honest caveats: the best-fit Λ_D∼1 MeV produces dark acoustic oscillations in tension with Lyman-α, though Λ_D≳3–5 MeV evades this with negligible fit degradation; and the CLASS modifications were partly LLM-generated.</p>]]></description>
   </item>
 
 </channel>

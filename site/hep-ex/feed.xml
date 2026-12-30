@@ -7,7 +7,37 @@
   <description>New experimental high-energy physics papers</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Self-Supervised Learning for Mapping of Space-charge Distortions in Liquid Argon Time Projection Chambers</title>
+    <link>https://leblanc-lab.github.io/thexsection/hep-ex/2026.html#a2612-45466</link>
+    <guid isPermaLink="false">arxiv:2612.45466</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jack Cleeve et al.</dc:creator>
+    <description><![CDATA[<p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
+<p>Space-charge effects in liquid argon time projection chambers (LArTPCs) distort the electric field that drifts ionization electrons to the anode. This affects ionization charge recombination and shifts the reconstructed position of ionization electrons, worsening reconstruction performance if left uncorrected. To correct for these effects, traditional calibration methods use dedicated laser systems and/or cosmic-ray muons whose true endpoints and crossing points are inferred with input from a space-charge simulation. We present a self-supervised, physics-informed neural network that learns the drift-direction displacement map from the observed tracks alone. The network learns the map by using the deviation of cosmic-ray tracks from straight lines alongside a curvature penalty and boundary conditions at the faces of the detector. We validate the method on a ground-based LArTPC detector modeled after the Short-Baseline Near Detector (SBND) and on a detector modeled after the proposed balloon-borne Gamma-Ray and AntiMatter Survey (GRAMS) experiment. With 500,000 Geant4-simulated cosmic-ray tracks, the learned maps agree with the reference distortion maps to 0.38 mm and 0.21 mm root-mean-squared error, respectively, corresponding to median percent errors of 10% and 8%. The distortion map shapes are reproduced closely, with correlation coefficients of at least 0.98. The residual error is mainly a 5-7% underestimate of the overall displacement amplitude. The method is agnostic to distortion size and only moderately worsens with an order of magnitude fewer tracks. When applied to publicly available MicroBooNE data, the method is unable to reproduce the existing distortion map, and we discuss potential reasons for this under-performance. Our method provides a complementary approach to space-charge calibration, requiring neither dedicated calibration hardware nor a simulated distortion map.</p>]]></description>
+  </item>
+
+  <item>
+    <title>FIREFLY: An End-to-End Framework for Benchmarking Real-time Anomaly Detection in Particle Imaging Detectors and Example Application on LArTPC Open Data</title>
+    <link>https://leblanc-lab.github.io/thexsection/hep-ex/2026.html#a2612-45551</link>
+    <guid isPermaLink="false">arxiv:2612.45551</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Seokju Chung et al.</dc:creator>
+    <description><![CDATA[<p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
+<p>Next-generation imaging detectors in particle and astroparticle physics, such as liquid argon time projection chambers, will record data at rates far beyond what can be stored and processed offline, so data must be selected in real time without losing rare signals that may be poorly modeled or not anticipated. We present FIREFLY, an end-to-end framework for developing and benchmarking real-time anomaly detection on particle-imaging detector data, from training to inference on a field-programmable gate array (FPGA). The pipeline has two parts. In the first, which is specific to the detector and the task, a large network (the Teacher) is trained on detector images to produce an anomaly score. In the second, which is largely independent of the application, the Teacher is compressed by knowledge distillation into a small quantized convolutional network (the Student), which is converted to firmware with hls4ml, deployed on an FPGA, and benchmarked for task performance, resource usage, latency, and power. As an example application, we train a convolutional autoencoder on cosmogenic backgrounds in public MicroBooNE data, with a small sample of simulated electron-neutrino interactions as outlier exposure, and distill it into two Students with 17 and 37 times fewer parameters, deployed on a Xilinx Alveo U250 card. At a background acceptance of 1%, the Students select about three times as many electron-neutrino interactions as a selection based on the integrated pixel intensity, match the Teacher performance, and agree closely between firmware and software implementations. Each occupies less than a fifth of one super logic region on the FPGA and processes a 64x64 image in under 50 microseconds. Signals that resemble the training background, such as muon-neutrino interactions, are only weakly separated. We discuss what is needed for deployment in running and future experiments.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Recent developments in Particle Flow Calorimetry - A snapshot</title>
+    <link>https://leblanc-lab.github.io/thexsection/hep-ex/2026.html#a2612-46960</link>
+    <guid isPermaLink="false">arxiv:2612.46960</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mary Cruz Fouz et al.</dc:creator>
+    <description><![CDATA[<p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
+<p>The Particle Flow Paradigm is a driver for most if not all detector concepts for current and future colliders. There are several approaches to implement particle flow in detectors. These include a high three-dimensional segmentation or the emphasis on measuring subcomponents of jets with high precision. This article reviews briefly the status of the various approaches mainly based on material shown at the LCWS2025 in Valencia.</p>]]></description>
+  </item>
 
   <item>
     <title>Muon measurement performance of the ATLAS experiment with √(s)=13.6 TeV pp collisions collected in 2022, 2023, and 2024 at the LHC</title>
@@ -1967,36 +1997,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">R. Acciarri et al.</dc:creator>
     <description><![CDATA[<p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
 <p>The Short-Baseline Near Detector (SBND) is a liquid argon time projection chamber in Fermilab&rsquo;s Short-Baseline Neutrino Program, positioned 110 meters from the neutrino target along the Booster Neutrino Beam (BNB). In addition to its neutrino physics goals, SBND enables searches for new physics, including long-lived particles (LLPs) produced via neutrino-nucleus upscattering that decay into visible final states. Although neutrino data taking with the full SBND experiment began in December 2024, a subset of the Cosmic Ray Tagger (CRT) system operated from 2017&ndash;2018 as a standalone detector, referred to as the CRT Beam Telescope, collecting data corresponding to 2.95×10²⁰ protons on target from the BNB. Originally intended for commissioning and performance studies, the substantial dataset collected also enables searches for displaced LLP decays. This paper presents the first search for physics beyond the Standard Model using data from the SBND CRT Beam Telescope, targeting LLP decays into electron-positron pairs. We observe no significant excess above the expected background and set 90% confidence-level upper limits on an effective production cross section at the level of 10⁻³⁸ cm² for laboratory decay lengths of 0.3-100 m. These results complement existing searches by probing displaced decay signatures at meter-scale decay lengths.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Search for nonresonant production of strongly coupled dark matter in proton-proton collisions at √(s) = 13 TeV</title>
-    <link>https://leblanc-lab.github.io/thexsection/hep-ex/2026.html#a2610-33140</link>
-    <guid isPermaLink="false">arxiv:2610.33140</guid>
-    <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMS Collaboration</dc:creator>
-    <description><![CDATA[<p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
-<p>A search is presented for semivisible jets produced in nonresonant processes, using proton-proton collision data at √(s) = 13 TeV, collected with the CMS detector at the CERN LHC and corresponding to an integrated luminosity of 138 fb⁻¹. These jets, containing both visible and invisible particles, would indicate the presence of dark matter arising from a strongly coupled hidden sector. The signal model includes a bifundamental scalar that couples simultaneously to standard model quarks and dark-sector quarks, the latter forming semivisible jets. The final state therefore includes missing transverse momentum aligned with a jet, rather than recoiling against standard model particles as typically required by conventional collider dark-matter searches. Two separate machine-learning strategies are employed to identify semivisible jets: a supervised graph neural network and an unsupervised autoencoder. No significant excess corresponding to dark-sector signal hypotheses is observed. Upper limits at 95% confidence level on the signal production cross section are determined for each strategy and interpreted as exclusions in the signal model parameter space. The supervised search excludes mediator masses between 0.5 and 2.4 TeV, depending on the other signal model parameters. For signal models with semivisible jets containing higher fractions of stable dark-matter particles, the unsupervised search demonstrates increased sensitivity with 5 (11)% higher expected (observed) mediator mass exclusions than the supervised search.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Search for the rare decay η^'→3γ</title>
-    <link>https://leblanc-lab.github.io/thexsection/hep-ex/2026.html#a2610-34311</link>
-    <guid isPermaLink="false">arxiv:2610.34311</guid>
-    <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">M. Ablikim et al.</dc:creator>
-    <description><![CDATA[<p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
-<p>Using a data sample of (10087 ±44) ×10⁶ J/ψ events collected with the BESIII detector, we search for the rare decay η^&rsquo;→3γ via the process J/ψ→γη^&rsquo;. No significant signal is observed and an upper limit on the branching fraction of η^&rsquo;→3γ is set at ℬ(η^&rsquo;→3γ) &lt; 2.25×10⁻⁵ at the 90\% confidence level. This result improves the previous upper limit by more than a factor of four.</p>]]></description>
-  </item>
-
-  <item>
-    <title>MATHUSLA: A Proposed Long-Lived Particle Detector for High-Luminosity LHC (Miriam Diamond</title>
-    <link>https://leblanc-lab.github.io/thexsection/hep-ex/2026.html#a2610-34442</link>
-    <guid isPermaLink="false">arxiv:2610.34442</guid>
-    <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Department of Physics et al.</dc:creator>
-    <description><![CDATA[<p><em>New hep-ex announcement — original abstract; no AI summary.</em></p>
-<p>Beyond the Standard Model long-lived particles (LLPs) appear in many theories that address fundamental open questions, such as the hierarchy problem and the nature of dark matter. The Large Hadron Collider (LHC) may be producing copious numbers of neutral LLPs with masses above a GeV, only for these sneaky particles to escape the main detectors without being spotted. To fill this gap, we have proposed MATHUSLA (MAssive Timing Hodoscope for Ultra-Stable neutraL pArticles), which would be constructed on the surface above CMS and would take data during High-Luminosity LHC operations. The detector would be composed of several layers of solid plastic scintillator threaded with wavelength-shifting fibers that connect to silicon photomultipliers (SiPMs), and would monitor an empty, air-filled decay volume. The Conceptual Design Report (CDR) published in 2025 sets out a benchmark geometry of 40m x 40m x 16m, with a modular detector construction scheme that would allow data collection to begin as soon as the first module is installed. This proceeding documents the results of more detailed studies conducted since the CDR on the detector&rsquo;s potential location, mechanical engineering of modules, data acquisition system, cosmic ray backgrounds, event selection criteria, and trigger algorithms.</p>]]></description>
   </item>
 
 </channel>

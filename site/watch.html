@@ -39,6 +39,58 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Wednesday, December 30, 2026</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="optimal-transport/index.html">Optimal transport</a>
+  </div>
+  <h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<h3 id="arxiv261245571-the-epic-longitudinally-segmented-forward-hadronic-calorimeter-emily-g-pottebaum"><a href="https://arxiv.org/abs/2612.45571">arXiv:2612.45571</a> — The ePIC Longitudinally-segmented Forward Hadronic Calorimeter (Emily G. Pottebaum)</h3>
+<p>This is a status proceedings for the ePIC forward HCal covering 1.2&lt;η&lt;4. Jets are the motivation: tracking degrades at high rapidity, so forward jet reconstruction for small-x physics leans on calorimetry. The paper reports no jet results.</p>
+<p><strong>Design</strong>
+- SiPM-on-tile steel sampling calorimeter in the CALICE AHCal style, with 5×5 cm² tiles.
+- 8M modules are 10×20×132 cm³ with 60 layers. Each module has eight towers, each summed into eight longitudinal segments (4×5 + 4×10 layers).
+- A removable high-granularity insert surrounds the beam pipe.
+- About 470k injection-molded polystyrene tiles, plus 58k machined EJ-200 tiles within 1 m of the beam pipe. The EJ-200 tiles have higher light yield and are paired with 3×3 mm² SiPMs for radiation hardness.
+- More than 500k Hamamatsu S14160-1315PS SiPMs, read out by CALOROC, a streaming (self-triggered) variant of H2GCROC.
+- Target hadron resolution is ~50%/√E ⊕ 10% when combined with the forward ECal.</p>
+<p><strong>Test beams and QA</strong>
+- Six PS/SPS campaigns ran from 2023 to 2026. The last used a 3×2 array of fully populated 8M modules at the SPS H2 line, testing two summing-PCB variants.
+- Tile dimensions are consistent within 100 μm. SiPM QA throughput is 460 per day.</p>
+<p><strong>Caveat:</strong> no energy resolution, longitudinal shower profiles or containment numbers are given. All are &ldquo;in the coming months.&rdquo; For a jet person this is an inventory of granularity choices, not a performance result.</p>
+<h3 id="arxiv261246868-background-extrapolation-and-anomaly-detection-non-resonant-semi-visible-jets-in-atlas-open-data-francis-lance-t-jumawan-et-al"><a href="https://arxiv.org/abs/2612.46868">arXiv:2612.46868</a> — Background extrapolation and anomaly detection: non-resonant semi-visible jets in ATLAS Open Data (Francis Lance T. Jumawan et al.)</h3>
+<p>The paper applies Bai–Mastandrea–Nachman <em>Reweight</em> and <em>Generate</em> to 36.1 fb⁻¹ of ATLAS Open Data with the t-channel SVJ selection. The background model is extrapolated in E_T^miss from the 0L control region. Three anomaly detectors are compared: CWoLa, an AE and a WNAE.</p>
+<p><strong>Where substructure enters.</strong> The feature vector is m_jj plus τ21 and τ32 (WTA axes) of the two leading groomed R=1.0 jets. Signal detector response is emulated by swapping each truth jet for a matched reconstructed Open Data jet in pT, |η|, flavour and substructure. This reproduces leading large-R pT, mass and substructure with KS distance below 0.015.</p>
+<p><strong>Substructure findings:</strong>
+- The tightest CWoLa working points are dominated by a &ldquo;τ-fallback&rdquo; category: events whose second large-R jet has ≤2 constituents, so N-subjettiness is undefined. At ε=0.5%, 19 of 20 selected events (8.6 expected) are in this category.
+- τ32 of the leading jet is mismodelled even by the validated template (p=0.003 over the whole SR).
+- The five features carry limited SVJ information: AE AUC is at most 0.82, and ≈0.5 at m_Φ=1 TeV.</p>
+<p><strong>Headline results:</strong>
+- <em>Reweight</em> nearly matches a perfect template in the pseudo-SR (AUC 0.511 vs 0.503).
+- <em>Generate</em> closes in the CR but produces a false discovery in the pseudo-SR (Z_loc=12.37).
+- SR global significances are 2.00σ (CWoLa), 1.16σ (AE) and −0.60σ (WNAE).
+- The AE excludes 17 of 54 models; the full-Run-2 ATLAS search excludes 21.</p>
+<p><strong>Caveats:</strong> no systematic uncertainties are included, and CWoLa&rsquo;s Z_glob swings by 0.6σ across fold seeds. The practical lesson: undefined-substructure edge cases can dominate weakly supervised tails.</p>
+<h3 id="arxiv261246960-recent-developments-in-particle-flow-calorimetry-a-snapshot-mary-cruz-fouz-et-al"><a href="https://arxiv.org/abs/2612.46960">arXiv:2612.46960</a> — Recent developments in Particle Flow Calorimetry - A snapshot (Mary Cruz Fouz et al.)</h3>
+<p>This is an LCWS2025 review of particle-flow calorimetry for e⁺e⁻ colliders. It concerns jet energy reconstruction, not substructure. The reference target is 3–4% jet energy resolution from the Z pole to the TeV scale; Pandora on ILD reaches this up to 250 GeV, and CLIC up to 1.5 TeV.</p>
+<p><strong>Granularity versus intrinsic resolution</strong>
+- The CEPC crystal/glass-scintillator detector with CyberPFA gets 3.87% boson-mass resolution for H→gg at |cosθ|&lt;0.85.
+- A B⁰/B_s→D_sπ case study favours ILD SiW-ECAL granularity, using a π⁰-mass-constrained kinematic fit, over a 5%/√E crystal ECal. Photon seeding there appears to need about 25 ps hit timing.</p>
+<p><strong>ML particle flow</strong>
+- HitPF (geometric algebra transformer plus object condensation, on raw tracker and calorimeter hits) improves visible-energy and invariant-mass resolution by ~22% over Pandora for CLD Z→qq̄. Fake rates drop and efficiency rises.
+- An ILD DGCNN study beats Pandora on the full energy distribution (outlier handling). At the standard 90% quantile and below it is at most equal to Pandora, and far from &ldquo;Perfect PFA.&rdquo;
+- With unsmeared GEANT4 hit times, it sees no visible jet-energy gain from timing (preliminary).</p>
+<p><strong>Caveats:</strong> this is a secondary review. &ldquo;Perfect PFA&rdquo; lacks an agreed definition. The timing conclusion assumes ideal timing and a single architecture.</p>
+<h2 id="optimal-transport">Optimal transport</h2>
+<h3 id="arxiv261246052-treeon-network-optimization-for-static-multiquark-systems-benchmarks-and-cooperative-rearrangement-ji-chong-yang-et-al"><a href="https://arxiv.org/abs/2612.46052">arXiv:2612.46052</a> — Treeon-Network Optimization for Static Multiquark Systems: Benchmarks and Cooperative Rearrangement (Ji-Chong Yang et al.)</h3>
+<p><strong>The OT content.</strong> Minimizing the length of a junction (&ldquo;treeon&rdquo;) string network splits, at fixed junction positions, into three Euclidean linear assignments, one per colour. These are discrete OT problems with uniform marginals, solved exactly by the Hungarian algorithm. Moving the junctions makes the objective nonsmooth.</p>
+<ul>
+<li>SHLS is a warm start: 20 Adam steps on the log-domain Sinkhorn entropic objective, with ε annealed from 0.5 to 0.05. Gradients come from the envelope theorem, with no differentiation through the transport plan.</li>
+<li>HGAM then alternates exact reassignment with Weiszfeld geometric-median updates.</li>
+</ul>
+<p>**Benchmark: 100 fixed-count</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Friday, December 25, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="muon/index.html">Muon collider</a>
@@ -4016,7 +4068,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-29 07:41 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-30 07:22 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

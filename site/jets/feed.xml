@@ -7,7 +7,64 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>The ePIC Longitudinally-segmented Forward Hadronic Calorimeter</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-45571</link>
+    <guid isPermaLink="false">arxiv:2612.45571</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Emily G. Pottebaum</dc:creator>
+    <description><![CDATA[<p>This is a status proceedings for the ePIC forward HCal covering 1.2&lt;η&lt;4. Jets are the motivation: tracking degrades at high rapidity, so forward jet reconstruction for small-x physics leans on calorimetry. The paper reports no jet results.</p>
+<p><strong>Design</strong>
+- SiPM-on-tile steel sampling calorimeter in the CALICE AHCal style, with 5×5 cm² tiles.
+- 8M modules are 10×20×132 cm³ with 60 layers. Each module has eight towers, each summed into eight longitudinal segments (4×5 + 4×10 layers).
+- A removable high-granularity insert surrounds the beam pipe.
+- About 470k injection-molded polystyrene tiles, plus 58k machined EJ-200 tiles within 1 m of the beam pipe. The EJ-200 tiles have higher light yield and are paired with 3×3 mm² SiPMs for radiation hardness.
+- More than 500k Hamamatsu S14160-1315PS SiPMs, read out by CALOROC, a streaming (self-triggered) variant of H2GCROC.
+- Target hadron resolution is ~50%/√E ⊕ 10% when combined with the forward ECal.</p>
+<p><strong>Test beams and QA</strong>
+- Six PS/SPS campaigns ran from 2023 to 2026. The last used a 3×2 array of fully populated 8M modules at the SPS H2 line, testing two summing-PCB variants.
+- Tile dimensions are consistent within 100 μm. SiPM QA throughput is 460 per day.</p>
+<p><strong>Caveat:</strong> no energy resolution, longitudinal shower profiles or containment numbers are given. All are &ldquo;in the coming months.&rdquo; For a jet person this is an inventory of granularity choices, not a performance result.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Background extrapolation and anomaly detection: non-resonant semi-visible jets in ATLAS Open Data</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-46868</link>
+    <guid isPermaLink="false">arxiv:2612.46868</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Francis Lance T. Jumawan et al.</dc:creator>
+    <description><![CDATA[<p>The paper applies Bai–Mastandrea–Nachman <em>Reweight</em> and <em>Generate</em> to 36.1 fb⁻¹ of ATLAS Open Data with the t-channel SVJ selection. The background model is extrapolated in E_T^miss from the 0L control region. Three anomaly detectors are compared: CWoLa, an AE and a WNAE.</p>
+<p><strong>Where substructure enters.</strong> The feature vector is m_jj plus τ21 and τ32 (WTA axes) of the two leading groomed R=1.0 jets. Signal detector response is emulated by swapping each truth jet for a matched reconstructed Open Data jet in pT, |η|, flavour and substructure. This reproduces leading large-R pT, mass and substructure with KS distance below 0.015.</p>
+<p><strong>Substructure findings:</strong>
+- The tightest CWoLa working points are dominated by a &ldquo;τ-fallback&rdquo; category: events whose second large-R jet has ≤2 constituents, so N-subjettiness is undefined. At ε=0.5%, 19 of 20 selected events (8.6 expected) are in this category.
+- τ32 of the leading jet is mismodelled even by the validated template (p=0.003 over the whole SR).
+- The five features carry limited SVJ information: AE AUC is at most 0.82, and ≈0.5 at m_Φ=1 TeV.</p>
+<p><strong>Headline results:</strong>
+- <em>Reweight</em> nearly matches a perfect template in the pseudo-SR (AUC 0.511 vs 0.503).
+- <em>Generate</em> closes in the CR but produces a false discovery in the pseudo-SR (Z_loc=12.37).
+- SR global significances are 2.00σ (CWoLa), 1.16σ (AE) and −0.60σ (WNAE).
+- The AE excludes 17 of 54 models; the full-Run-2 ATLAS search excludes 21.</p>
+<p><strong>Caveats:</strong> no systematic uncertainties are included, and CWoLa&rsquo;s Z_glob swings by 0.6σ across fold seeds. The practical lesson: undefined-substructure edge cases can dominate weakly supervised tails.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Recent developments in Particle Flow Calorimetry - A snapshot</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2612-46960</link>
+    <guid isPermaLink="false">arxiv:2612.46960</guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Mary Cruz Fouz et al.</dc:creator>
+    <description><![CDATA[<p>This is an LCWS2025 review of particle-flow calorimetry for e⁺e⁻ colliders. It concerns jet energy reconstruction, not substructure. The reference target is 3–4% jet energy resolution from the Z pole to the TeV scale; Pandora on ILD reaches this up to 250 GeV, and CLIC up to 1.5 TeV.</p>
+<p><strong>Granularity versus intrinsic resolution</strong>
+- The CEPC crystal/glass-scintillator detector with CyberPFA gets 3.87% boson-mass resolution for H→gg at |cosθ|&lt;0.85.
+- A B⁰/B_s→D_sπ case study favours ILD SiW-ECAL granularity, using a π⁰-mass-constrained kinematic fit, over a 5%/√E crystal ECal. Photon seeding there appears to need about 25 ps hit timing.</p>
+<p><strong>ML particle flow</strong>
+- HitPF (geometric algebra transformer plus object condensation, on raw tracker and calorimeter hits) improves visible-energy and invariant-mass resolution by ~22% over Pandora for CLD Z→qq̄. Fake rates drop and efficiency rises.
+- An ILD DGCNN study beats Pandora on the full energy distribution (outlier handling). At the standard 90% quantile and below it is at most equal to Pandora, and far from &ldquo;Perfect PFA.&rdquo;
+- With unsmeared GEANT4 hit times, it sees no visible jet-energy gain from timing (preliminary).</p>
+<p><strong>Caveats:</strong> this is a secondary review. &ldquo;Perfect PFA&rdquo; lacks an agreed definition. The timing conclusion assumes ideal timing and a single architecture.</p>]]></description>
+  </item>
 
   <item>
     <title>Effect of hadronic matter on parton energy loss</title>
@@ -4094,37 +4151,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Zhouyue Fan et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (quark jets) — abstract only, not yet read for a briefing.</em></p>
 <p>The Ξ⁻/Ξ̅⁺ baryon production in jets provides a probe of double-strangeness creation and baryon formation in the non-perturbative quantum chromodynamics (QCD) process. This study measures the Ξ⁻/Ξ̅⁺ production rates and momentum spectra in energy-ranked jets using 3.2 million Z→hadrons events from the DELPHI open data collected from 1992 to 1995. Jets are reconstructed with the Durham algorithm with y_cut=0.005, and quark- and gluon-enriched jet samples are obtained from the energy ordering of jets in three-jet events. The average Ξ⁻/Ξ̅⁺ production in energy-ranked jets are measured. The ratio of Ξ⁻/Ξ̅⁺ production rates in gluon and quark jets relative to the mean charged-particle multiplicity is derived from the measurements. We obtain R^Ξ⁻g/q=1.21±0.18(stat.)±0.26(syst.), consistent with the JETSET expectation and the OPAL results for R^K_S⁰_g/q and R^Λ_g/q within uncertainties. This study is the first measurement of Ξ⁻/Ξ̅⁺ production in energy-ranked jets in Z boson decays.</p>]]></description>
-  </item>
-
-  <item>
-    <title>V/H+Jet Production with the Cambridge/Aachen Algorithm</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-13962</link>
-    <guid isPermaLink="false">arxiv:2607.13962</guid>
-    <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">K. Khelifa-Kerfa</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet algorithms, Cambridge/Aachen) — abstract only, not yet read for a briefing.</em></p>
-<p>We present fixed-order perturbative calculations up to four-loop order for a generic non-global QCD observable in hadron-hadron collisions. Specifically, we study the invariant-mass distribution of the highest-p_t jet produced in association with a vector boson or a Higgs boson, where jets are defined using the Cambridge/Aachen sequential recombination algorithm. This work is part of a series of papers~\cite{Khelifa-Kerfa:2015mma, Khelifa-Kerfa:2024hwx, Khelifa-Kerfa:2024dut, Khelifa-Kerfa:2025cdn, Khelifa-Kerfa:2024udm, Khelifa-Kerfa:2025jev} examining the impact of various jet algorithms on the perturbative structure of non-global observables across different collision environments. We find that at fixed order the Cambridge/Aachen algorithm suppresses the large non-global logarithms more effectively than the anti-k_t and k_t algorithms, while at all orders it performs comparably to the k_t algorithm. Furthermore, comparisons of all-orders resummed form factors reveal that finite-N_c corrections remain at the percent level, consistent with previous findings.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Using γ+jets to quantify medium-induced jet broadening in heavy-ion collisions</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-12041</link>
-    <guid isPermaLink="false">arxiv:2607.12041</guid>
-    <pubDate>Wed, 15 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ankita Budhraja et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (subjet, subjets) — abstract only, not yet read for a briefing.</em></p>
-<p>The structure of jets produced in high-energy nucleus-nucleus collisions carries information on parton energy loss and interaction in the quark-gluon plasma. This parton energy loss results in migration of jets in terms of transverse momentum, leading to a selection bias in inclusive jet measurements. Using the JEWEL event generator, we investigate a strategy to reduce selection bias and access medium-induced jet broadening, in an experimentally viable way. As a baseline, we first consider large-R γ+jet events, with little selection bias, which show a clear signal of medium-induced broadening in the jet girth. However, large-R is experimentally inaccessible due to the large underlying event fluctuations in heavy-ion collisions, so we re-cluster a collection of small-radius (r_sub = 0.2) jets as a proxy for the large-radius (R = 1.2) jet, which we refer to as a trimmed jet. We quantify to what extent trimmed jets recover signals of jet broadening and investigate its dependence on the subjet cone size and the minimum transverse momentum. We study the internal structure of the subjets to expose the dependence of jet quenching on different subjet configurations, finding a strong narrowing of PbPb jets for the 1-subjet configurations, and a visible signature of medium-induced broadening for sub-leading subjets. The jet radial profile reveals that contributions from medium-induced broadening are distinct from radiation in pp collisions. These contributions are not easily recovered using our trimming procedure, but are substantially enhanced in single-subjet configurations when considering the profile \emph{beyond} the subjet radius. This provides guidance for future experimental studies of jet-medium interactions using γ+jet in heavy-ion collisions.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Search for dark matter in a signature with a four-prong large-radius jet at √s = 13 TeV</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-11016</link>
-    <guid isPermaLink="false">arxiv:2607.11016</guid>
-    <pubDate>Tue, 14 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">CMS Collaboration</dc:creator>
-    <description><![CDATA[<p>CMS (EXO-24-001, 138 fb⁻¹) searches for a boosted, potentially displaced dark-sector topology: Y₁ → χ₂χ₂, each χ₂ → χ₁ + Y₀(→qq̄), with Y₀ fixed at 1 GeV so that the four light-quark prongs merge into a single AK8 jet recoiling against an ISR jet. No excess; limits set on the χ₂χ₁Y₀ coupling and Y₁ mass for the benchmark points in their scan (mediator 100–500 GeV, Lxy from O(0.1) to O(10³) mm).</p>
-<p>The substructure content is the reason to read this. The tagger is an <strong>interaction network</strong> (not ParticleNet), chosen explicitly so that secondary-vertex information can be added as heterogeneous graph inputs alongside PF-candidate four-momenta — the argument being that displaced multiprong jets carry nonlocal constituent correlations that local-neighborhood architectures capture less well. Fully connected graph, SV-augmented nodes. Reported AUC ranges 0.95 (light, prompt) down to 0.88 (heaviest + most displaced), with the degradation attributed both to boost (four prongs overlapping) and to displacement (track association / SV reconstruction / subjet-parton matching breaking down). SR is sGNN &gt; 0.8; QCD estimated via a 0.4 &lt; sGNN &lt; 0.8 sideband with per-bin MC transfer factors.</p>
-<p>The more transferable methodological point: they <strong>extend Lund-jet-plane substructure reweighting (<a href="https://arxiv.org/abs/2507.07775">arXiv:2507.07775</a>) to displaced large-radius jets for the first time</strong>, applying per-prong data/MC corrections. The caveat is stark — resulting tagger-efficiency uncertainties are <strong>50–70%</strong>, dominated by subjet-matching failures (quarks near the AK8 boundary, unmatched or ambiguous subjets) that worsen at low mediator mass where prongs collimate. So the technique is demonstrated but not yet precise for highly boosted displaced substructure; treat the AUC numbers as the achievable ceiling and the 50–70% SF uncertainty as the real limitation.</p>]]></description>
   </item>
 
 </channel>
