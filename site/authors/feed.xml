@@ -7,7 +7,27 @@
   <description>New from people worth following</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Towards Certificate-Driven Software Porting: A Self-Improving Agentic Harness for Scientific Program Optimization</title>
+    <link>https://leblanc-lab.github.io/thexsection/authors/2026.html#a2609-34069</link>
+    <guid isPermaLink="false">arxiv:2609.34069</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Piyush Jha et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Aishik Ghosh) — abstract only, not yet read for a briefing.</em></p>
+<p>The upgrade and rewriting of large scientific codebases has traditionally been a major challenge. While coding agents and evolutionary search with large language models (LLMs), such as AlphaEvolve, can port and accelerate legacy scientific code, repair feedback in prompts alone does not prevent subsequent candidates from repeating the same errors. We introduce Certificate-Driven Evolutionary Search (CDES), implemented in our tool Heurica, which extends evolutionary search with enforceable restrictions derived from failed candidates, recorded as certificates of assumptions, counterexamples, checker evidence, and justified restrictions. Its control logic enforces these restrictions through rejection, backtracking, and targeted repair while preserving compatible edits. As case studies, we apply CDES to CPU-to-GPU (CUDA) translation of two Monte Carlo particle-simulation functions from Geant4, the standard toolkit in high-energy physics, evaluated with a harness combining formal verification in Lean, numerical comparisons, physics checks, and GPU safety tests. Generated code achieves 13.78x and 23.54x function-level speedups over CPU code, including data conversion and transfers. For one function, GPU throughput exceeds the expert Celeritas implementation by 14.9%, reaching 16.1% when complementary components are combined. In an ablation, certificates raise the share of candidates passing correctness checks from 55% to 90%. Against six other LLM search methods on Geant4&rsquo;s Fermi phase-space decay, CDES achieves the highest speedup, 2.29x on an NVIDIA A100, versus 1.38x without certificates. Worked examples, several on other Geant4 functions, show Lean proofs and random-number replay at work. They include a 3.17x GPU kernel speedup on LPM suppression and real errors in generated edits that the checks caught, such as extra random-number draws that physics and memory checks missed.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Iterative Flows: Towards an exhaustive search of the PMSSM</title>
+    <link>https://leblanc-lab.github.io/thexsection/authors/2026.html#a2612-47894</link>
+    <guid isPermaLink="false">arxiv:2612.47894</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Jason Baretz et al.</dc:creator>
+    <description><![CDATA[<p><em>Watchlist hit (Daniel Whiteson) — abstract only, not yet read for a briefing.</em></p>
+<p>The phenomenological MSSM (pMSSM) is a 19-dimensional HEP theory space which holds significant influence in guiding new LHC experiments and analyses. Small or irregular enclaves of theory points which meet experimental constraints could inspire novel analyses, but finding them by brute-force search is intractable because of the pMSSM&rsquo;s high-dimensionality (a raster/grid scan with just 2 values per dimension would require 219 individual point evaluations). To make matters worse, the more experimental constraints one wishes to apply in unison, the lower the resolution of any found enclave, making it easy for potentially-promising &lsquo;fertile islands&rsquo; to avoid detection entirely. This makes drawing definitive conclusions about which regions are viable under experiment a non-trivial chal- lenge. We utilize normalizing flows to perform an iterative search of the 19-dimensional pMSSM across multiple experimental constraints. After learning the distribution of theory points which meet a single constraint, we generate a new dataset which we use to train on the distribution which meets 2 simultaneous constraints, and so on. While most searches are forced to choose between going &ldquo;deep&rdquo; (many constraints) or &ldquo;wide&rdquo; (more coverage of the search space), our iterative methodology allows us to bridge the gap and apply these constraints jointly to conduct a thorough search without loss of resolution.</p>]]></description>
+  </item>
 
   <item>
     <title>On the NLL evolution of QCD fragmentation functions with generalised kinematic cut-offs</title>
@@ -1987,26 +2007,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Ya-Feng Lo et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (Ben Nachman) — abstract only, not yet read for a briefing.</em></p>
 <p>We present the application of Parnassus, a generative model for full detector simulation and reconstruction, to the ALEPH detector at the Large Electron-Positron Collider (LEP). Training on simulated e⁺e⁻ to Z to qqbar events processed through the ALEPH detector simulation and reconstruction, we demonstrate that Parnassus faithfully reproduces the detector response at the event, jet, and particle levels, with substantially better agreement than the Delphes fast simulation. The clean e⁺e⁻ environment, free of pileup and characterized by simple event topologies, provides a well-controlled benchmark for evaluating the generative model&rsquo;s fidelity. Our results demonstrate that modern neural-network-based generative simulation approaches, developed primarily for LHC experiments, generalize naturally to historical collider experiments with distinct detector geometries and physics environments. This work shows that Parnassus can be applied beyond the LHC context and serves as an important tool for legacy data analysis where archival software tools are challenging to resurrect.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Diffusion-Based Point-Cloud Generation of Heavy-Ion Events</title>
-    <link>https://leblanc-lab.github.io/thexsection/authors/2026.html#a2604-06458</link>
-    <guid isPermaLink="false">arxiv:2604.06458</guid>
-    <pubDate>Tue, 07 Apr 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Rita Sadek et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (Vinicius Mikuni) — abstract only, not yet read for a briefing.</em></p>
-<p>Heavy-ion collisions produce final states with thousands to tens of thousands of particles, making their simulation among the most computationally intensive tasks in high-energy nuclear physics. We present a fast, high-fidelity generative model for heavy-ion events based on a score-driven diffusion process and the Point-Edge Transformer architecture within the OmniLearn framework. A two-stage training strategy is performed: Stage-1 training on lower-multiplicity O-O collisions allowing the model to learn a stable event and particles representation, followed by fine-tuning on challenging high-multiplicity Pb-Pb collisions. We benchmark the generator with a broad set of closure checks, including agreement of event- and particle-level observables in one and two dimensions, flow consistency reconstructed from the generated particles, end-to-end jet finding with FastJet including key jet and substructure observables, and a classifier-based application to quantify the sample fidelity. The results are promising, showing that a compact generative model can produce realistic, high-multiplicity heavy-ion events, at a level that makes local-scale generation for heavy-ion collisions at high energies a practical goal.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Learning to Unscramble Feynman Loop Integrals with SAILIR</title>
-    <link>https://leblanc-lab.github.io/thexsection/authors/2026.html#a2604-05034</link>
-    <guid isPermaLink="false">arxiv:2604.05034</guid>
-    <pubDate>Mon, 06 Apr 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">David Shih</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (David Shih) — abstract only, not yet read for a briefing.</em></p>
-<p>Integration-by-parts (IBP) reduction of Feynman integrals to master integrals is a key computational bottleneck in precision calculations in high-energy physics. Traditional approaches based on the Laporta algorithm require solving large systems of equations, leading to memory consumption that grows rapidly with integral complexity. We present SAILIR (Self-supervised AI for Loop Integral Reduction), a new machine learning approach in which a transformer-based classifier guides the reduction of integrals one step at a time in a fully online fashion. The classifier is trained in an entirely self-supervised manner on synthetic data generated by a scramble/unscramble procedure: known reduction identities are applied in reverse to build expressions of increasing complexity, and the classifier learns to undo these steps. When combined with beam search and a highly parallelized, asynchronous, single-episode reduction strategy, SAILIR can reduce integrals of arbitrarily high weight with bounded memory. We benchmark SAILIR on the two-loop triangle-box topology, comparing against the state-of-the-art IBP reduction code Kira across 16 integrals of varying complexity. While SAILIR is slower in wall-clock time, its per-worker memory consumption remains approximately flat regardless of integral complexity, in contrast to Kira whose memory grows rapidly with complexity. For the most complex integrals considered here, SAILIR uses only 40\% of the memory of Kira while achieving comparable reduction times. This demonstrates a fundamentally new paradigm for IBP reduction in which the memory bottleneck of Laporta-based approaches could be entirely overcome, potentially opening the door to precision calculations that are currently intractable.</p>]]></description>
   </item>
 
 </channel>

@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thursday, December 31, 2026 — The Cross Section</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'\\(',right:'\\)',display:false},{left:'\\[',right:'\\]',display:true},{left:'$$',right:'$$',display:true}],throwOnError:false});"></script>
+<link rel="stylesheet" href="../static/style.css">
+<link rel="alternate" type="application/rss+xml" title="The Cross Section" href="../feed.xml">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='38' fill='none' stroke='%23ffb454' stroke-width='9'/><circle cx='50' cy='12' r='9' fill='%23ff5e78'/></svg>">
+</head>
+<body>
+<header class="masthead">
+  <div class="beamline" aria-hidden="true"></div>
+  <a class="wordmark" href="../index.html">The Cross&nbsp;<em>Section</em></a>
+  <p class="tagline">An AI-powered digest and trend analysis of hep-ex and hep-ph</p>
+  <nav>
+    <a href="../index.html">Today</a>
+    <a href="../archive.html">Back issues</a>
+    <a href="../radar.html">Radar</a>
+    <a href="../deep-dives/index.html">Deep dives</a>
+    <a href="../memory.html">Long view</a>
+    <a class="subscribe" href="https://thexsection.substack.com" target="_blank" rel="noopener">Subscribe</a>
+  </nav>
+</header>
+<main>
+
+<article class="issue">
+  <p class="kicker">Issue of</p>
+  <h1 class="issue-date">Thursday, December 31, 2026</h1>
+  <div class="meta">
+    <span class="count">80 papers read</span>
+    <span class="chip">Λ(1405) pole assignment</span><span class="chip">Integral boundary constants</span><span class="chip">Tree-level LFU tools</span><span class="chip">Agents under formal checks</span>
+  </div>
+  <h2 id="the-1405-needs-a-third-quark-mass-line">The Λ(1405) needs a third quark-mass line</h2>
+<p>Yesterday Ji et al. showed that two chiral paths to the same SU(3) limit swap the singlet/octet labels of the two Λ(1405) poles. Today Angela Kim et al. <a href="https://arxiv.org/abs/2612.47609">arXiv:2612.47609</a> show that current lattice data cannot tell those cases apart. Their two interactions give identical amplitudes on the symmetric line and on the physical–D200 line, yet send the broader physical pole to a singlet in one case and an octet in the other. Both fit the 14 D200 levels with χ² = 16.11, though with a resonance about three times wider than BaSc found. Their proposed fix is to add an ensemble at (m_π, m_K) = (270, 515) MeV with L = 6 fm, where the two predictions differ by 2.6–2.7 MeV.</p>
+<p>Most of the rest of the day is integral technology, a small tree-level LFU cluster, and an agent that ports Geant4 to CUDA with Lean checking its output.</p>
+<h2 id="themes">Themes</h2>
+<h3 id="boundary-constants-without-canonical-bases">Boundary constants without canonical bases</h3>
+<p>Johannes Henn&rsquo;s UNICA <a href="https://arxiv.org/abs/2612.49138">arXiv:2612.49138</a> fixes differential-equation boundary constants from the exponents allowed at singular points, with no canonical basis needed. For 245 new nonplanar three-loop diboson integrals, one line fixes everything except the normalization, and in most tests UNICA runs faster than AMFlow. Tang et al. <a href="https://arxiv.org/abs/2612.48359">arXiv:2612.48359</a> avoid the generic-ε basis from a different direction: they write canonical equations only for the Laurent coefficients an amplitude actually needs.</p>
+<p>Both extend last week&rsquo;s push past the master-integral bottleneck, which included the six-point completion and Xu&rsquo;s master-free subtraction. Chen et al. <a href="https://arxiv.org/abs/2612.48692">arXiv:2612.48692</a> give a three-loop γγ*→π hard function, cross-checked across three γ₅ treatments. Feng et al. reported an N³LO form factor on 12-24, so comparing the two is the obvious next step.</p>
+<h3 id="tree-level-lfu-tools-not-data">Tree-level LFU: tools, not data</h3>
+<p>R(D<em>) is the flavor tension that outlived the year&rsquo;s consolidation. Today brings machinery for it rather than new measurements:
+- **B_s→D_s^(</em>)τν fit.** Huang et al. <a href="https://arxiv.org/abs/2612.48088">arXiv:2612.48088</a> find that V₁, V₂ and S₂ survive at 95% CL, the tensor operator is excluded, and leptoquark models fit acceptably.
+- <strong>B→D₁ angular analysis.</strong> Das et al. <a href="https://arxiv.org/abs/2612.48819">arXiv:2612.48819</a> give the five-body B→D₁(→D*π)ℓν distribution, with 11 CP-odd null tests and R(D₁) ≈ 0.10–0.11.
+- <strong>Review.</strong> Hicheur <a href="https://arxiv.org/abs/2612.47298">arXiv:2612.47298</a> surveys LHCb&rsquo;s tree-level LFU program and its prospects.</p>
+<h3 id="agents-with-formal-checks">Agents with formal checks</h3>
+<p>Jha et al. <a href="https://arxiv.org/abs/2609.34069">arXiv:2609.34069</a> run an evolutionary LLM search that records failed candidates as &ldquo;certificates&rdquo; and enforces them as restrictions on later attempts. Output is checked by Lean proofs, numerical comparisons and physics tests.
+- Certificates raise the correctness pass rate from 55% to 90%.
+- One Geant4 kernel beats the expert Celeritas implementation by 14.9%.
+- The checks caught extra random-number draws in generated code.</p>
+<p>That puts this work clearly on the verifiable side of the line November drew for agent results.</p>
+<p>On the ML side, Neeraj et al.&rsquo;s HEP-JEPA2 <a href="https://arxiv.org/abs/2612.48890">arXiv:2612.48890</a> raises the JetClass frozen linear probe from 66.3% to 80.2% using self-supervised pretraining.</p>
+<h2 id="worth-a-look">Worth a look</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.47609">arXiv:2612.47609</a></strong> (Kim et al.): Names the specific lattice ensemble that would settle the Λ(1405) singlet question. Read it alongside yesterday&rsquo;s Ji et al.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.49138">arXiv:2612.49138</a></strong> (Henn): Boundary constants are the remaining bottleneck once equations exist, and this removes the need for a canonical basis to get them.</li>
+<li><strong><a href="https://arxiv.org/abs/2609.34069">arXiv:2609.34069</a></strong> (Jha et al.): Formal verification catches physics-relevant bugs in generated simulation code, and the result still beats an expert GPU port.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48187">arXiv:2612.48187</a></strong> (Gamboa et al.): Anapole recoil spectra passed through NEST reconstruction. A dip near 92 keV holds across 899 mass points and two halo models. The model predicts about 16 events at 15–200 keV for each one at 200–270 keV, which is the low-recoil test November&rsquo;s anapole fit left open for LZ.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48692">arXiv:2612.48692</a></strong> (Chen et al.): The three-loop π transition form factor hard function, expressible in harmonic polylogarithms alone. Check it against the 12-24 result.</li>
+</ul>
+<h2 id="also-noted">Also noted</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.48230">arXiv:2612.48230</a></strong> <em>Probing C-odd, P-even interference in η→π⁺π⁻γ</em> — Chao-Qiang Geng et al. (hep-ph). A reanalysis of WASA data gives A_LR = (−2.66 ± 1.04)%. BESIII&rsquo;s projected sensitivity is 2.2×10⁻³.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48507">arXiv:2612.48507</a></strong> <em>Precise determination of α_s(M_Z) from hadronic τ decays…</em> — Xing-Gang Wu et al. (hep-ph). Gets α_s(M_Z) = 0.1176 ± 0.0010 using the principle of maximum conformality, at world-average precision.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.47943">arXiv:2612.47943</a></strong> <em>Weakly Magical Unitarity Triangles</em> — Cem Murat Ayber et al. (hep-ph). The quantum-magic minimum puts the PMNS phase near maximal CP violation. That matches the inverted-ordering best fit better than the normal ordering the global fits now favour.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.47939">arXiv:2612.47939</a></strong> <em>Jet quenching in oxygen-oxygen collisions…</em> — Neelkamal Mallick et al. (hep-ph). The Pb–Pb-calibrated JETSCAPE model predicts less suppression than CMS measures in O–O at 8–30 GeV.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.49081">arXiv:2612.49081</a></strong>, <strong><a href="https://arxiv.org/abs/2612.49101">arXiv:2612.49101</a></strong> <em>Heavy Axions from Enlarged Color…</em> / <em>More Natural Heavy Axion…</em> — Giacomo Cacciapaglia et al. (hep-ph). Two same-day papers, each claiming eight orders of magnitude less Higgs tuning. The second adds an axion.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48426">arXiv:2612.48426</a></strong> <em>Accretion modified quenched superradiance of black holes</em> — Indra Kumar Banerjee (gr-qc). Accretion can reactivate quenched superradiance, which bears on the black-hole spin-bound revisions under way since November.</li>
+</ul>
+<h2 id="deep-dives">Deep dives</h2>
+<h3 id="arxiv261247609-lattice-spectra-on-two-quark-mass-lines-do-not-fix-the-flavor-assignments-of-the-1405-poles-angela-kim-et-al"><a href="https://arxiv.org/abs/2612.47609">arXiv:2612.47609</a> — Lattice spectra on two quark-mass lines do not fix the flavor assignments of the Λ(1405) poles (Angela Kim et al.)</h3>
+<p>The singlet/octet fate of the broad Λ(1405) pole is not fixed by data on the SU(3)-symmetric line plus the physical–D200 line. Kim and Kim shift the derivative couplings by ±<strong>v</strong>𝒫₈, with 𝒫₈ = (2/3)δ²F(τ,δ), a singlet polynomial that vanishes on both lines and is unique through cubic order. The two kernels therefore agree entry by entry on those lines, so box energies, poles and residues are identical there. Near the target (190, 485) MeV the shift is 0.158% of ‖<strong>d</strong>₀‖. It still moves the double pole by about 2.4 MeV across a fixed mass path. A closed loop then gives winding ν = 1 for one sign and 0 for the other. On an open path (h = 5.35 MeV), the broad pole ends as the singlet for one sign and as an octet for the other. A second target at (205, 502) MeV shows the same ambiguity. Both signs fit 14 correlated D200 levels with χ² = 16.11. Their predictions do separate at (m_π, m_K) = (270, 515) MeV, L = 6 fm, where the ground levels differ by 2.59–2.67 MeV. A shift error below 0.86 MeV would give a 3σ separation.</p>
+<p>Caveats the authors flag:
+- <strong>Width tension.</strong> The fits sit on a broad-resonance branch: (1481.7 − 37.0i) MeV versus BaSc&rsquo;s 1455 − 11.5i, i.e. 3.2× the width. Forcing the BaSc pole raises χ²₁₄ to 53.65.
+- <strong>Unexplained levels.</strong> Three G(2) levels near 1539 MeV give χ²₂₃ = 451.
+- <strong>Path sensitivity.</strong> Adding ππΛ interactions moves the separating path from h = 5.35 to 9.00 MeV.
+- <strong>Gap may shrink in a refit.</strong> In a contact refit with opposite assignments, energies differed by only about 0.15–0.66 MeV. A full refit could therefore erase much of the predicted gap.</p>
+<h3 id="arxiv261249138-unica-bootstrapping-feynman-integrals-from-differential-equations-johannes-m-henn"><a href="https://arxiv.org/abs/2612.49138">arXiv:2612.49138</a> — UNICA: Bootstrapping Feynman Integrals from Differential Equations (Johannes M. Henn)</h3>
+<p>UNICA fixes all differential-equation boundary constants except normalization for 245 new nonplanar three-loop diboson integrals, using one line and no canonical basis. The key condition is that, for ε &lt; 0 on the physical sheet, no term y^{b+aε} with a &gt; 0 appears at finite real singular points. Terms with a = 0 carry no logarithms or fractional powers. Because a rational basis change shifts only b, the condition holds in any basis.</p>
+<p>The algorithm works numerically at fixed ε₀:
+1. Transport the solution to each singular point.
+2. Compute the local monodromy and read (a, b) from its eigenvalues e^{2πi(b+aε₀)}.
+3. Project out the forbidden sectors with a Kato contour projector.
+4. Count the remaining constants from the rank of the stacked conditions, via SVD.</p>
+<p>For the diboson family, 10 of 37 real singular points supply 442 conditions. These leave one constant, fixed by a product of three one-loop bubbles; analyticity alone leaves 33. Other results:
+- The 371-integral three-loop H+jet family reduces to five constants and matches the published values.
+- A new two-mass two-loop nonplanar family (95 integrals) reproduces feyntrop&rsquo;s top-sector value to within 7×10⁻⁴.</p>
+<p>Against AMFlow, total time is 1.1–26× faster across the seven benchmarks, but only 1.2× for the hexagon, which has 201 singular points on one line. Limitations:
+- <strong>Single ε point.</strong> Timings are at one ε value; Laurent coefficients require fitting over several ε₀.
+- <strong>Base-point requirement.</strong> The base point must be Euclidean or suitably complex; real physical-region base points are deferred.
+- <strong>Incomplete cross-check.</strong> Of the 245 diboson integrals, AMFlow returned 222, and feyntrop checked 18 of the other 23.</p>
+<h3 id="arxiv260934069-towards-certificate-driven-software-porting-a-self-improving-agentic-harness-for-scientific-program-optimization-piyush-jha-et-al"><a href="https://arxiv.org/abs/2609.34069">arXiv:2609.34069</a> — Towards Certificate-Driven Software Porting: A Self-Improving Agentic Harness for Scientific Program Optimization (Piyush Jha et al.)</h3>
+<p>Turning failed candidates into enforced restrictions raises the fraction of LLM-generated CUDA proposals that pass correctness checks from 55% to 90%. The method (CDES) stores each failure as a &ldquo;certificate&rdquo;: assumptions, counterexample, checker evidence and a justified restriction. Control logic then rejects conflicting edits and confines repairs to the diagnosed scope, rather than relying on prompt feedback. Acceptance requires a mandatory harness:
+- Lean proofs of selected contracts, such as GPU work assignment;
+- per-field differential tolerances against the CPU reference (e.g. 2×10⁻¹⁰ of parent mass for Fermi);
+- exact matching of random-number state;
+- physics checks and Compute Sanitizer.</p>
+<p>Results on Geant4 functions:
+- <strong>Speedups.</strong> 13.78× (Compton) and 23.54× (Fermi breakup) over CPU, including conversion and transfers.
+- <strong>Against Celeritas.</strong> Compton GPU throughput is 14.9% above Celeritas, and a hybrid with Celeritas components reaches 16.1%. Execution time including transfers improves only about 3%.
+- <strong>Against other search methods.</strong> On Fermi, CDES reaches 2.29× versus 1.38× without certificates and 2.15× for GEPA.</p>
+<p>The physics-relevant result is what the checks caught. In Rayleigh scattering, one edit changed random-draw counts in 331,839 of 331,846 events. It still passed every physics and memory check and was caught only by RNG-state replay. Other caught errors were √e replaced by e and a hand-typed muon/electron mass ratio. The LPM 3.17× gain came simply from declaring a lookup table <code>static</code>.</p>
+<p>Caveats:
+- Gains are function-level, not full-simulation.
+- Each method was run once, with no seed variation.
+- Lean verifies selected contracts, not program equivalence.
+- The best withheld-input throughput gain barely differs with and without certificates (66.5% vs 68.6%).
+- Celeritas code may have been in the LLM&rsquo;s pretraining data.</p>
+</article>
+<nav class="pager">
+  <a class="prev" href="2026-12-30.html">&larr; Wednesday, December 30, 2026</a>
+  
+</nav>
+
+</main>
+<footer>
+  <div class="beamline" aria-hidden="true"></div>
+  <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-31 07:24 ·
+     an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
+</footer>
+<script data-goatcounter="https://thexsection.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

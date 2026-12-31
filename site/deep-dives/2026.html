@@ -36,13 +36,88 @@
 </p>
 
 <div class="readout meta" aria-label="Stream summary">
-  <span class="count">363 papers</span>
-  <span class="count">120 days</span>
+  <span class="count">366 papers</span>
+  <span class="count">121 days</span>
   <span class="count">since 2026</span>
   <a class="chip chip-link" href="feed.xml">RSS feed</a>
 </div>
 
 
+
+<section class="issue topic-day">
+  <h2 class="issue-date">
+    <a href="../digest/2026-12-31.html">Thursday, December 31, 2026</a>
+    
+  </h2>
+  
+
+  
+  <article class="paper" id="a2612-47609">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.47609" target="_blank" rel="noopener">arXiv:2612.47609</a>
+      
+      <a class="permalink" href="#a2612-47609" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Lattice spectra on two quark-mass lines do not fix the flavor assignments of the Λ(1405) poles</h3>
+    <p class="byline">Angela Kim et al.</p>
+    <div class="paper-body"><p>The singlet/octet fate of the broad Λ(1405) pole is not fixed by data on the SU(3)-symmetric line plus the physical–D200 line. Kim and Kim shift the derivative couplings by ±<strong>v</strong>𝒫₈, with 𝒫₈ = (2/3)δ²F(τ,δ), a singlet polynomial that vanishes on both lines and is unique through cubic order. The two kernels therefore agree entry by entry on those lines, so box energies, poles and residues are identical there. Near the target (190, 485) MeV the shift is 0.158% of ‖<strong>d</strong>₀‖. It still moves the double pole by about 2.4 MeV across a fixed mass path. A closed loop then gives winding ν = 1 for one sign and 0 for the other. On an open path (h = 5.35 MeV), the broad pole ends as the singlet for one sign and as an octet for the other. A second target at (205, 502) MeV shows the same ambiguity. Both signs fit 14 correlated D200 levels with χ² = 16.11. Their predictions do separate at (m_π, m_K) = (270, 515) MeV, L = 6 fm, where the ground levels differ by 2.59–2.67 MeV. A shift error below 0.86 MeV would give a 3σ separation.</p>
+<p>Caveats the authors flag:
+- <strong>Width tension.</strong> The fits sit on a broad-resonance branch: (1481.7 − 37.0i) MeV versus BaSc&rsquo;s 1455 − 11.5i, i.e. 3.2× the width. Forcing the BaSc pole raises χ²₁₄ to 53.65.
+- <strong>Unexplained levels.</strong> Three G(2) levels near 1539 MeV give χ²₂₃ = 451.
+- <strong>Path sensitivity.</strong> Adding ππΛ interactions moves the separating path from h = 5.35 to 9.00 MeV.
+- <strong>Gap may shrink in a refit.</strong> In a contact refit with opposite assignments, energies differed by only about 0.15–0.66 MeV. A full refit could therefore erase much of the predicted gap.</p></div>
+  </article>
+  
+  <article class="paper" id="a2612-49138">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2612.49138" target="_blank" rel="noopener">arXiv:2612.49138</a>
+      
+      <a class="permalink" href="#a2612-49138" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">UNICA: Bootstrapping Feynman Integrals from Differential Equations</h3>
+    <p class="byline">Johannes M. Henn</p>
+    <div class="paper-body"><p>UNICA fixes all differential-equation boundary constants except normalization for 245 new nonplanar three-loop diboson integrals, using one line and no canonical basis. The key condition is that, for ε &lt; 0 on the physical sheet, no term y^{b+aε} with a &gt; 0 appears at finite real singular points. Terms with a = 0 carry no logarithms or fractional powers. Because a rational basis change shifts only b, the condition holds in any basis.</p>
+<p>The algorithm works numerically at fixed ε₀:
+1. Transport the solution to each singular point.
+2. Compute the local monodromy and read (a, b) from its eigenvalues e^{2πi(b+aε₀)}.
+3. Project out the forbidden sectors with a Kato contour projector.
+4. Count the remaining constants from the rank of the stacked conditions, via SVD.</p>
+<p>For the diboson family, 10 of 37 real singular points supply 442 conditions. These leave one constant, fixed by a product of three one-loop bubbles; analyticity alone leaves 33. Other results:
+- The 371-integral three-loop H+jet family reduces to five constants and matches the published values.
+- A new two-mass two-loop nonplanar family (95 integrals) reproduces feyntrop&rsquo;s top-sector value to within 7×10⁻⁴.</p>
+<p>Against AMFlow, total time is 1.1–26× faster across the seven benchmarks, but only 1.2× for the hexagon, which has 201 singular points on one line. Limitations:
+- <strong>Single ε point.</strong> Timings are at one ε value; Laurent coefficients require fitting over several ε₀.
+- <strong>Base-point requirement.</strong> The base point must be Euclidean or suitably complex; real physical-region base points are deferred.
+- <strong>Incomplete cross-check.</strong> Of the 245 diboson integrals, AMFlow returned 222, and feyntrop checked 18 of the other 23.</p></div>
+  </article>
+  
+  <article class="paper" id="a2609-34069">
+    <p class="paper-id">
+      <a href="https://arxiv.org/abs/2609.34069" target="_blank" rel="noopener">arXiv:2609.34069</a>
+      
+      <a class="permalink" href="#a2609-34069" aria-label="Permalink to this paper">§</a>
+    </p>
+    <h3 class="paper-title">Towards Certificate-Driven Software Porting: A Self-Improving Agentic Harness for Scientific Program Optimization</h3>
+    <p class="byline">Piyush Jha et al.</p>
+    <div class="paper-body"><p>Turning failed candidates into enforced restrictions raises the fraction of LLM-generated CUDA proposals that pass correctness checks from 55% to 90%. The method (CDES) stores each failure as a &ldquo;certificate&rdquo;: assumptions, counterexample, checker evidence and a justified restriction. Control logic then rejects conflicting edits and confines repairs to the diagnosed scope, rather than relying on prompt feedback. Acceptance requires a mandatory harness:
+- Lean proofs of selected contracts, such as GPU work assignment;
+- per-field differential tolerances against the CPU reference (e.g. 2×10⁻¹⁰ of parent mass for Fermi);
+- exact matching of random-number state;
+- physics checks and Compute Sanitizer.</p>
+<p>Results on Geant4 functions:
+- <strong>Speedups.</strong> 13.78× (Compton) and 23.54× (Fermi breakup) over CPU, including conversion and transfers.
+- <strong>Against Celeritas.</strong> Compton GPU throughput is 14.9% above Celeritas, and a hybrid with Celeritas components reaches 16.1%. Execution time including transfers improves only about 3%.
+- <strong>Against other search methods.</strong> On Fermi, CDES reaches 2.29× versus 1.38× without certificates and 2.15× for GEPA.</p>
+<p>The physics-relevant result is what the checks caught. In Rayleigh scattering, one edit changed random-draw counts in 331,839 of 331,846 events. It still passed every physics and memory check and was caught only by RNG-state replay. Other caught errors were √e replaced by e and a hand-typed muon/electron mass ratio. The LPM 3.17× gain came simply from declaring a lookup table <code>static</code>.</p>
+<p>Caveats:
+- Gains are function-level, not full-simulation.
+- Each method was run once, with no seed variation.
+- Lean verifies selected contracts, not program equivalence.
+- The best withheld-input throughput gain barely differs with and without certificates (66.5% vs 68.6%).
+- Celeritas code may have been in the LLM&rsquo;s pretraining data.</p></div>
+  </article>
+  
+</section>
 
 <section class="issue topic-day">
   <h2 class="issue-date">
@@ -7817,7 +7892,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="../hep-ex/index.html">Experimental HEP</a> · <a href="../physics-ins-det/index.html">physics.ins-det</a> · <a href="../cs-cv/index.html">cs.CV</a> · <a href="../cs-ai/index.html">cs.AI</a> · <a href="../cs-lg/index.html">cs.LG</a> · <a href="../methods/index.html">Data & computational methods</a> · <a href="../physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-30 07:41 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-31 07:24 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="../watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

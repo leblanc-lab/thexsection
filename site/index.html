@@ -34,84 +34,96 @@
 
 <article class="issue">
   <p class="kicker">Latest issue</p>
-  <h1 class="issue-date">Wednesday, December 30, 2026</h1>
+  <h1 class="issue-date">Thursday, December 31, 2026</h1>
   <div class="meta">
-    <span class="count">59 papers read</span>
-    <span class="chip">Top threshold in generators</span><span class="chip">NLO top uncertainties</span><span class="chip">Bootstrap and resonance poles</span><span class="chip">ML checked against real data</span>
+    <span class="count">80 papers read</span>
+    <span class="chip">Λ(1405) pole assignment</span><span class="chip">Integral boundary constants</span><span class="chip">Tree-level LFU tools</span><span class="chip">Agents under formal checks</span>
   </div>
-  <h2 id="toponium-gets-a-proper-generator">Toponium gets a proper generator</h2>
-<p>Buonocore et al. <a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a> compute the momentum-dependent Coulomb Green&rsquo;s function, at LO and NLO, for off-shell top quarks. They implement it in two POWHEG generators: an improved hvq, and bb̄4l with the full decay chain and non-resonant pieces. Threshold terms already present at NLO are subtracted to avoid double counting. This is the event-generation layer under the <span class="arithmatex">\(t\bar t\)</span> threshold excess, the one CMS confirmed in a second channel and November recast as an interference fit. The abstract promises an impact study for current measurements but gives no numbers; the code is public. Most of the rest of the day is top-quark Monte Carlo plumbing, plus bootstrap and pole papers that call for the same scrutiny last week gave the bootstrap.</p>
+  <h2 id="the-1405-needs-a-third-quark-mass-line">The Λ(1405) needs a third quark-mass line</h2>
+<p>Yesterday Ji et al. showed that two chiral paths to the same SU(3) limit swap the singlet/octet labels of the two Λ(1405) poles. Today Angela Kim et al. <a href="https://arxiv.org/abs/2612.47609">arXiv:2612.47609</a> show that current lattice data cannot tell those cases apart. Their two interactions give identical amplitudes on the symmetric line and on the physical–D200 line, yet send the broader physical pole to a singlet in one case and an octet in the other. Both fit the 14 D200 levels with χ² = 16.11, though with a resonance about three times wider than BaSc found. Their proposed fix is to add an ensemble at (m_π, m_K) = (270, 515) MeV with L = 6 fm, where the two predictions differ by 2.6–2.7 MeV.</p>
+<p>Most of the rest of the day is integral technology, a small tree-level LFU cluster, and an agent that ports Geant4 to CUDA with Lean checking its output.</p>
 <h2 id="themes">Themes</h2>
-<h3 id="top-monte-carlo-error-bars-included">Top Monte Carlo, error bars included</h3>
-<ul>
-<li><strong><span class="arithmatex">\(t\bar tW\)</span> uncertainties.</strong> Frederix <a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a> compares additive and multiplicative combinations of NLO production and decay corrections in trilepton <span class="arithmatex">\(t\bar tW\)</span>. They agree for decay-inclusive observables, but the b-jet categories shift by −4%, +8% and +17%. He concludes that conventional NLO-plus-decay uncertainties are too small: the two-b-jet band grows from ±8% to ±11–12% once scales are varied independently. That extends November&rsquo;s uncertainty audit to top MC.</li>
-<li><strong>Negative weights.</strong> Frixione et al. <a href="https://arxiv.org/abs/2612.46139">arXiv:2612.46139</a> push them below 1% for every 2→2 and 2→3 process studied, and to 0.5% for FxFx <span class="arithmatex">\(t\bar t\)</span>+{0,1} jets.</li>
-<li><strong>Charged Higgs.</strong> Crivellin et al. <a href="https://arxiv.org/abs/2612.45417">arXiv:2612.45417</a> give NLO QCD for <span class="arithmatex">\(H^\pm\to Wb\bar b\)</span> below threshold: +25% near threshold, with scale uncertainty dropping from ~20% to a few percent.</li>
-</ul>
-<h3 id="bootstrap-and-poles-with-last-weeks-caution">Bootstrap and poles, with last week&rsquo;s caution</h3>
-<p>Correia et al. <a href="https://arxiv.org/abs/2612.45479">arXiv:2612.45479</a> turn Froissart–Martin into a finite-energy bound and find that TeV-scale pp scattering is far from the asymptotic regime. The bound is rigorous. The extremal amplitude&rsquo;s diffractive minima and spin towers deserve the scrutiny Colangelo applied when he traced last week&rsquo;s bootstrap tetraquark to the optimizer. Ji et al. <a href="https://arxiv.org/abs/2612.47073">arXiv:2612.47073</a> find exceptional points in the quark-mass plane for the Λ(1405). Two paths to the same SU(3) limit swap the singlet/octet assignment of its two poles, so chiral extrapolation of resonance poles is path-dependent. Lyu et al. <a href="https://arxiv.org/abs/2612.46026">arXiv:2612.46026</a> find a quasivirtual pole pair near the <span class="arithmatex">\(J/\psi J/\psi\)</span> threshold with HAL QCD at the physical pion mass.</p>
-<h3 id="ml-judged-on-real-data">ML judged on real data</h3>
-<p>Feng et al.&rsquo;s MLCollider <a href="https://arxiv.org/abs/2612.46391">arXiv:2612.46391</a> has an agent run the full analysis and hand back an executable notebook. Three agent/LLM combinations reproduce a human BDT&rsquo;s cuts, which fits last week&rsquo;s &ldquo;LLM proposes, code computes&rdquo; pattern. Cleeve et al. <a href="https://arxiv.org/abs/2612.45466">arXiv:2612.45466</a> learn space-charge maps to 0.2–0.4 mm in simulation but cannot reproduce MicroBooNE&rsquo;s map from real data, and say so.</p>
+<h3 id="boundary-constants-without-canonical-bases">Boundary constants without canonical bases</h3>
+<p>Johannes Henn&rsquo;s UNICA <a href="https://arxiv.org/abs/2612.49138">arXiv:2612.49138</a> fixes differential-equation boundary constants from the exponents allowed at singular points, with no canonical basis needed. For 245 new nonplanar three-loop diboson integrals, one line fixes everything except the normalization, and in most tests UNICA runs faster than AMFlow. Tang et al. <a href="https://arxiv.org/abs/2612.48359">arXiv:2612.48359</a> avoid the generic-ε basis from a different direction: they write canonical equations only for the Laurent coefficients an amplitude actually needs.</p>
+<p>Both extend last week&rsquo;s push past the master-integral bottleneck, which included the six-point completion and Xu&rsquo;s master-free subtraction. Chen et al. <a href="https://arxiv.org/abs/2612.48692">arXiv:2612.48692</a> give a three-loop γγ*→π hard function, cross-checked across three γ₅ treatments. Feng et al. reported an N³LO form factor on 12-24, so comparing the two is the obvious next step.</p>
+<h3 id="tree-level-lfu-tools-not-data">Tree-level LFU: tools, not data</h3>
+<p>R(D<em>) is the flavor tension that outlived the year&rsquo;s consolidation. Today brings machinery for it rather than new measurements:
+- **B_s→D_s^(</em>)τν fit.** Huang et al. <a href="https://arxiv.org/abs/2612.48088">arXiv:2612.48088</a> find that V₁, V₂ and S₂ survive at 95% CL, the tensor operator is excluded, and leptoquark models fit acceptably.
+- <strong>B→D₁ angular analysis.</strong> Das et al. <a href="https://arxiv.org/abs/2612.48819">arXiv:2612.48819</a> give the five-body B→D₁(→D*π)ℓν distribution, with 11 CP-odd null tests and R(D₁) ≈ 0.10–0.11.
+- <strong>Review.</strong> Hicheur <a href="https://arxiv.org/abs/2612.47298">arXiv:2612.47298</a> surveys LHCb&rsquo;s tree-level LFU program and its prospects.</p>
+<h3 id="agents-with-formal-checks">Agents with formal checks</h3>
+<p>Jha et al. <a href="https://arxiv.org/abs/2609.34069">arXiv:2609.34069</a> run an evolutionary LLM search that records failed candidates as &ldquo;certificates&rdquo; and enforces them as restrictions on later attempts. Output is checked by Lean proofs, numerical comparisons and physics tests.
+- Certificates raise the correctness pass rate from 55% to 90%.
+- One Geant4 kernel beats the expert Celeritas implementation by 14.9%.
+- The checks caught extra random-number draws in generated code.</p>
+<p>That puts this work clearly on the verifiable side of the line November drew for agent results.</p>
+<p>On the ML side, Neeraj et al.&rsquo;s HEP-JEPA2 <a href="https://arxiv.org/abs/2612.48890">arXiv:2612.48890</a> raises the JetClass frozen linear probe from 66.3% to 80.2% using self-supervised pretraining.</p>
 <h2 id="worth-a-look">Worth a look</h2>
 <ul>
-<li><strong><a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a></strong> (Buonocore et al.): Public generators for off-shell threshold <span class="arithmatex">\(t\bar t\)</span>. The tool the excess&rsquo;s next refit should use.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a></strong> (Frederix): A concrete argument, with a proposed fix, that b-jet-dependent NLO top uncertainties are underestimated.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.45428">arXiv:2612.45428</a></strong> (Xu): Local subtraction in Schwinger-parameter space with no master integrals. A two-loop triple-Higgs contribution with exact masses took 57 minutes on a laptop, an alternative route after last week&rsquo;s master-integral completions.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.45479">arXiv:2612.45479</a></strong> (Correia et al.): Gives the Froissart bound a quantitative statement at collider energies.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.46868">arXiv:2612.46868</a></strong> (Jumawan et al.): In ATLAS Open Data, the &ldquo;Generate&rdquo; background method produces a false discovery despite closing in the control region. Real data also need S/√B ≈ 2.5 for 5σ, against 0.84 in simulation.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.47609">arXiv:2612.47609</a></strong> (Kim et al.): Names the specific lattice ensemble that would settle the Λ(1405) singlet question. Read it alongside yesterday&rsquo;s Ji et al.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.49138">arXiv:2612.49138</a></strong> (Henn): Boundary constants are the remaining bottleneck once equations exist, and this removes the need for a canonical basis to get them.</li>
+<li><strong><a href="https://arxiv.org/abs/2609.34069">arXiv:2609.34069</a></strong> (Jha et al.): Formal verification catches physics-relevant bugs in generated simulation code, and the result still beats an expert GPU port.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48187">arXiv:2612.48187</a></strong> (Gamboa et al.): Anapole recoil spectra passed through NEST reconstruction. A dip near 92 keV holds across 899 mass points and two halo models. The model predicts about 16 events at 15–200 keV for each one at 200–270 keV, which is the low-recoil test November&rsquo;s anapole fit left open for LZ.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48692">arXiv:2612.48692</a></strong> (Chen et al.): The three-loop π transition form factor hard function, expressible in harmonic polylogarithms alone. Check it against the 12-24 result.</li>
 </ul>
 <h2 id="also-noted">Also noted</h2>
 <ul>
-<li><strong><a href="https://arxiv.org/abs/2612.45733">arXiv:2612.45733</a></strong> <em>Can Self-Interacting Dark Matter Spikes Solve the Final Parsec Problem?</em> — Donghui Jeong et al. (astro-ph.CO). No: the spike resupplies under 1% of the binary mass needed per hardening time.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.45448">arXiv:2612.45448</a></strong> <em>Superradiant dark photon clouds around slowly spinning primordial black holes</em> — Nuno P. Branco et al. (astro-ph.CO). Vector clouds again survive self-gravity, in line with the 12-18 and 12-23 results.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.47116">arXiv:2612.47116</a></strong> <em>Revisiting the LHC limits on doubly charged scalar masses…</em> — Kirtiman Ghosh et al. (hep-ph). With neutrino-fixed branching ratios, the 1010 GeV bound softens to 800–920 GeV in τ-rich regions.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.46379">arXiv:2612.46379</a></strong> <em>Neutrino Scattering as a Probe of Atomic Electron Distributions</em> — Shicheng Wang et al. (hep-ph). Extracts a Ge screening length from CEνNS spectra.</li>
-<li><strong><a href="https://arxiv.org/abs/2612.45415">arXiv:2612.45415</a></strong> <em>Quantum gravity despite ghosts?</em> — Alessandro Strumia (hep-th). Every ghost prescription fails at degeneracy except a fakeon/Lee–Wick hybrid, which the author did not expect to survive.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48230">arXiv:2612.48230</a></strong> <em>Probing C-odd, P-even interference in η→π⁺π⁻γ</em> — Chao-Qiang Geng et al. (hep-ph). A reanalysis of WASA data gives A_LR = (−2.66 ± 1.04)%. BESIII&rsquo;s projected sensitivity is 2.2×10⁻³.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48507">arXiv:2612.48507</a></strong> <em>Precise determination of α_s(M_Z) from hadronic τ decays…</em> — Xing-Gang Wu et al. (hep-ph). Gets α_s(M_Z) = 0.1176 ± 0.0010 using the principle of maximum conformality, at world-average precision.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.47943">arXiv:2612.47943</a></strong> <em>Weakly Magical Unitarity Triangles</em> — Cem Murat Ayber et al. (hep-ph). The quantum-magic minimum puts the PMNS phase near maximal CP violation. That matches the inverted-ordering best fit better than the normal ordering the global fits now favour.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.47939">arXiv:2612.47939</a></strong> <em>Jet quenching in oxygen-oxygen collisions…</em> — Neelkamal Mallick et al. (hep-ph). The Pb–Pb-calibrated JETSCAPE model predicts less suppression than CMS measures in O–O at 8–30 GeV.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.49081">arXiv:2612.49081</a></strong>, <strong><a href="https://arxiv.org/abs/2612.49101">arXiv:2612.49101</a></strong> <em>Heavy Axions from Enlarged Color…</em> / <em>More Natural Heavy Axion…</em> — Giacomo Cacciapaglia et al. (hep-ph). Two same-day papers, each claiming eight orders of magnitude less Higgs tuning. The second adds an axion.</li>
+<li><strong><a href="https://arxiv.org/abs/2612.48426">arXiv:2612.48426</a></strong> <em>Accretion modified quenched superradiance of black holes</em> — Indra Kumar Banerjee (gr-qc). Accretion can reactivate quenched superradiance, which bears on the black-hole spin-bound revisions under way since November.</li>
 </ul>
 <h2 id="deep-dives">Deep dives</h2>
-<h3 id="arxiv261246392-top-antitop-production-and-decay-at-threshold-with-off-shell-top-quarks-at-the-lhc-luca-buonocore-et-al"><a href="https://arxiv.org/abs/2612.46392">arXiv:2612.46392</a> — Top-Antitop Production and Decay at Threshold with Off-Shell Top Quarks at the LHC (Luca Buonocore et al.)</h3>
-<p>The fiducial suppression of the threshold peak seen in earlier off-shell treatments is largely an artefact of using the inclusive Green&rsquo;s function. Buonocore and Nason replace the Fadin–Khoze factor Im⟨0|R(E+iΓ)|0⟩ with the exclusive |⟨0|R(E+iΓ)|p<em>⟩|², which keeps the dependence on the top momentum p</em> once the tops are off shell. Using a Sturmian expansion they derive a closed, convergent LO form. They also derive the O(αs) correction from the one-loop potential, including an analytic-continuation formula they believe is new. The O(αs) terms are subtracted against the NLO generator. Hard corrections enter through multiplicative matching, with singlet/octet weights 2/7 and 5/7 in gg.</p>
-<p>With a ±15 GeV window on both top virtualities, the inclusive option suppresses the peak. The exclusive option restores it, because the phase-space suppression shifts about 5 GeV lower in M_tt̄. Other findings:
-- Bound-state–continuum interference is negligible.
-- The NLO potential correction strongly reduces the scale dependence.
-- Expanding to O(αs³) captures nearly all of the effect for wide bins, so full resummation is not needed there.</p>
+<h3 id="arxiv261247609-lattice-spectra-on-two-quark-mass-lines-do-not-fix-the-flavor-assignments-of-the-1405-poles-angela-kim-et-al"><a href="https://arxiv.org/abs/2612.47609">arXiv:2612.47609</a> — Lattice spectra on two quark-mass lines do not fix the flavor assignments of the Λ(1405) poles (Angela Kim et al.)</h3>
+<p>The singlet/octet fate of the broad Λ(1405) pole is not fixed by data on the SU(3)-symmetric line plus the physical–D200 line. Kim and Kim shift the derivative couplings by ±<strong>v</strong>𝒫₈, with 𝒫₈ = (2/3)δ²F(τ,δ), a singlet polynomial that vanishes on both lines and is unique through cubic order. The two kernels therefore agree entry by entry on those lines, so box energies, poles and residues are identical there. Near the target (190, 485) MeV the shift is 0.158% of ‖<strong>d</strong>₀‖. It still moves the double pole by about 2.4 MeV across a fixed mass path. A closed loop then gives winding ν = 1 for one sign and 0 for the other. On an open path (h = 5.35 MeV), the broad pole ends as the singlet for one sign and as an octet for the other. A second target at (205, 502) MeV shows the same ambiguity. Both signs fit 14 correlated D200 levels with χ² = 16.11. Their predictions do separate at (m_π, m_K) = (270, 515) MeV, L = 6 fm, where the ground levels differ by 2.59–2.67 MeV. A shift error below 0.86 MeV would give a 3σ separation.</p>
+<p>Caveats the authors flag:
+- <strong>Width tension.</strong> The fits sit on a broad-resonance branch: (1481.7 − 37.0i) MeV versus BaSc&rsquo;s 1455 − 11.5i, i.e. 3.2× the width. Forcing the BaSc pole raises χ²₁₄ to 53.65.
+- <strong>Unexplained levels.</strong> Three G(2) levels near 1539 MeV give χ²₂₃ = 451.
+- <strong>Path sensitivity.</strong> Adding ππΛ interactions moves the separating path from h = 5.35 to 9.00 MeV.
+- <strong>Gap may shrink in a refit.</strong> In a contact refit with opposite assignments, energies differed by only about 0.15–0.66 MeV. A full refit could therefore erase much of the predicted gap.</p>
+<h3 id="arxiv261249138-unica-bootstrapping-feynman-integrals-from-differential-equations-johannes-m-henn"><a href="https://arxiv.org/abs/2612.49138">arXiv:2612.49138</a> — UNICA: Bootstrapping Feynman Integrals from Differential Equations (Johannes M. Henn)</h3>
+<p>UNICA fixes all differential-equation boundary constants except normalization for 245 new nonplanar three-loop diboson integrals, using one line and no canonical basis. The key condition is that, for ε &lt; 0 on the physical sheet, no term y^{b+aε} with a &gt; 0 appears at finite real singular points. Terms with a = 0 carry no logarithms or fractional powers. Because a rational basis change shifts only b, the condition holds in any basis.</p>
+<p>The algorithm works numerically at fixed ε₀:
+1. Transport the solution to each singular point.
+2. Compute the local monodromy and read (a, b) from its eigenvalues e^{2πi(b+aε₀)}.
+3. Project out the forbidden sectors with a Kato contour projector.
+4. Count the remaining constants from the rank of the stacked conditions, via SVD.</p>
+<p>For the diboson family, 10 of 37 real singular points supply 442 conditions. These leave one constant, fixed by a product of three one-loop bubbles; analyticity alone leaves 33. Other results:
+- The 371-integral three-loop H+jet family reduces to five constants and matches the published values.
+- A new two-mass two-loop nonplanar family (95 integrals) reproduces feyntrop&rsquo;s top-sector value to within 7×10⁻⁴.</p>
+<p>Against AMFlow, total time is 1.1–26× faster across the seven benchmarks, but only 1.2× for the hexagon, which has 201 singular points on one line. Limitations:
+- <strong>Single ε point.</strong> Timings are at one ε value; Laurent coefficients require fitting over several ε₀.
+- <strong>Base-point requirement.</strong> The base point must be Euclidean or suitably complex; real physical-region base points are deferred.
+- <strong>Incomplete cross-check.</strong> Of the 245 diboson integrals, AMFlow returned 222, and feyntrop checked 18 of the other 23.</p>
+<h3 id="arxiv260934069-towards-certificate-driven-software-porting-a-self-improving-agentic-harness-for-scientific-program-optimization-piyush-jha-et-al"><a href="https://arxiv.org/abs/2609.34069">arXiv:2609.34069</a> — Towards Certificate-Driven Software Porting: A Self-Improving Agentic Harness for Scientific Program Optimization (Piyush Jha et al.)</h3>
+<p>Turning failed candidates into enforced restrictions raises the fraction of LLM-generated CUDA proposals that pass correctness checks from 55% to 90%. The method (CDES) stores each failure as a &ldquo;certificate&rdquo;: assumptions, counterexample, checker evidence and a justified restriction. Control logic then rejects conflicting edits and confines repairs to the diagnosed scope, rather than relying on prompt feedback. Acceptance requires a mandatory harness:
+- Lean proofs of selected contracts, such as GPU work assignment;
+- per-field differential tolerances against the CPU reference (e.g. 2×10⁻¹⁰ of parent mass for Fermi);
+- exact matching of random-number state;
+- physics checks and Compute Sanitizer.</p>
+<p>Results on Geant4 functions:
+- <strong>Speedups.</strong> 13.78× (Compton) and 23.54× (Fermi breakup) over CPU, including conversion and transfers.
+- <strong>Against Celeritas.</strong> Compton GPU throughput is 14.9% above Celeritas, and a hybrid with Celeritas components reaches 16.1%. Execution time including transfers improves only about 3%.
+- <strong>Against other search methods.</strong> On Fermi, CDES reaches 2.29× versus 1.38× without certificates and 2.15× for GEPA.</p>
+<p>The physics-relevant result is what the checks caught. In Rayleigh scattering, one edit changed random-draw counts in 331,839 of 331,846 events. It still passed every physics and memory check and was caught only by RNG-state replay. Other caught errors were √e replaced by e and a hand-typed muon/electron mass ratio. The LPM 3.17× gain came simply from declaring a lookup table <code>static</code>.</p>
 <p>Caveats:
-- Everything is at Les Houches level, with no parton shower.
-- P-wave terms are neglected.
-- bb4l keeps only the Born colour average.
-- In bb4l, b-quark FSR escaping R=0.5 jets smears the peak. The authors adopt R=1.5, which lowers the NLO rate through ISR contamination.
-- The extracted text ends before the ATLAS-bin cross sections (M_tt̄&lt;350 GeV, p*&lt;50 GeV), so the headline numbers cannot be quoted here.</p>
-<p>The authors call &ldquo;toponium observation&rdquo; somewhat misleading, since fixed order at N³LO already contains the bound states. The code is public (<code>ithreshold 44</code>).</p>
-<h3 id="arxiv261245465-multiplicative-combination-of-nlo-production-and-decay-corrections-in-ttw-production-rikkert-frederix"><a href="https://arxiv.org/abs/2612.45465">arXiv:2612.45465</a> — Multiplicative combination of NLO production and decay corrections in tt̄W production (Rikkert Frederix)</h3>
-<p><em>Abstract only.</em> The paper compares additive and multiplicative combination of NLO production and decay corrections for trilepton tt̄W⁺ at 13 TeV, in the narrow-width approximation with full spin correlations.</p>
-<ul>
-<li><strong>Inclusive in decay products:</strong> the two combinations agree exactly.</li>
-<li><strong>b-jet categories:</strong> the multiplicative rate is −4% with two b jets, and +8% and +17% with one and zero. The cause is that decay corrections, which migrate events to fewer b jets, also act on events with production radiation.</li>
-<li><strong>Width artefact:</strong> a fixed top width induces a spurious decay-scale dependence opposite to the production-scale one. Under a common variation of all scales the two partly cancel, leaving ±8% on the two-b rate. That is smaller than the ±10–11% of the production cross section alone.</li>
-<li><strong>Proposed fix:</strong> let widths follow the decay scales and vary production and decay scales independently, which gives ±11–12%. The author also proposes the additive/multiplicative difference as an extra uncertainty for b-jet-dependent observables.</li>
-</ul>
-<p>Scope is W⁺ only, NWA, fixed-order NLO.</p>
-<h3 id="arxiv261245428-local-cancellations-in-multiloop-amplitudes-from-schwinger-parameter-geometry-yingxuan-xu"><a href="https://arxiv.org/abs/2612.45428">arXiv:2612.45428</a> — Local Cancellations in Multiloop Amplitudes from Schwinger-Parameter Geometry (Yingxuan Xu)</h3>
-<p>Gauge cancellations, UV renormalization and IR subtraction can all be carried out pointwise on boundaries of a common Schwinger-parameter space, leaving finite 4D integrals with no tensor reduction and no master integrals.</p>
-<ul>
-<li><strong>UV:</strong> subdivergences are subtracted at ρ→0 on the contracted-graph simplex, and the ε×1/ε remainders are fixed analytically.</li>
-<li><strong>IR:</strong> soft and collinear limits are removed by lifting lower-point integrals onto the same simplex.</li>
-</ul>
-<p>Benchmarks:
-- IR-subtracted massless box: 4.9×10⁻⁸ relative agreement.
-- Two-loop subtracted triangle: 4.4×10⁻¹² (Euclidean) and 2.4×10⁻⁸ (physical).
-- Two-loop gg→H across the 4m_t² threshold: 5×10⁻⁶ at s=9m_t².</p>
-<p>The application is the full T_F C_F two-loop gg→HHH amplitude with exact m_t and m_H: 588 diagrams at √s=3m_t≈519 GeV, in 57 minutes on eight threads. Of that, 51 minutes go to the g_t³ structure. The g_t³ and g_t²λ₃ pieces are new. M₂⁺⁺/M₁⁺⁺ ≈ 1.8+17.4i, against −3 in the heavy-top limit. The code reproduces that limit as m_t grows, with the residual falling by about 4.03 per doubling of m_t.</p>
-<p>Caveats:
-- The T_F C_F piece is IR-finite, so the IR subtraction is shown only on scalar benchmarks.
-- Results are for a single phase-space point.
-- Ward-identity violations reach about 5×10⁻⁴ for g_t³.
-- Overlapping UV divergences and general non-Abelian IR subtraction are left for future work.</p>
+- Gains are function-level, not full-simulation.
+- Each method was run once, with no seed variation.
+- Lean verifies selected contracts, not program equivalence.
+- The best withheld-input throughput gain barely differs with and without certificates (66.5% vs 68.6%).
+- Celeritas code may have been in the LLM&rsquo;s pretraining data.</p>
 </article>
 
 <section class="recent">
   <h2 class="section-label">Previous issues</h2>
   <ul class="issue-list">
+  
+    <li>
+      <a href="digest/2026-12-30.html"><span class="date">Wednesday, December 30, 2026</span></a>
+      <span class="themes"><span class="chip">Top threshold in generators</span><span class="chip">NLO top uncertainties</span><span class="chip">Bootstrap and resonance poles</span><span class="chip">ML checked against real data</span></span>
+    </li>
   
     <li>
       <a href="digest/2026-12-25.html"><span class="date">Friday, December 25, 2026</span></a>
@@ -143,11 +155,6 @@
       <span class="themes"><span class="chip">helium QED anomaly resolved</span><span class="chip">mass-ordering fragility</span><span class="chip">Migdal and LZ cross-checks</span><span class="chip">charm loop vs Z′ in C₉</span><span class="chip">phase-transition dynamics</span></span>
     </li>
   
-    <li>
-      <a href="digest/2026-12-17.html"><span class="date">Thursday, December 17, 2026</span></a>
-      <span class="themes"><span class="chip">Cold quark matter at N3LO</span><span class="chip">Testable handles on open anomalies</span><span class="chip">Precision QED bookkeeping</span><span class="chip">Calibrated ML surrogates</span></span>
-    </li>
-  
   </ul>
 </section>
 
@@ -157,7 +164,7 @@
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-30 07:41 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-31 07:24 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

@@ -7,7 +7,66 @@
   <description>The standout papers, read in full</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Lattice spectra on two quark-mass lines do not fix the flavor assignments of the Λ(1405) poles</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-47609</link>
+    <guid isPermaLink="false">arxiv:2612.47609</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Angela Kim et al.</dc:creator>
+    <description><![CDATA[<p>The singlet/octet fate of the broad Λ(1405) pole is not fixed by data on the SU(3)-symmetric line plus the physical–D200 line. Kim and Kim shift the derivative couplings by ±<strong>v</strong>𝒫₈, with 𝒫₈ = (2/3)δ²F(τ,δ), a singlet polynomial that vanishes on both lines and is unique through cubic order. The two kernels therefore agree entry by entry on those lines, so box energies, poles and residues are identical there. Near the target (190, 485) MeV the shift is 0.158% of ‖<strong>d</strong>₀‖. It still moves the double pole by about 2.4 MeV across a fixed mass path. A closed loop then gives winding ν = 1 for one sign and 0 for the other. On an open path (h = 5.35 MeV), the broad pole ends as the singlet for one sign and as an octet for the other. A second target at (205, 502) MeV shows the same ambiguity. Both signs fit 14 correlated D200 levels with χ² = 16.11. Their predictions do separate at (m_π, m_K) = (270, 515) MeV, L = 6 fm, where the ground levels differ by 2.59–2.67 MeV. A shift error below 0.86 MeV would give a 3σ separation.</p>
+<p>Caveats the authors flag:
+- <strong>Width tension.</strong> The fits sit on a broad-resonance branch: (1481.7 − 37.0i) MeV versus BaSc&rsquo;s 1455 − 11.5i, i.e. 3.2× the width. Forcing the BaSc pole raises χ²₁₄ to 53.65.
+- <strong>Unexplained levels.</strong> Three G(2) levels near 1539 MeV give χ²₂₃ = 451.
+- <strong>Path sensitivity.</strong> Adding ππΛ interactions moves the separating path from h = 5.35 to 9.00 MeV.
+- <strong>Gap may shrink in a refit.</strong> In a contact refit with opposite assignments, energies differed by only about 0.15–0.66 MeV. A full refit could therefore erase much of the predicted gap.</p>]]></description>
+  </item>
+
+  <item>
+    <title>UNICA: Bootstrapping Feynman Integrals from Differential Equations</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2612-49138</link>
+    <guid isPermaLink="false">arxiv:2612.49138</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Johannes M. Henn</dc:creator>
+    <description><![CDATA[<p>UNICA fixes all differential-equation boundary constants except normalization for 245 new nonplanar three-loop diboson integrals, using one line and no canonical basis. The key condition is that, for ε &lt; 0 on the physical sheet, no term y^{b+aε} with a &gt; 0 appears at finite real singular points. Terms with a = 0 carry no logarithms or fractional powers. Because a rational basis change shifts only b, the condition holds in any basis.</p>
+<p>The algorithm works numerically at fixed ε₀:
+1. Transport the solution to each singular point.
+2. Compute the local monodromy and read (a, b) from its eigenvalues e^{2πi(b+aε₀)}.
+3. Project out the forbidden sectors with a Kato contour projector.
+4. Count the remaining constants from the rank of the stacked conditions, via SVD.</p>
+<p>For the diboson family, 10 of 37 real singular points supply 442 conditions. These leave one constant, fixed by a product of three one-loop bubbles; analyticity alone leaves 33. Other results:
+- The 371-integral three-loop H+jet family reduces to five constants and matches the published values.
+- A new two-mass two-loop nonplanar family (95 integrals) reproduces feyntrop&rsquo;s top-sector value to within 7×10⁻⁴.</p>
+<p>Against AMFlow, total time is 1.1–26× faster across the seven benchmarks, but only 1.2× for the hexagon, which has 201 singular points on one line. Limitations:
+- <strong>Single ε point.</strong> Timings are at one ε value; Laurent coefficients require fitting over several ε₀.
+- <strong>Base-point requirement.</strong> The base point must be Euclidean or suitably complex; real physical-region base points are deferred.
+- <strong>Incomplete cross-check.</strong> Of the 245 diboson integrals, AMFlow returned 222, and feyntrop checked 18 of the other 23.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Towards Certificate-Driven Software Porting: A Self-Improving Agentic Harness for Scientific Program Optimization</title>
+    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-34069</link>
+    <guid isPermaLink="false">arxiv:2609.34069</guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Piyush Jha et al.</dc:creator>
+    <description><![CDATA[<p>Turning failed candidates into enforced restrictions raises the fraction of LLM-generated CUDA proposals that pass correctness checks from 55% to 90%. The method (CDES) stores each failure as a &ldquo;certificate&rdquo;: assumptions, counterexample, checker evidence and a justified restriction. Control logic then rejects conflicting edits and confines repairs to the diagnosed scope, rather than relying on prompt feedback. Acceptance requires a mandatory harness:
+- Lean proofs of selected contracts, such as GPU work assignment;
+- per-field differential tolerances against the CPU reference (e.g. 2×10⁻¹⁰ of parent mass for Fermi);
+- exact matching of random-number state;
+- physics checks and Compute Sanitizer.</p>
+<p>Results on Geant4 functions:
+- <strong>Speedups.</strong> 13.78× (Compton) and 23.54× (Fermi breakup) over CPU, including conversion and transfers.
+- <strong>Against Celeritas.</strong> Compton GPU throughput is 14.9% above Celeritas, and a hybrid with Celeritas components reaches 16.1%. Execution time including transfers improves only about 3%.
+- <strong>Against other search methods.</strong> On Fermi, CDES reaches 2.29× versus 1.38× without certificates and 2.15× for GEPA.</p>
+<p>The physics-relevant result is what the checks caught. In Rayleigh scattering, one edit changed random-draw counts in 331,839 of 331,846 events. It still passed every physics and memory check and was caught only by RNG-state replay. Other caught errors were √e replaced by e and a hand-typed muon/electron mass ratio. The LPM 3.17× gain came simply from declaring a lookup table <code>static</code>.</p>
+<p>Caveats:
+- Gains are function-level, not full-simulation.
+- Each method was run once, with no seed variation.
+- Lean verifies selected contracts, not program equivalence.
+- The best withheld-input throughput gain barely differs with and without certificates (66.5% vs 68.6%).
+- Celeritas code may have been in the LLM&rsquo;s pretraining data.</p>]]></description>
+  </item>
 
   <item>
     <title>Top-Antitop Production and Decay at Threshold with Off-Shell Top Quarks at the LHC</title>
@@ -4148,38 +4207,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Debajit Bose et al.</dc:creator>
     <description><![CDATA[<p>Bose et al. take the elastic NREFT operators that LZ reported as ≥3σ fits to the 248 keV LZ230616 recoil and reverse-engineer their best-fit Wilson coefficients. Since LZ published favored regions only for ℒ_10^s (magnetic-dipole spin-spin) and the inelastic 𝒪_1^s, they build an approximate energy-dependent likelihood calibrated to reproduce LZ&rsquo;s published local significances, validating against LZ&rsquo;s own ℒ_10^s/𝒪_1^s curves (agreement to a factor of a few). They then compute solar capture rates (WimPyC) for each operator, assume equilibrium annihilation to {W⁺W⁻, bb̅, τ⁺τ⁻, νν̅}, and confront the resulting neutrino fluxes with IceCube (2016/2025 solar-direction ν_μ, 2014 atmospheric ν_e) and Super-K atmospheric data.</p>
 <p>Large weak-scale mass ranges fitting LZ230616 are excluded, with the direct νν̅ channel giving the strongest and bb̅ the weakest limits; for ℒ_6^v, ℒ_8^s, ℒ_8^v the LZ-favored regions are almost entirely ruled out. This extends the &ldquo;constraint-and-complementarity&rdquo; mode the digest flags, mirroring the inelastic-operator treatment of Nguyen et al. Two honest caveats: the ℒ_4 operators survive even the νν̅ channel, and for several operators the excluded couplings lie where the EFT cutoff falls below the ~GeV solar-core momentum transfer — i.e., the NREFT description itself is invalid. Standard-halo velocities are assumed throughout, and LMC boosts or substructure could shift both the fits and the capture bounds.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Constraints on the Higgs boson total width from on-shell signal–background interference in H→γγ</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-19948</link>
-    <guid isPermaLink="false">arxiv:2609.19948</guid>
-    <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">ATLAS Collaboration</dc:creator>
-    <description><![CDATA[<p>ATLAS extracts a direct, coupling-independent bound on Γ_H from the interference between the resonant gg→H→γγ amplitude and the continuum diphoton background, which distorts the m_γγ lineshape — an antisymmetric peak shift (~-70 MeV at the SM width) plus a ~-1.7% yield reduction, both scaling as √(μ Γ_H/Γ_H^SM). Using the full 140 fb⁻¹ Run 2 dataset in two p_T^γγ categories, with m_H externally constrained from H→ZZ^*→4ℓ and μ profiled, they set an observed (expected) 95% CL limit Γ_H&lt;307 (258) MeV, ~75× the SM value; the best fit is Γ̂<em>H=13⁺⁷⁵</em>-13 MeV and μ=1.08±0.12. Statistics-only, the limit tightens to 105 (87) MeV.</p>
-<p>Why it matters: unlike the off-shell ZZ/WW method (ATLAS combined Γ_H=3.6⁺².1_-1.6 MeV), this probe makes no assumption that on- and off-shell couplings coincide, so it remains valid under exotic or invisible decays — a genuinely orthogonal handle even at ~30× weaker sensitivity. The caveat is explicit and dominant: the measurement is systematics-limited, with the largest single contribution (49 MeV at 68% CL) from the 39% theory uncertainty on the gg-interference K-factor (K_I=1.64, NLO→NNLOsv), followed by the m_H constraint (43 MeV). Because interference scales as √(Γ_H), the K_I uncertainty dominates entirely near the limit. The authors flag that interference calculations matched to parton showers are the needed improvement, and note only two p_T^γγ bins are justified given current modelling.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Computability of GPDs near x=±ξ in Lattice QCD</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-20545</link>
-    <guid isPermaLink="false">arxiv:2609.20545</guid>
-    <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Yushan Su et al.</dc:creator>
-    <description><![CDATA[<p>Su, Ji, Liu, and Zhang argue that the LaMET large-momentum expansion for GPDs does <em>not</em> require the naive EFT condition 2|x±ξ|P^z≫Λ_QCD near the transition points x=±ξ, where one parton momentum vanishes. Their argument parallels DVCS factorization: soft contributions associated with the vanishing scale are power-suppressed, just as photon-DA physics enters DVCS only at O(Λ_QCD²/Q²⁾. The condition reduces to keeping at least one hard scale, 2(|x|+|ξ|)P^z≫Λ_QCD, dramatically enlarging the computable window that would otherwise exclude bands of width ~0.4 around x=±ξ for realistic P^z∼2–3 GeV.</p>
-<p>Reanalyzing four existing nonzero-skewness datasets (ETMC20/21/25, MSULat23) with complete one-loop matching and a carefully ordered regulator hierarchy (ϵ_2≪|ϵ_1|→0, the only convergent ordering), they recover GPDs that are continuous at x=±ξ but with discontinuous derivatives — the expected partonic threshold kink from soft-quark zero modes, seen on the lattice for the first time and consistent with polynomiality-preserving GPD models. The previously reported discontinuities are attributed to regulator artifacts in the matching. This yields the first first-principles prediction of GPDs in the distribution-amplitude-like region (|x|&lt;ξ), smoothly connecting quark and antiquark PDF-like regimes — directly relevant to DVCS extractions and the GUMP global-analysis program.</p>
-<p>Caveats: the result rests on one-loop matching applied to existing data at coarse pion masses (mostly 260 MeV) and modest momenta, and the region remains uncomputable when both x and ξ are small (near x=0) or near the endpoints x=±1.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Observation of double ss̅ production in e⁺e⁻ collision at √(s)=3.08 GeV</title>
-    <link>https://leblanc-lab.github.io/thexsection/deep-dives/2026.html#a2609-20154</link>
-    <guid isPermaLink="false">arxiv:2609.20154</guid>
-    <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">BESIII Collaboration et al.</dc:creator>
-    <description><![CDATA[<p>BESIII reports the first systematic observation of double-ss̅ production in the e⁺e⁻ continuum, tagging a prompt ϕ recoiling against a second strangeness-carrying system X(ss̅) ∈{η,η&rsquo;,K⁺K⁻,K⁺K^<em>-,K⁻K^</em>+,K⁰K̅⁰,K⁰K̅^<em>0}. From 167 pb⁻¹, they measure σ(e⁺e⁻→ϕ+anything)=506.3±6.9±19.7 pb (a first) plus the individual ϕ+X(ss̅) cross sections, with ϕK⁺K^</em>-, ϕK⁻K^<em>+, ϕK⁰K̅⁰, ϕK⁰K̅^</em>0 reported for the first time. After subtracting ISR (ϕγ_ISR) to isolate the QCD-driven part, the ratio is R_ss̅=(40.4±1.7_stat±1.5_syst)%.</p>
-<p>Why it matters: this large ratio directly echoes the double-cc̅ surprise seen by Belle and BABAR at 10.6 GeV, where R_cc̅ exceeded early NRQCD predictions and drove years of theory refinement. Extending the phenomenon to the strange sector — in the deep non-perturbative regime — supplies a clean hadronization number that challenges the frameworks tuned to R_cc̅ and opens a window on possible flavor correlations in fragmentation. The synergy of strange and charm &ldquo;flavor portals&rdquo; is the framing.</p>
-<p>Caveat, stated by the authors: the measurement omits higher-multiplicity final states (e.g. ϕK⁺K⁻π⁰), so R_ss̅ is a lower bound on total double-ss̅ rate; f_ss̅ assumptions for η/η&rsquo; and f-states carry model dependence, and several sub-channels have 6–11% systematics dominated by efficiency and background modelling.</p>]]></description>
   </item>
 
 </channel>
