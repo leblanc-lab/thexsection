@@ -39,6 +39,46 @@ their own:
 <a href="muon/index.html">Muon collider</a>, <a href="jets/index.html">Jets and jet substructure</a>, <a href="optimal-transport/index.html">Optimal transport</a>, <a href="authors/index.html">Authors to watch</a>.</p>
 
 <article class="issue watch-post">
+  <h2 class="issue-date">Friday, January 1, 2027</h2>
+  <div class="meta">
+    <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a>
+  </div>
+  <h2 id="jets-and-jet-substructure">Jets and jet substructure</h2>
+<h3 id="arxiv261249300-systematic-robustness-of-a-boosted-top-quark-tagger-on-atlas-open-data-adeel-rahmat-et-al"><a href="https://arxiv.org/abs/2612.49300">arXiv:2612.49300</a> — Systematic robustness of a boosted top-quark tagger on ATLAS open data (Adeel Rahmat et al.)</h3>
+<p><strong>Dataset finding.</strong> If you use the ATLAS top-tagging open data (Record 80030), the first result matters more than the tagger. In the four exactly pairable calorimeter systematic samples (<code>esup</code>, <code>esdown</code>, <code>cer</code>, <code>cpos</code>), all 15 stored high-level branches are float32 bit-identical to nominal, even though the constituents do change. For example, the summed constituent pT shifts by a median of +7.41% under <code>esup</code>. The authors recompute τ₁–τ₄ (WTA), √d₁₂, √d₂₃, ECF₁₋₃, C₂, D₂, L₂, L₃, Q_w and thrust major from the constituents. Two details are needed for closure: rapidity rather than pseudorapidity, and 3D thrust in the jet rest frame. Against the stored nominal branches, the median relative agreement is 2.5×10⁻⁸ to 4.8×10⁻⁷. Of the 44 outlier jets, 43 trace to constituent information missing from the export.</p>
+<p><strong>Tagger and systematics.</strong> The tagger is XGBoost on 4.5M training jets. It reaches AUC 0.9320 and background rejection 41.91±0.12 at ε_sig = 50%, versus 47.2 for the ATLAS hlDNN.</p>
+<p>The total systematic is 25.8%:
+- Modelling: 20.0% (signal Herwig vs Pythia alone 18.6%).
+- ISR/FSR: 12.0% (mostly signal FSR).
+- Calorimeter cluster: 10.1% (energy scale 9.6%).
+- Tracking: 4.5%.</p>
+<p><strong>Attribution and input diagnostics.</strong>
+- <strong>SHAP drift:</strong> Paired TreeSHAP drift under the energy-scale variations is led by ECF₃, at roughly 0.13 margin units, more than twice the next feature. Global importance rankings barely move (Spearman ρ ≥ 0.986).
+- <strong>Degree scaling:</strong> Per-jet input responses scale with each input&rsquo;s degree in the constituent momenta: ECF₃ moves +17.6%, ECF₂ +12.6%, and the dimensionless inputs move by ≲2%.
+- <strong>Dimensionless-only retraining:</strong> Training only on the 9 dimensionless inputs cuts the energy-scale term from 9.5% to 2.0% and, unexpectedly, the modelling term from 20.7% to 6.6%. The cost is background rejection, which falls from 41.8 to 18.9.
+- <strong>Shape-preserving ratios don&rsquo;t help:</strong> Adding back X/ECF₁^d (shape without scale) recovers little (background rejection 19.5). This points to absolute scale, acting as a mass/pT proxy, as the main source of both discrimination and fragility.</p>
+<p><strong>Conformal coverage.</strong> Class-conditional split-conformal coverage, calibrated once on nominal, stays within 1 percentage point of 90% across all nine detector variations. The worst case is signal under <code>esdown</code>, at 89.04%.</p>
+<p><strong>Caveats.</strong>
+- The training set is a contiguous 5M-jet subset.
+- Signal modelling is measured on SM tt̄, applied to a Z′ sample, and extrapolated above 1.5 TeV.
+- Coverage is diagnostic only, since exchangeability is broken by the systematic shift.
+- The SHAP results are for a single model and cover only the calorimeter variations; the tracking samples are not pairable.</p>
+<h3 id="arxiv261249841-jet-modification-in-a-31-dimensional-medium-using-the-jetscape-framework-y-tachibana-jetscape-collaboration-et-al"><a href="https://arxiv.org/abs/2612.49841">arXiv:2612.49841</a> — Jet modification in a (3+1)-dimensional medium using the JETSCAPE framework (Y. Tachibana (JETSCAPE Collaboration) et al.)</h3>
+<p>This is a proceedings contribution, and substructure is peripheral to it: a single figure. The main content is a baseline for r-MATTER+r-LBT on a 3D Glauber + MUSIC (3+1)D medium, with nPDFs (EPS09, EPPS21) and parton-level energy loss continued into the hadron resonance gas via a suppressed thermal distribution.</p>
+<p><strong>Setup and main results.</strong>
+- Parameters: a = 120 MeV, n = 15, interaction down to T₀ = 135 MeV, Q_sw = 2 GeV.
+- The nPDFs fix the earlier overshoot of jet R_AA above ~500 GeV. The price is α_s raised from 0.3 to 0.4, which in turn helps describe jet and hadron v₂.
+- Hadronic-phase energy loss matters mostly in peripheral collisions.
+- O+O charged-hadron R_AA is described without retuning.</p>
+<p><strong>Substructure content.</strong> For ALICE charged jets (R = 0.2, 60–80 GeV, Soft Drop z_cut = 0.2, β = 0):
+- z_g is essentially unmodified.
+- r_g is suppressed at large values.</p>
+<p>The authors again attribute the r_g narrowing mainly to selection bias: wide-splitting jets lose more energy and fall out of the pT window.</p>
+<p><strong>Caveats.</strong> Model and data are compared only qualitatively, with no χ² or numbers. The model uses 0–5% centrality against ALICE 0–10%.</p>
+<p>There is no methodological overlap with the top-tagging paper.</p>
+</article>
+
+<article class="issue watch-post">
   <h2 class="issue-date">Thursday, December 31, 2026</h2>
   <div class="meta">
     <a class="chip chip-link" href="jets/index.html">Jets and jet substructure</a><a class="chip chip-link" href="muon/index.html">Muon collider</a>
@@ -4116,7 +4156,7 @@ their own:
 <footer>
   <div class="beamline" aria-hidden="true"></div>
   <p>Abstract feeds: <a href="hep-ex/index.html">Experimental HEP</a> · <a href="physics-ins-det/index.html">physics.ins-det</a> · <a href="cs-cv/index.html">cs.CV</a> · <a href="cs-ai/index.html">cs.AI</a> · <a href="cs-lg/index.html">cs.LG</a> · <a href="methods/index.html">Data & computational methods</a> · <a href="physics-perspectives/index.html">Physics perspectives</a></p>
-  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2026-12-31 07:41 ·
+  <p>Synthesized daily from arXiv abstracts by AI: unedited, reader beware! · built 2027-01-01 07:23 ·
      an experiment in reading the field's mood, not a substitute for the papers. <a class="secret" href="watch.html" title="Standing waves" aria-label="Standing waves">◈</a></p>
 </footer>
 <script data-goatcounter="https://thexsection.goatcounter.com/count"

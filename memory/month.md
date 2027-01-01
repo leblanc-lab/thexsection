@@ -1,80 +1,84 @@
-# The Cross Section: Monthly synthesis, November 2026
+# The Cross Section: Rolling synthesis, month ending 2026-12-31
 
-November's defining habit was **auditing uncertainties the field had treated as settled**. That covered fit identifiability, how expected limits are built, the inputs to GW forecasts, superradiance cloud sizes, and default references (YR4 gave way to YR5, and LHCb published a new γ). Two live threads ran through the month. The LZ 248 keV event attracted more and more models while its key cross-check, solar capture, was increasingly skipped. The tt̄ threshold excess ended the month reframed as an interference problem. Neutrino ordering became an interaction-modeling problem. AI agents emerged late, with verifiability as the dividing line. *Coverage: weekly syntheses run through 11-26. Days 11-12 and 11-27 to 11-30 were not summarized.*
+December was a month of **audits and closures**. Several headline anomalies lost their interpretations:
+
+- MARVEL's Migdal claim was refuted twice.
+- The 20 GeV Fermi-LAT excess turned out to be bubble-shaped.
+- Helium's 9σ gap was explained by QED.
+- R(D*) softened toward the SM.
+
+The one anomaly still standing, LZ's lone event, had its energy revised out from under its models. Neutrino mass ordering reached a nominal ~3.8–3.9σ, but that figure is conditional on its assumptions. Multi-loop infrastructure closed several long-open pieces and began bypassing master integrals entirely. Agents gated by deterministic checks moved from demos to citable results.
 
 ## Running themes
 
-- **Uncertainty self-audit (heating, month-long).**
-  - It began with identifiability papers ([arXiv:2611.04600](https://arxiv.org/abs/2611.04600), [arXiv:2611.06129](https://arxiv.org/abs/2611.06129)) and spread to lattice and quantum-information fits ([arXiv:2611.10773](https://arxiv.org/abs/2611.10773), [arXiv:2611.08586](https://arxiv.org/abs/2611.08586)).
-  - It then reached experimental practice: 99.2% of ATLAS observed limits fall inside the 2σ band ([arXiv:2611.24065](https://arxiv.org/abs/2611.24065)).
-  - A look-elsewhere review ([arXiv:2611.34888](https://arxiv.org/abs/2611.34888)) arrived while several excesses still lack that treatment.
-- **LZ 248 keV event (heating, then templated).**
-  - There was a single Higgs-portal model on 11-03 ([arXiv:2611.01158](https://arxiv.org/abs/2611.01158)).
-  - Mid-month brought an elastic anapole fit ([arXiv:2611.15957](https://arxiv.org/abs/2611.15957)) and the first three-bin likelihood ([arXiv:2611.16553](https://arxiv.org/abs/2611.16553)).
-  - The solar-capture recomputation ([arXiv:2611.16689](https://arxiv.org/abs/2611.16689)) then tightened the inelastic-higgsino bound.
-  - Late-month photon-mediated templates ([arXiv:2611.25931](https://arxiv.org/abs/2611.25931), [arXiv:2611.26274](https://arxiv.org/abs/2611.26274), [arXiv:2611.34438](https://arxiv.org/abs/2611.34438)) mostly skip that test. The exceptions are [arXiv:2611.21737](https://arxiv.org/abs/2611.21737) and [arXiv:2611.33787](https://arxiv.org/abs/2611.33787).
-  - Halo anisotropy offers a caveated kinematic opening ([arXiv:2611.29197](https://arxiv.org/abs/2611.29197)).
-- **GW phase-transition forecasts (heating).**
-  - Early in the month, papers removed idealizations. One showed that the $v_c/T_c$ criterion flags transitions that never complete ([arXiv:2611.01634](https://arxiv.org/abs/2611.01634)).
-  - These escalated into W47's daily fragility findings:
-    - Wall hydrodynamics is non-unique ([arXiv:2611.17402](https://arxiv.org/abs/2611.17402)).
-    - The PTA preference drops from 2.8σ to 1.5σ under realistic priors ([arXiv:2611.23371](https://arxiv.org/abs/2611.23371)).
-    - The thermal resummation choice alone moves the peak amplitude by up to 10⁹ ([arXiv:2611.26417](https://arxiv.org/abs/2611.26417)).
-  - The nucleation rate was cleared as a weak link ([arXiv:2611.18794](https://arxiv.org/abs/2611.18794)).
-  - Fixes have started ([arXiv:2611.26303](https://arxiv.org/abs/2611.26303), [arXiv:2611.31359](https://arxiv.org/abs/2611.31359)). The latter erases the SM barrier, but its authors flag the treatment as unreliable there.
-- **Neutrino ordering became interaction physics (steady).**
-  - Machado et al. ([arXiv:2611.13629](https://arxiv.org/abs/2611.13629)) showed the 1.9σ preference against inverted ordering is a balance of opposing pulls, and that JUNO alone tops out near 3σ.
-  - The percent-level target now falls on ν–nucleus modeling ([arXiv:2611.13618](https://arxiv.org/abs/2611.13618), SBND [arXiv:2611.25098](https://arxiv.org/abs/2611.25098)).
-  - T2K's first Gd-loaded data favour normal ordering but quote no significance ([arXiv:2611.32106](https://arxiv.org/abs/2611.32106)).
-- **Superradiance bounds weakening (late surge, consolidating).** Three independent depletion mechanisms appeared ([arXiv:2611.18833](https://arxiv.org/abs/2611.18833), [arXiv:2611.23384](https://arxiv.org/abs/2611.23384), [arXiv:2611.26541](https://arxiv.org/abs/2611.26541)). Binary-environment effects followed ([arXiv:2611.29939](https://arxiv.org/abs/2611.29939)). Black-hole spin bounds on axions need revision.
-- **$V_{ud}$ (steady).** The floor is $\delta V_{ud}\simeq6\times10^{-4}$, set by nuclear contact terms ([arXiv:2611.18830](https://arxiv.org/abs/2611.18830)). QMC three-body terms shift it at 10⁻⁴ ([arXiv:2611.24825](https://arxiv.org/abs/2611.24825)). QED is no longer limiting ([arXiv:2611.34804](https://arxiv.org/abs/2611.34804)).
-- **AI agents (emerging).** Agents produced verified new results where output is exactly checkable ([arXiv:2611.26688](https://arxiv.org/abs/2611.26688)). On the blind analysis benchmark they scored 31–60% of expert level ([arXiv:2611.28194](https://arxiv.org/abs/2611.28194)).
-- **Fading.** These threads did not recur after W45–46:
-  - Light-ion collectivity as nuclear-structure data
-  - X17/DAMA closure
-  - Compact FPGA ML
-  - SU(5) loop order
-  
-  HVP, W45's hottest thread, resurfaced only via [arXiv:2611.27883](https://arxiv.org/abs/2611.27883).
+- **Anomalies meet cross-checks (heating → resolving).**
+  - MARVEL: the signal shrank elevenfold ([arXiv:2612.14006](https://arxiv.org/abs/2612.14006)), then was independently refuted ([arXiv:2612.27371](https://arxiv.org/abs/2612.27371)).
+  - 20 GeV Fermi-LAT excess: real, but its morphology follows the Fermi bubbles ([arXiv:2612.15648](https://arxiv.org/abs/2612.15648)).
+  - LZ event: still drawing models, but its recoil moved from 248 to 230 keV ([arXiv:2612.25030](https://arxiv.org/abs/2612.25030)). Most templates still cite 248 keV and stay silent on solar capture.
+- **Neutrino mass ordering (heating, caveated).**
+  - Beccaria et al. quote 3.8σ ([arXiv:2612.18488](https://arxiv.org/abs/2612.18488)).
+  - Adding a fourth (sterile) neutrino drops normal ordering below 2σ ([arXiv:2612.23152](https://arxiv.org/abs/2612.23152)), a degeneracy later reproduced ([arXiv:2612.39111](https://arxiv.org/abs/2612.39111)).
+  - NuFit 7.0 reaches Δχ²≈14 only with external atmospheric χ² tables ([arXiv:2612.27390](https://arxiv.org/abs/2612.27390)).
+  - Capozzi et al.'s 3.9σ falls to 1.0σ without JUNO and atmospheric data ([arXiv:2612.34662](https://arxiv.org/abs/2612.34662)).
+- **Loop and precision infrastructure (heating).**
+  - Early month: the Higgs-factory stack filled in (H→bb̄, the b-quark weak mixing angle, C-parameter at N⁴LL).
+  - Late month: four-loop DGLAP closed ([arXiv:2612.35710](https://arxiv.org/abs/2612.35710)) and the two-loop six-point master integrals were completed ([arXiv:2612.39333](https://arxiv.org/abs/2612.39333)).
+  - Year-end: methods appeared that sidestep the master-integral bottleneck ([arXiv:2612.49138](https://arxiv.org/abs/2612.49138), [arXiv:2612.45428](https://arxiv.org/abs/2612.45428)).
+- **Agents behind deterministic gates (heating → established).** The pattern is the same all month: the LLM proposes, and code or proofs verify.
+  - Early examples: DiaGen and FeynFacet; Usovitsch's error log for an 11,515-diagram calculation ([arXiv:2612.01580](https://arxiv.org/abs/2612.01580)).
+  - Mid-month: HEPmate ([arXiv:2612.31523](https://arxiv.org/abs/2612.31523)).
+  - The pattern produced a citable physics result (the CANON bases behind the six-point masters) and a Lean-verified kernel ([arXiv:2609.34069](https://arxiv.org/abs/2609.34069)).
+- **Uncertainty and inference audit (steady; shifting from diagnosis to replacement tools).** The audit spread across GPD identifiability, PDF "error on errors" and ν–nucleus modelling ([arXiv:2612.24810](https://arxiv.org/abs/2612.24810)). Concrete fixes followed:
+  - L_MS replacing the biased L_Eff likelihood ([arXiv:2612.17778](https://arxiv.org/abs/2612.17778));
+  - enlarged top b-jet bands ([arXiv:2612.45465](https://arxiv.org/abs/2612.45465)).
+- **Resonance-pole scrutiny (emerging late).**
+  - Colangelo's takedown of a bootstrap tetraquark ([arXiv:2612.36064](https://arxiv.org/abs/2612.36064)) set the standard for such claims.
+  - Λ(1405) pole labels proved undetermined by current lattice data ([arXiv:2612.47609](https://arxiv.org/abs/2612.47609)).
+- **Fading threads.**
+  - GW phase-transition fragility is cooling: fixes are arriving, and local thermal equilibrium (LTE) is being retired as a wall-velocity assumption ([arXiv:2612.34293](https://arxiv.org/abs/2612.34293)).
+  - Axions are steady: NEON's ²³Na window was replicated ([arXiv:2612.07392](https://arxiv.org/abs/2612.07392)).
 
 ## Turning points
 
-- **Minimal SUSY SU(5) excluded at three loops** ([arXiv:2610.40821](https://arxiv.org/abs/2610.40821)). This was the most-cited paper of early November.
-- **BaBar disagrees with itself.** Its two ISR ππ analyses sit ~8×10⁻¹⁰ apart ([arXiv:2611.04596](https://arxiv.org/abs/2611.04596)).
-- **Toponium and a pseudoscalar must be fitted with interference** ([arXiv:2611.27704](https://arxiv.org/abs/2611.27704)). This capped a chain from NNLO toponium ([arXiv:2611.03782](https://arxiv.org/abs/2611.03782)) through [arXiv:2611.09299](https://arxiv.org/abs/2611.09299) and [arXiv:2611.09666](https://arxiv.org/abs/2611.09666).
-- **Default references replaced.** YR5 replaces YR4 ([arXiv:2611.26281](https://arxiv.org/abs/2611.26281)), and LHCb's combination gives γ = 63.2°⁺²·³₋₂.₂ ([arXiv:2611.26449](https://arxiv.org/abs/2611.26449)).
-- **Proposals killed.** The gallium non-factorization fix fails ([arXiv:2611.09788](https://arxiv.org/abs/2611.09788)). The neutrino-current route to CMB birefringence is closed ([arXiv:2611.07578](https://arxiv.org/abs/2611.07578)).
-- **First unbinned, fully differential cross section**, using OmniFold ([arXiv:2611.24270](https://arxiv.org/abs/2611.24270)).
-- **KPW rule under strain.** Its prediction for Ξc⁰→pK⁻ overshoots the measured rate at 6.3σ ([arXiv:2611.27716](https://arxiv.org/abs/2611.27716)).
+- **R(D*) softened, then got a baryonic anchor.**
+  - BaBar's two tags disagree; including the new one brings the SM inside both dispersion-model intervals ([arXiv:2612.02076](https://arxiv.org/abs/2612.02076)).
+  - Meinel's SM R(Λc)=0.3131±0.0085 agrees with LHCb ([arXiv:2612.50954](https://arxiv.org/abs/2612.50954)).
+- **Helium 2³S₁ gap closed** by an mα^{15/2} term ([arXiv:2612.29281](https://arxiv.org/abs/2612.29281)). Fifth-force models motivated by the gap lose their basis.
+- **LZ recoil revised to 230 keV.** The efficiency and likelihood are public, so all earlier fits need redoing.
+- **Turner window closed for proton coupling** using reactor data, independent of cosmology ([arXiv:2612.18856](https://arxiv.org/abs/2612.18856)).
+- **B-lifetime sign flip.** NLO dimension-7 penguin terms move τ(B⁺)/τ(B_d) by −1.04% ([arXiv:2612.13055](https://arxiv.org/abs/2612.13055)).
+- **J-PARC E42 H-dibaryon.** A ΛΛ structure at 2250.6 MeV with 5.6σ global significance ([arXiv:2612.40369](https://arxiv.org/abs/2612.40369)). This is a new thread.
+- **Cold quark matter at N³LO**, the first new order since 1977 ([arXiv:2612.27161](https://arxiv.org/abs/2612.27161)).
 
 ## Open questions
 
-- **Unclosed excesses.** These lack look-elsewhere status:
-  - ATLAS instanton-like 3.5σ ([arXiv:2611.22092](https://arxiv.org/abs/2611.22092))
-  - 13.6 GeV diphoton
-  - 146 GeV eμ
-- **LZ.** Does any model survive a full solar-capture analysis? Will LZ's full run show the anapole model's predicted low-recoil events?
-- **tt̄ threshold.** Will refits adopt the interference treatment?
-- **HVP generators.** How do KKMC–SHERPA agreement at ≲0.04% ([arXiv:2611.07067](https://arxiv.org/abs/2611.07067)) and the YFS–KKMC difference of up to 2% for radiative return ([arXiv:2611.27883](https://arxiv.org/abs/2611.27883)) fit together? How compatible are BaBar's two analyses?
-- **CMB birefringence.** It stands at 4.8σ (3.5σ post-dust) with no neutrino explanation.
-- **Watch list:**
-  - Belle II K⁺+invisible ([arXiv:2611.10218](https://arxiv.org/abs/2611.10218))
-  - The |V_cb| inclusive/exclusive split
-  - ¹⁰C coupled-cluster vs QMC (30% apart)
-  - LHCb A_CP(KK) and A_CP(ππ) values
-  - NA62's measured BR(K⁺→π⁺νν̄) ([arXiv:2611.16530](https://arxiv.org/abs/2611.16530))
-  - Thermal-resummation fixes that would make LISA projections meaningful
+- **LZ.** Does any interpretation survive both the 230 keV input and solar capture? Competing spectral tests:
+  - the anapole model's 92 keV dip ([arXiv:2612.48187](https://arxiv.org/abs/2612.48187));
+  - IRIS's June/December modulation.
+- **Ordering.** Will collaborations release atmospheric likelihoods? Are NuFit's internal tensions resolved? Quote every ordering σ with both caveats: three flavours only, and external likelihood tables.
+- **HVP inputs.** The split persists:
+  - BaBar ISR ππ on the exclusive side;
+  - BESIII high on inclusive R ([arXiv:2612.02650](https://arxiv.org/abs/2612.02650));
+  - a CMD-3 dependence ([arXiv:2612.37673](https://arxiv.org/abs/2612.37673));
+  - data-driven charm moments ~3σ below theory below 4.8 GeV ([arXiv:2612.41295](https://arxiv.org/abs/2612.41295)).
+
+  BaBar now has two internal splits this month; watch for a collaboration response.
+- **$t\bar t$ threshold.** A public off-shell toponium generator exists ([arXiv:2612.46392](https://arxiv.org/abs/2612.46392)), but no refit of the threshold excess yet. Djouadi's interference requirement is still untested.
+- **ATLAS 3.5σ instanton-like excess.** It still lacks a look-elsewhere treatment. The proposed test is the D⁰→Kπ rate per thousand signal events: ~23 if charm is always present, ~3 if mass-suppressed ([arXiv:2612.25277](https://arxiv.org/abs/2612.25277)).
+- **H-dibaryon.** Only a Breit–Wigner fit is reported, and production occurs inside a nucleus. Watch for coupled-channel and cusp reanalyses.
+- **Λ(1405).** The proposed lattice ensemble would separate singlet from octet assignments.
+- **C₉: charm loop or Z′?** Both beat the SM by ~7σ in a joint fit ([arXiv:2612.28213](https://arxiv.org/abs/2612.28213)).
+- **Low αs.** The Z-pole shape fits keep confirming the low value. Meanwhile, τ decays give 0.1176 ([arXiv:2612.48507](https://arxiv.org/abs/2612.48507)).
 
 ## Recurring references
 
-- [arXiv:2610.40821](https://arxiv.org/abs/2610.40821): SU(5) loop-order flip
-- [arXiv:2611.04596](https://arxiv.org/abs/2611.04596): BaBar ISR ππ
-- [arXiv:2611.16689](https://arxiv.org/abs/2611.16689): solar-capture recomputation (the LZ yardstick)
-- [arXiv:2611.26417](https://arxiv.org/abs/2611.26417): GW resummation spread
-- [arXiv:2611.13629](https://arxiv.org/abs/2611.13629): anatomy of the ordering preference
-- [arXiv:2611.27704](https://arxiv.org/abs/2611.27704): toponium/A interference
-- [arXiv:2611.26541](https://arxiv.org/abs/2611.26541): superradiance self-gravity (with [arXiv:2611.18833](https://arxiv.org/abs/2611.18833) and [arXiv:2611.23384](https://arxiv.org/abs/2611.23384))
-- [arXiv:2611.18830](https://arxiv.org/abs/2611.18830): $V_{ud}$ contact-term floor
-- [arXiv:2611.24065](https://arxiv.org/abs/2611.24065): ATLAS limit coverage
-- [arXiv:2611.26281](https://arxiv.org/abs/2611.26281): YR5
-- [arXiv:2611.28194](https://arxiv.org/abs/2611.28194): HEP-Ex-Bench
+- [arXiv:2612.25030](https://arxiv.org/abs/2612.25030): LZ efficiency and 230 keV revision
+- [arXiv:2612.27390](https://arxiv.org/abs/2612.27390), [arXiv:2612.23152](https://arxiv.org/abs/2612.23152): ordering and its caveats
+- [arXiv:2612.02076](https://arxiv.org/abs/2612.02076), [arXiv:2612.50954](https://arxiv.org/abs/2612.50954): LFU state of play
+- [arXiv:2612.27371](https://arxiv.org/abs/2612.27371): Migdal refutation
+- [arXiv:2612.29281](https://arxiv.org/abs/2612.29281): helium gap closed
+- [arXiv:2612.35710](https://arxiv.org/abs/2612.35710), [arXiv:2612.39333](https://arxiv.org/abs/2612.39333): closed multi-loop references
+- [arXiv:2612.31523](https://arxiv.org/abs/2612.31523), [arXiv:2609.34069](https://arxiv.org/abs/2609.34069): verifier-gated agent templates
+- [arXiv:2612.17778](https://arxiv.org/abs/2612.17778): inference-audit replacement tool
+- [arXiv:2612.36064](https://arxiv.org/abs/2612.36064): bootstrap scrutiny standard
+- [arXiv:2612.40369](https://arxiv.org/abs/2612.40369): H-dibaryon anchor

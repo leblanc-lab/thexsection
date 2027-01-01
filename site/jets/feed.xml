@@ -7,7 +7,52 @@
   <description>Hadronic final states, from clustering to correlators</description>
   <language>en</language>
   <generator>The Cross Section (pipeline.build_site)</generator>
-  <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0000</lastBuildDate>
+
+  <item>
+    <title>Systematic robustness of a boosted top-quark tagger on ATLAS open data</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2027.html#a2612-49300</link>
+    <guid isPermaLink="false">arxiv:2612.49300</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Adeel Rahmat et al.</dc:creator>
+    <description><![CDATA[<p><strong>Dataset finding.</strong> If you use the ATLAS top-tagging open data (Record 80030), the first result matters more than the tagger. In the four exactly pairable calorimeter systematic samples (<code>esup</code>, <code>esdown</code>, <code>cer</code>, <code>cpos</code>), all 15 stored high-level branches are float32 bit-identical to nominal, even though the constituents do change. For example, the summed constituent pT shifts by a median of +7.41% under <code>esup</code>. The authors recompute τ₁–τ₄ (WTA), √d₁₂, √d₂₃, ECF₁₋₃, C₂, D₂, L₂, L₃, Q_w and thrust major from the constituents. Two details are needed for closure: rapidity rather than pseudorapidity, and 3D thrust in the jet rest frame. Against the stored nominal branches, the median relative agreement is 2.5×10⁻⁸ to 4.8×10⁻⁷. Of the 44 outlier jets, 43 trace to constituent information missing from the export.</p>
+<p><strong>Tagger and systematics.</strong> The tagger is XGBoost on 4.5M training jets. It reaches AUC 0.9320 and background rejection 41.91±0.12 at ε_sig = 50%, versus 47.2 for the ATLAS hlDNN.</p>
+<p>The total systematic is 25.8%:
+- Modelling: 20.0% (signal Herwig vs Pythia alone 18.6%).
+- ISR/FSR: 12.0% (mostly signal FSR).
+- Calorimeter cluster: 10.1% (energy scale 9.6%).
+- Tracking: 4.5%.</p>
+<p><strong>Attribution and input diagnostics.</strong>
+- <strong>SHAP drift:</strong> Paired TreeSHAP drift under the energy-scale variations is led by ECF₃, at roughly 0.13 margin units, more than twice the next feature. Global importance rankings barely move (Spearman ρ ≥ 0.986).
+- <strong>Degree scaling:</strong> Per-jet input responses scale with each input&rsquo;s degree in the constituent momenta: ECF₃ moves +17.6%, ECF₂ +12.6%, and the dimensionless inputs move by ≲2%.
+- <strong>Dimensionless-only retraining:</strong> Training only on the 9 dimensionless inputs cuts the energy-scale term from 9.5% to 2.0% and, unexpectedly, the modelling term from 20.7% to 6.6%. The cost is background rejection, which falls from 41.8 to 18.9.
+- <strong>Shape-preserving ratios don&rsquo;t help:</strong> Adding back X/ECF₁^d (shape without scale) recovers little (background rejection 19.5). This points to absolute scale, acting as a mass/pT proxy, as the main source of both discrimination and fragility.</p>
+<p><strong>Conformal coverage.</strong> Class-conditional split-conformal coverage, calibrated once on nominal, stays within 1 percentage point of 90% across all nine detector variations. The worst case is signal under <code>esdown</code>, at 89.04%.</p>
+<p><strong>Caveats.</strong>
+- The training set is a contiguous 5M-jet subset.
+- Signal modelling is measured on SM tt̄, applied to a Z′ sample, and extrapolated above 1.5 TeV.
+- Coverage is diagnostic only, since exchangeability is broken by the systematic shift.
+- The SHAP results are for a single model and cover only the calorimeter variations; the tracking samples are not pairable.</p>]]></description>
+  </item>
+
+  <item>
+    <title>Jet modification in a (3+1)-dimensional medium using the JETSCAPE framework (Y. Tachibana (JETSCAPE Collaboration) et al.)</title>
+    <link>https://leblanc-lab.github.io/thexsection/jets/2027.html#a2612-49841</link>
+    <guid isPermaLink="false">arxiv:2612.49841</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+    <description><![CDATA[<p>This is a proceedings contribution, and substructure is peripheral to it: a single figure. The main content is a baseline for r-MATTER+r-LBT on a 3D Glauber + MUSIC (3+1)D medium, with nPDFs (EPS09, EPPS21) and parton-level energy loss continued into the hadron resonance gas via a suppressed thermal distribution.</p>
+<p><strong>Setup and main results.</strong>
+- Parameters: a = 120 MeV, n = 15, interaction down to T₀ = 135 MeV, Q_sw = 2 GeV.
+- The nPDFs fix the earlier overshoot of jet R_AA above ~500 GeV. The price is α_s raised from 0.3 to 0.4, which in turn helps describe jet and hadron v₂.
+- Hadronic-phase energy loss matters mostly in peripheral collisions.
+- O+O charged-hadron R_AA is described without retuning.</p>
+<p><strong>Substructure content.</strong> For ALICE charged jets (R = 0.2, 60–80 GeV, Soft Drop z_cut = 0.2, β = 0):
+- z_g is essentially unmodified.
+- r_g is suppressed at large values.</p>
+<p>The authors again attribute the r_g narrowing mainly to selection bias: wide-splitting jets lose more energy and fall out of the pT window.</p>
+<p><strong>Caveats.</strong> Model and data are compared only qualitatively, with no χ² or numbers. The model uses 0–5% centrality against ALICE 0–10%.</p>
+<p>There is no methodological overlap with the top-tagging paper.</p>]]></description>
+  </item>
 
   <item>
     <title>Flavor composition and the two-point energy-correlator peak in proton-proton collisions from 200 GeV to 13 TeV</title>
@@ -4137,26 +4182,6 @@
     <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Luk\'a\v{s} Vicen\'ik et al.</dc:creator>
     <description><![CDATA[<p><em>Watchlist hit (particle transformer) — abstract only, not yet read for a briefing.</em></p>
 <p>Statistical testing for signal discovery and signal-strength estimation in high-energy physics increasingly relies on machine-learning models trained on simulated data. We present a synthetic dataset for tt̅ H multilepton signal&ndash;background classification and perform a systematic evaluation of machine-learning models ranging from the widely used XGBoost for tabular data to LorentzNet, which processes events with built-in Lorentz symmetry. Existing studies often differ in feature definitions, training procedures, and evaluation metrics, making it difficult to isolate the impact of model architecture on performance. To address this, we apply standardized training and hyperparameter-optimization procedures, construct a controlled hierarchy of feature sets, and perform a comprehensive comparison of the models. In addition to the analysis-driven metric of signal-strength uncertainty, we report the commonly used ROC AUC metric and show that under realistically weighted training, it correlates well with the uncertainty-based ranking of models. We further investigate model performance as a function of input feature set, training-set size, and the choice between channel-specific and unified multi-channel training. Our results establish the superiority of Particle Transformer and LorentzNet within the considered setup. We also identify potential avenues for further improvement, including more expressive architectures, joint training across additional analysis channels, and larger simulated datasets. Although this study focuses on a specific Higgs-boson analysis, we expect the main conclusions to generalize to a broader class of searches and measurements at the LHC and HL-LHC.</p>]]></description>
-  </item>
-
-  <item>
-    <title>JetCoRD: Reliability-Aware Cross-Experiment Distillation of Jet Taggers with Adaptive Corrective Representation</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-15531</link>
-    <guid isPermaLink="false">arxiv:2607.15531</guid>
-    <pubDate>Mon, 20 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Liu-Long Gao et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (jet taggers) — abstract only, not yet read for a briefing.</em></p>
-<p>Modern jet taggers based on graph and transformer networks deliver state-of-the-art performance but are expensive to train and difficult to share across experiments. Knowledge distillation can in principle achieve model compression, but it rests on the assumption that the teacher model acts as a perfect tagger. This assumption fails to hold at high-purity working points, where the teacher itself exhibits a jet prediction error rate of approximately 10% to 30%. We introduce JetCoRD, the first cross-experiment distillation in HEP: an 82 k-parameter unified student distilling jointly from ATLAS GN2 (5 M params, 3 classes) and CMS ParT (2 M params, 10 classes). The central innovation is a single per-sample reliability signal r_i that simultaneously weights the distillation loss, controls prototype-based teacher repair, and anchors the inference-time gate g_i that mixes teacher and student logits. With only 82 k trainable parameters (1.2% of the combined 7 M teacher parameters), the student matches both teachers in overall accuracy and exceeds them at physics-actionable working points: +4.3% on b-vs-c at ε=0.77, +1.5% on c-vs-u at ε=0.30, +1.6% on T→bqq at ε=0.5 and +1.4% on H→bb at ε=0.5. The reliability-coupled design is novel in HEP distillation and applicable wherever an imperfectly calibrated teacher must be compressed.</p>]]></description>
-  </item>
-
-  <item>
-    <title>Comparative study and optimization of SDHCAL hadronic energy reconstruction methods</title>
-    <link>https://leblanc-lab.github.io/thexsection/jets/2026.html#a2607-15023</link>
-    <guid isPermaLink="false">arxiv:2607.15023</guid>
-    <pubDate>Fri, 17 Jul 2026 00:00:00 +0000</pubDate>
-    <dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Tanguy Pasquier et al.</dc:creator>
-    <description><![CDATA[<p><em>Watchlist hit (particle flow, hadronic energy reconstruction) — abstract only, not yet read for a briefing.</em></p>
-<p>We present a detailed study of hadronic shower energy reconstruction methods for the Semi-Digital Hadronic Calorimeter (SDHCAL) within the ILD detector concept, using the Particle Flow Algorithm (PFA) APRIL. Using samples of single K⁰_L and dijet (u,d,s) events, we compare linear, quadratic, split, and polynomial regression-based reconstruction formulas, focusing on their impact on linearity and resolution. The study also addresses angular corrections required in the barrel region due to non-perpendicular particle incidence. Results show that while all methods achieve good overall performance, the split method and the polynomial regression provide the best compromise across different energy regimes, offering improved resolution at low energies without compromising linearity at higher energies. For dijets, sensitivity to PFA confusion dominates the resolution at high energies. These findings highlight the potential of future improvements, notably the integration of precise timing information from the T-SDHCAL into APRIL, to further reduce confusion and enhance hadronic energy reconstruction for next-generation lepton colliders.</p>]]></description>
   </item>
 
 </channel>
